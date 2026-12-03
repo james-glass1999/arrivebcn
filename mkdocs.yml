@@ -1,0 +1,46 @@
+site_name: ArriveBCN
+site_url: https://arrivebcn.com/
+site_description: Your Barcelona paperwork, in the right order. Clear, checked guides for newcomers.
+
+theme:
+  name: material
+  language: en
+  palette:
+    - scheme: default
+      primary: amber
+      accent: red
+      toggle: {icon: material/weather-night, name: Dark mode}
+    - scheme: slate
+      primary: amber
+      accent: red
+      toggle: {icon: material/weather-sunny, name: Light mode}
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - search.suggest
+markdown_extensions:
+  - admonition
+  - attr_list
+  - tables
+  - toc: {permalink: true}
+nav:
+  - Home: index.md
+  - What do I need?: planner.md
+  - Guides (all of Spain):
+      - guides/index.md
+      - NIE number: guides/nie.md
+      - Green NIE (EU citizens): guides/green-nie.md
+      - TIE (non-EU citizens): guides/tie.md
+      - Visas: guides/visas.md
+      - Social Security number: guides/social-security.md
+      - Register as autónomo: guides/autonomo.md
+      - Digital certificate: guides/digital-certificate.md
+      - Driving licence: guides/driving-licence.md
+  - Barcelona:
+      - barcelona/index.md
+      - Padrón (empadronamiento): barcelona/padron.md
+      - Health card (TSI): barcelona/health-card.md
+      - Free help and advice: barcelona/help.md
+  - Other situations: other-situations.md
+  - About: about.md

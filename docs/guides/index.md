@@ -1,0 +1,14 @@
+# Guides: the rules across Spain
+
+These procedures work the same way everywhere in Spain. For Barcelona-specific steps (padrón, health card, local help), see [Barcelona](../barcelona/index.md).
+
+| Procedure | Who needs it |
+|---|---|
+| [NIE number](nie.md) | Anyone with economic, professional or social ties to Spain |
+| [Green NIE](green-nie.md) | EU/EEA/Swiss citizens staying more than 3 months |
+| [TIE](tie.md) | Non-EU residents |
+| [Visas](visas.md) | Non-EU citizens staying more than 90 days |
+| [Social Security number](social-security.md) | Anyone who will work |
+| [Autónomo](autonomo.md) | Freelancers |
+| [Digital certificate](digital-certificate.md) | Recommended for everyone |
+| [Driving licence](driving-licence.md) | Anyone who drives |
