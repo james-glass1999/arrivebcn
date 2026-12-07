@@ -8,4 +8,7 @@ exclude = [
   "^https://fonts\\.googleapis\\.com",
   "^https://icp\\.administracionelectronica\\.gob\\.es",
   "\\$\\{",
+  "^https://bcnroc\\.ajuntament\\.barcelona\\.cat/",
+  "^https://www\\.inclusion\\.gob\\.es/",
+  "^https://revista\\.seg-social\\.es/",
 ]
