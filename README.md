@@ -19,3 +19,13 @@ Four official sites block automated checkers, so they are excluded from the dail
 - https://bcnroc.ajuntament.barcelona.cat/items/10db147c-e0aa-4f78-a28f-77baffe90751 (regularisation guide, employers)
 - https://www.inclusion.gob.es/en/brexit (British nationals)
 - https://revista.seg-social.es/-/guia-para-darte-de-alta-en-la-seguridad-social-como-trabajador-autonomo (autónomo guide)
+
+## Official-page change check
+
+A GitHub Action (`.github/workflows/watch-sources.yml`) runs every morning. For each page in `sources.yml` it downloads the page, keeps the main text, and compares it with the saved copy in `snapshots/`.
+
+- **Page changed:** the new copy is saved (so `snapshots/` keeps a dated history) and an issue titled "Official page changed: …" shows the removed and added lines and which guide is affected.
+- **Page unreachable 3 days in a row:** an issue titled "Official page unreachable: …".
+- **Noise:** to ignore a line that changes for no reason, add an `ignore:` list of patterns to that source in `sources.yml`.
+
+To watch a new official page, add it to `sources.yml`.
