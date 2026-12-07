@@ -9,5 +9,4 @@ exclude = [
   "^https://icp\\.administracionelectronica\\.gob\\.es",
   "\\$\\{",
 ]
-exclude_path = ["site"]
 include_fragments = false
