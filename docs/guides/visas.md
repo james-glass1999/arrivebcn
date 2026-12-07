@@ -1,10 +1,30 @@
-# Visas
+# Visas and residence permits
 
-Non-EU citizens need a national visa to stay in Spain more than 90 days to work, study or live. Apply at the Spanish consulate in the country where you live.
+Non-EU citizens need a national visa to stay in Spain more than 90 days to work, study or live. The exact documents depend on the type of visa and on the consulate, so this page gives the general route and where to find your version.
 
-The type depends on your plan: study, self-employment, digital nomad, highly qualified professional, and others. Each consulate publishes its own requirements.
+## Which type?
+
+- **Study:** studies, training or research
+- **Work:** employed, highly qualified professional, EU Blue Card, intra-company transfer
+- **Self-employment:** working for yourself, or as an entrepreneur
+- **Digital nomad:** working remotely for companies outside Spain
+- **Non-lucrative / own means:** living here without working
+- **Family:** joining a family member (EU or non-EU)
+
+Barcelona's official list explains each type: [non-EU procedures](https://www.barcelona.cat/internationalwelcome/en/procedures/immigration-and-identification-id-procedures).
+
+## Step by step (general route)
+
+1. **Choose your visa type** and read its requirements.
+2. **Gather your documents.** Usually: passport, proof of your reason (admission, job offer, business plan, income), health insurance, and often a criminal record certificate. Documents from your country need an apostille and a sworn Spanish translation.
+3. **Apply at the Spanish consulate** in the country where you live, usually by appointment. Each consulate publishes its own "National visas" page.
+4. **Wait for the decision** and collect your visa.
+5. **Travel to Spain**, then within 1 month: register on the [padrón](../barcelona/padron.md) and apply for your [TIE](tie.md).
+
+!!! tip
+    Some permits (for example, digital nomad or highly qualified professional) can also be requested from inside Spain if you are here legally. Check the official page for your type.
 
 **Official source:** [Barcelona International Welcome: non-EU procedures](https://www.barcelona.cat/internationalwelcome/en/procedures/immigration-and-identification-id-procedures)
 
-!!! info "Last checked: 3 December 2026"
-    Rules change. Always check the official source before you book anything. This is not legal advice.
+!!! info "Last checked: 7 December 2026"
+    Steps summarised from the official sources linked on this page. Rules change: check them before you book anything. This is not legal advice.

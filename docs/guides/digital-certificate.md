@@ -1,10 +1,22 @@
 # Digital certificate
 
-Not required, but it lets you do most procedures online: padrón, tax, Social Security, appointments. Free for Spanish and foreign citizens; you need an NIE.
+Not required, but it lets you do almost everything online afterwards: padrón, tax, Social Security, appointments. Free for anyone of legal age with a DNI or NIE.
 
-Request it online, verify your identity at an office or by video, then download it.
+## Step by step
+
+1. **Prepare your computer or phone** by following the FNMT's setup instructions for the route you choose.
+2. **Request the certificate online** on the FNMT website. You get a request code by email.
+3. **Prove your identity**, in one of these ways:
+    - by video call
+    - in person at an accreditation office (many tax and Social Security offices)
+    - with a Spanish electronic ID card (DNIe)
+    - with your mobile device
+4. **Download and install the certificate** on the same computer or phone you used to request it.
+
+!!! tip
+    Use the same device and browser for every step: the certificate can only be downloaded where it was requested.
 
 **Official source:** [FNMT: personal certificate](https://www.sede.fnmt.gob.es/certificados/persona-fisica)
 
-!!! info "Last checked: 3 December 2026"
-    Rules change. Always check the official source before you book anything. This is not legal advice.
+!!! info "Last checked: 7 December 2026"
+    Steps summarised from the official source linked on this page. Rules change: check it before you book anything. This is not legal advice.

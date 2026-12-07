@@ -1,27 +1,51 @@
 # Green NIE: registering as an EU resident
 
-EU, EEA and Swiss citizens staying more than three months must register as residents. You get a certificate, often called the green NIE, with your NIE on it.
+EU, EEA and Swiss citizens staying more than three months must register as residents. You get a certificate, often called the green NIE, with your NIE number on it. It does not expire.
 
-## Before you apply
+## Before you start
 
 - Register on the [padrón](../barcelona/padron.md).
 - **If you will work:** get your [Social Security number](social-security.md) first.
 - **If you will freelance:** register as [autónomo](autonomo.md) first: you need proof of self-employment.
 
+## Step by step
+
+1. **Get your Social Security number** (only if you will work). Students and people not working skip this.
+2. **Fill in form EX-18** and sign it, in duplicate.
+3. **Book an appointment** on the [cita previa website](https://icp.administracionelectronica.gob.es/icpplus/index.html): choose **Barcelona** as the province, then the National Police option for the **EU citizen registration certificate**. Choose "with Cl@ve" or "without Cl@ve", enter your details and pick a date and office. You get a confirmation email.
+4. **Pay the €12 fee before the appointment** with form 790, code 012: fill it in, print it, and pay at a bank (cash) or by direct debit. Keep the proof of payment.
+5. **Go to the appointment** with originals and copies of all your documents.
+6. **Get your certificate on the spot.**
+
+!!! tip
+    Some banks refuse the fee payment if you only give a passport number and no NIE. If that happens, try another bank or pay by direct debit.
+
 ## What to bring
 
-- Form EX-18, in duplicate
-- Passport or national ID
+- Form EX-18 (two copies, signed)
+- Passport or national ID, plus a copy
 - Padrón certificate
-- Fee form 790, code 012 (€12), paid before the appointment
-- Proof of your situation: employment (employer certificate, contract or Social Security registration), self-employment (tax or RETA registration), study (enrolment, health insurance, funds) or own means (funds and health insurance)
+- Proof of fee payment
+- Proof of your situation:
+    - **Employed:** employer certificate, contract or Social Security registration
+    - **Self-employed:** tax registration or Social Security (RETA) registration
+    - **Studying:** enrolment, health insurance (EHIC accepted) and a statement of sufficient funds
+    - **Own means:** proof of funds and health insurance covering Spain
 
-**Deadline:** within 3 months of arrival. The certificate is issued on the spot.
+Documents not in Spanish need a sworn translation (and an apostille), except multilingual EU forms.
+
+## Cost and time
+
+| | |
+|---|---|
+| Fee | €12 |
+| Deadline | Within 3 months of arriving |
+| Time | Issued at the appointment |
 
 **Official source:** [Barcelona International Welcome: green NIE](https://www.barcelona.cat/internationalwelcome/en/procedure/certificate-registration-eu-national-green-nie)
 
 !!! warning "Watch out"
-    Some unofficial guides say to get your Social Security number after the green NIE. The official page says the opposite if you will work.
+    Some unofficial guides and AI answers say to get your Social Security number after the green NIE. The official page says the opposite if you will work.
 
-!!! info "Last checked: 3 December 2026"
-    Rules change. Always check the official source before you book anything. This is not legal advice.
+!!! info "Last checked: 7 December 2026"
+    Steps summarised from the official source linked on this page. Rules change: check it before you book anything. This is not legal advice.

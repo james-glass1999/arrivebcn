@@ -1,24 +1,44 @@
 # TIE: foreigner ID card (non-EU)
 
-The TIE is the physical card for non-EU residents. It shows your NIE and your permission to stay.
+The TIE is the physical card for non-EU residents. It shows your NIE and proves you're allowed to stay in Spain for more than six months. It does not, on its own, give you the right to work: that comes from your residence permit.
 
-## Before you apply
+## Before you start
 
-- Have your [visa or residence permit](visas.md).
-- Register on the [padrón](../barcelona/padron.md).
+- Have your [visa or residence permit](visas.md) approved. The TIE is the last step, not a way to get permission.
+- Register on the [padrón](../barcelona/padron.md) (not needed for Entrepreneurs Act profiles).
 - **If you will work:** get your [Social Security number](social-security.md).
+
+## Step by step
+
+1. **Choose the right form** and fill it in twice:
+    - **EX-17:** students and self-employed workers
+    - **MI-TIE:** investors, entrepreneurs, highly qualified professionals, researchers, intra-company transfers, digital nomads, and their families (Spanish only; unofficial translations exist)
+2. **Book an appointment** on the [cita previa website](https://icp.administracionelectronica.gob.es/icpplus/index.html): choose **Barcelona**, then:
+    - EX-17 profiles: *POLICIA-TOMA DE HUELLAS (EXPEDICIÓN DE TARJETA) Y RENOVACIÓN DE TARJETA DE LARGA DURACIÓN*
+    - MI-TIE profiles: *POLICIA-EXPEDICIÓN DE TARJETAS CUYA AUTORIZACIÓN RESUELVE LA DIRECCIÓN GENERAL DE MIGRACIONES*
+3. **Pay the fee before the appointment** with form 790, code 012, ticking the right type of card.
+4. **Go to the appointment in person.** You hand over your documents and give your fingerprints. You get a receipt saying where to collect the card.
+5. **Collect your TIE** after about 40 days, with your passport and the receipt.
 
 ## What to bring
 
-- Form **EX-17** (students, self-employed) or **MI-TIE** (digital nomads, investors, highly qualified professionals)
-- Passport with entry stamp
-- Padrón certificate (not needed for MI-TIE profiles)
-- Recent colour photo, white background
-- Fee form 790, code 012 (€16–21.87), paid before the appointment
+- Application form (two copies, signed)
+- Passport with the entry stamp
+- Proof of fee payment
+- Recent colour passport photo, white background
+- Padrón certificate (not for MI-TIE profiles)
+- Copy of the decision granting your residence permit
+- Proof of your appointment
 
-**Deadline:** within 1 month of arrival. Fingerprints are taken at the appointment; the card is ready in about 45 days.
+## Cost and time
+
+| | |
+|---|---|
+| Fee | €21.87 (long-stay), €16–20 (other cards) |
+| Deadline | Within 1 month of arriving, or of your permit being granted |
+| Time | About 45 days |
 
 **Official source:** [Barcelona International Welcome: TIE](https://www.barcelona.cat/internationalwelcome/en/identity-card-foreign-nationals-tie)
 
-!!! info "Last checked: 3 December 2026"
-    Rules change. Always check the official source before you book anything. This is not legal advice.
+!!! info "Last checked: 7 December 2026"
+    Steps summarised from the official source linked on this page. Rules change: check it before you book anything. This is not legal advice.

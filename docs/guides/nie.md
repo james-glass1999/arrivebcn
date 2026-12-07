@@ -1,21 +1,28 @@
 # NIE number
 
-The NIE is your foreigner identification number. It identifies you; on its own it does not give you the right to live or work in Spain.
+The NIE is your foreigner identification number. It identifies you; it does not give you the right to live or work in Spain. It never changes, even if your residence status does.
 
 ## Who needs one on its own
 
-People without residence who need a number for a specific reason, such as buying property. Residents get their NIE through the [green NIE](green-nie.md) (EU) or [TIE](tie.md) (non-EU).
+People who aren't becoming residents but need a number for a specific reason, such as buying property or signing a contract. If you're moving here, you get your NIE through the [green NIE](green-nie.md) (EU) or your visa and [TIE](tie.md) (non-EU).
+
+## Step by step
+
+1. **Fill in form EX-15** (two copies), saying why you need the number.
+2. **Pay the fee** with form 790, code 012, at any bank (you don't need an account there).
+3. **Apply:**
+    - **In Spain:** at a police station or foreigners' office. In Barcelona, book on the [cita previa website](https://icp.administracionelectronica.gob.es/icpplus/index.html).
+    - **Abroad:** at a Spanish consulate, before you move.
+4. **Wait for the decision.** The police must decide within five days of receiving the application.
 
 ## What to bring
 
-- Form EX-15, in duplicate
+- Form EX-15 (two copies)
 - Passport and a copy
-- Fee form 790, code 012, paid at a bank
-- Proof of why you need it
-
-You can apply at a police station in Spain, by appointment, or at a Spanish consulate before you move.
+- Proof of fee payment
+- Proof of why you need the number (for example, a property deposit contract)
 
 **Official source:** [Policía Nacional: NIE assignment](https://sede.policia.gob.es/portalCiudadano/_es/tramites_extranjeria_tramite_asignacion_nie.php)
 
-!!! info "Last checked: 3 December 2026"
-    Rules change. Always check the official source before you book anything. This is not legal advice.
+!!! info "Last checked: 7 December 2026"
+    Steps summarised from the official source linked on this page. Rules change: check it before you book anything. This is not legal advice.

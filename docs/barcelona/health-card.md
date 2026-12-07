@@ -1,17 +1,41 @@
 # Health card (TSI)
 
-Your public health card in Catalonia, from the primary care centre (CAP) for your address. Free; each family member needs their own.
+Your individual health card for Catalonia's public health service (CatSalut). You need it to get a family doctor, book appointments and get subsidised medicines. Free; each family member needs their own.
+
+## Before you start
+
+- Register on the [padrón](padron.md).
+- **If you pay into Social Security** (employee or autónomo), your right to healthcare is automatic from the next day.
+- **If you don't:** you first need recognition of your right to healthcare. Non-insured foreigners need 3 months on the padrón and income below a set threshold.
+
+## Step by step
+
+**In person**
+
+1. Find your primary care centre (CAP) by postcode.
+2. Go to the CAP with your documents. No appointment needed (or book on 061).
+3. Choose to receive the card at home or collect it at the CAP.
+4. The card arrives by post in 2–3 weeks.
+5. Ask the CAP to assign you a family doctor.
+
+**Online**
+
+1. Fill in the online request on the CatSalut website.
+2. You get a provisional receipt by email with your personal code (CIP), which already gives you access to public health services.
+3. The card arrives by post in 2–3 weeks. Then ask your CAP for a family doctor.
 
 ## What to bring
 
 - Signed application form
-- NIE, TIE or passport
-- Padrón certificate under 3 months old
-- Social Security membership document
+- DNI, NIE or passport
+- Padrón certificate issued in the last 3 months
+- Copy of your Social Security membership document
 
-If you pay into Social Security, your right to healthcare is automatic from the next day. If you don't, you first need recognition of your right to healthcare, 3 months on the padrón and income below a set threshold.
+## Cost and time
+
+Free (replacement cards: €10). About 2–3 weeks by post. Help in English: 061, or 933 038 158 from abroad.
 
 **Official source:** [Barcelona International Welcome: TSI](https://www.barcelona.cat/internationalwelcome/en/procedure/individual-healthcare-card-tsi)
 
-!!! info "Last checked: 3 December 2026"
-    Rules change. Always check the official source before you book anything. This is not legal advice.
+!!! info "Last checked: 7 December 2026"
+    Steps summarised from the official source linked on this page. Rules change: check it before you book anything. This is not legal advice.
