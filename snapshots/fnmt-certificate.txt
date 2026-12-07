@@ -1,0 +1,64 @@
+Cert. Electrónico Ciudadano
+Certificado Electrónico de Ciudadano
+El Certificado electrónico FNMT de Ciudadano es la certificación electrónica expedida por la FNMT-RCM que vincula a su suscriptor con unos Datos de verificación de Firma y confirma su identidad.
+Este certificado, también conocido como Certificado de Persona Física o de Usuario, es un documento digital que contiene sus datos identificativos. Te permitirá identificarse en Internet e intercambiar información con otras personas y organismos con la garantía de que sólo tú y tu interlocutor pueden acceder a ella.
+Existen cuatro formas distintas para obtener tu Certificado electrónico de Ciudadano como archivo descargable en tu ordenador o dispositivo móvil:
+Con vídeo identificación.
+Obtener Certificado con Vídeo Identificación
+.
+Con acreditación presencial en una oficina.
+Obtener Certificado Presencial
+.
+Utilizando tu DNIe.
+Obtener Certificado con DNIe
+.
+Utilizando tu Dispositivo Móvil.
+Obtener Certificado con Dispositivo Móvil
+.
+Cualquier ciudadano español o extranjero, mayor de edad o menor emancipado que esté en posesión de su DNI o NIE, podrá solicitar y obtener su certificado digital de forma gratuita para firmar y acreditar su identidad de forma segura en Internet.
+El Certificado electrónico de Ciudadano te permitirá realizar trámites de forma segura con la Administración Pública y Entidades Privadas a través de Internet, como por ejemplo:
+Presentación y liquidación de impuestos
+Presentación de recursos y reclamaciones
+Cumplimentación de los datos del censo de población y viviendas
+Consulta e inscripción en el padrón municipal
+Consulta de multas de circulación
+Consulta y trámites para solicitud de subvenciones
+Consulta de asignación de colegios electorales
+Actuaciones comunicadas
+Firma electrónica de documentos y formularios oficiales
+Gracias a tu Certificado FNMT de Ciudadano podrás olvidarte de desplazamientos y esperas innecesarias.
+En el siguiente enlace, se detallan algunos de los servicios ofrecidos al ciudadano por
+Organismos y Entidades
+. El acceso a las páginas web seguras requiere que el navegador desde donde acceda tenga instalado el certificado.
+Información Relacionada
+Recomendación: Custodia de Certificados
+Buenas Prácticas para una correcta Vídeo Identificación
+Manual de Buenas Prácticas
+Utilidad de Firma y Verificación
+Atención a Usuarios
+Certificados electrónicos válidos para el sistema VERI*FACTU
+Sobre la Sede
+Resolución de creación de la Sede
+Resolución creación Registro Electrónico
+Fecha y hora oficial
+Calendario de días inhábiles
+Declaración de Conformidad
+Código Identificación de la FNMT-RCM (DIR3)
+Normativa
+Declaración de Prácticas de Certificación
+Administración digital y Firma electrónica
+Reglamento General de Protección de Datos
+Política Integrada y de Seguridad
+Calidad
+Descargas
+Certificados raíz de la FNMT
+Descarga de Software
+Contratos
+Carta de Servicios
+Otros servicios
+Ofertas de Empleo Público
+Perfil de Contratante
+ACEPTO
+.
+Más Información
+.
