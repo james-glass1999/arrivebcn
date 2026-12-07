@@ -9,4 +9,3 @@ exclude = [
   "^https://icp\\.administracionelectronica\\.gob\\.es",
   "\\$\\{",
 ]
-include_fragments = false
