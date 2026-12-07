@@ -1,0 +1,44 @@
+name: Daily official-page change check
+on:
+  schedule:
+    - cron: "41 5 * * *"
+  workflow_dispatch:
+  push:
+    paths:
+      - "sources.yml"
+      - "scripts/watch_sources.py"
+      - ".github/workflows/watch-sources.yml"
+permissions:
+  contents: write
+  issues: write
+concurrency: watch-sources
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests beautifulsoup4 pyyaml
+      - name: Compare official pages with saved copies
+        run: python scripts/watch_sources.py
+      - name: Save new copies to the repo
+        run: |
+          git config user.name "arrivebcn-watcher"
+          git config user.email "actions@users.noreply.github.com"
+          git add snapshots
+          git diff --cached --quiet || (git commit -m "Update official-page snapshots [skip ci]" && git push)
+      - name: Open an issue for each changed page
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          shopt -s nullglob
+          for f in changes/*.md; do
+            n=$(basename "$f" .md)
+            case "$n" in
+              changed-*) t="Official page changed: ${n#changed-}";;
+              *) t="Official page unreachable: ${n#unreachable-}";;
+            esac
+            gh issue create --title "$t" --body-file "$f" --label official-change || gh issue create --title "$t" --body-file "$f"
+          done
