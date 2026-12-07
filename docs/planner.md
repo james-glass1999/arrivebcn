@@ -6,3 +6,5 @@ The planner asks a few questions and gives you a personal checklist of procedure
 
 It covers EU and non-EU citizens who will work, freelance, study or live on their own means, plus people who only need an NIE. For other cases, see [Other situations](other-situations.md).
 
+[Versión en español del planificador](/tool/es/)
+

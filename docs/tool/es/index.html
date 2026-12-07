@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg">
+<link rel="icon" type="image/png" href="../../assets/favicon.png">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<title>Planificador de trámites en Barcelona</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/*
+VOICE: calm, practical, a helpful friend who has done this before
+IDEA: a city-hall "expedient" folder — questions on the left, your stamped route on the right
+PICTURE: the live checklist itself, a numbered route with stamp-like markers
+COLOUR and TYPE: white ground, ink, flat Mediterranean blue band, warm orange accent; Archivo + Inter
+LAYOUT: yellow header band; two columns (questions | route); stacks under 860px
+*/
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#121214);--ink:light-dark(#18181b,#f1f0ec);--muted:light-dark(#5b5b63,#a8a7a2);
+--line:light-dark(#e4e2dc,#2c2c31);--card:light-dark(#ffffff,#1b1b1f);--soft:light-dark(#f6f5f1,#1d1d21);
+--yel:#0B4F8A;--yelInk:#ffffff;--red:light-dark(#C4561E,#F2A070);--done:light-dark(#1f7a4d,#4fd194)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,Inter,sans-serif;margin:0;text-wrap:balance}
+.band{padding:clamp(24px,4vw,56px) max(5vw,16px)}
+header.band{background:var(--yel);color:var(--yelInk);padding-bottom:clamp(20px,3vw,36px)}
+header h1{font-size:clamp(32px,5vw,50px);line-height:1.05;font-weight:800;max-width:18ch}
+header p{max-width:62ch;margin:12px 0 0;font-size:17px}
+.proto{display:inline-block;margin-top:14px;font-size:13px;background:var(--yelInk);color:var(--yel);padding:4px 10px;border-radius:4px}
+.wrap{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(20px,3vw,40px)}
+@media(max-width:860px){.wrap{grid-template-columns:minmax(0,1fr)}}
+.q{background:var(--soft);border:1px solid var(--line);border-radius:10px;padding:20px;align-self:start}
+@media(min-width:861px){.q{position:sticky;top:16px}}
+fieldset{border:0;margin:0 0 18px;padding:0}
+legend{font-weight:600;margin-bottom:8px;font-size:16px}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opts label{display:flex;align-items:center;min-height:44px;padding:8px 14px;border:1.5px solid var(--line);border-radius:999px;background:var(--card);cursor:pointer;font-size:15px}
+.opts input{position:absolute;opacity:0;pointer-events:none}
+.opts label:has(input:checked){border-color:var(--ink);background:var(--ink);color:var(--bg)}
+.opts label:has(input:focus-visible){outline:3px solid var(--red);outline-offset:2px}
+.hide{display:none}
+.route-head{display:flex;flex-wrap:wrap;gap:12px;align-items:end;justify-content:space-between;margin-bottom:14px}
+.route-head h2{font-size:clamp(24px,3vw,32px);line-height:1.1}
+.meter{height:8px;background:var(--line);border-radius:99px;overflow:hidden;margin:6px 0 4px;width:220px;max-width:100%}
+.meter i{display:block;height:100%;background:var(--done);width:0;transition:width .3s}
+.small{font-size:13px;color:var(--muted)}
+button{font:inherit;min-height:44px;padding:8px 16px;border-radius:8px;border:1.5px solid var(--ink);background:var(--bg);color:var(--ink);cursor:pointer;font-weight:600}
+button:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+ol.route{list-style:none;margin:0;padding:0;counter-reset:s}
+ol.route>li{position:relative;padding:0 0 22px 64px;counter-increment:s}
+ol.route>li::before{content:counter(s);position:absolute;left:0;top:0;width:44px;height:44px;border-radius:50%;border:2.5px solid var(--red);color:var(--red);display:grid;place-items:center;font:800 18px Archivo,sans-serif;transform:rotate(-8deg);background:var(--bg)}
+ol.route>li::after{content:"";position:absolute;left:21px;top:48px;bottom:4px;border-left:2px dashed var(--line)}
+ol.route>li:last-child::after{display:none}
+ol.route>li.ok::before{content:"✓";border-color:var(--done);color:var(--done)}
+.step{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.step h3{font-size:19px;line-height:1.25;display:flex;gap:10px;justify-content:space-between;align-items:start}
+.step p{margin:8px 0 0}
+.tag{font:600 12px Inter,sans-serif;padding:3px 8px;border-radius:4px;background:var(--soft);color:var(--muted);white-space:nowrap}
+.step ul{margin:8px 0 0;padding-left:20px}
+.step a{color:var(--red);font-weight:600}
+.tip{margin-top:10px;padding:10px 12px;border-left:3px solid var(--yel);background:var(--soft);font-size:15px}
+.chk{display:flex;align-items:center;gap:10px;margin-top:12px;min-height:44px;cursor:pointer;font-weight:500}
+.chk input{width:22px;height:22px;accent-color:var(--done)}
+ol.route>li.ok .step{opacity:.65}
+.empty{padding:28px;border:2px dashed var(--line);border-radius:10px;color:var(--muted)}
+.other{max-width:1240px;margin:0 auto}
+.other h2{font-size:clamp(24px,3vw,32px);line-height:1.1;margin-bottom:6px}
+.other>p{margin:0 0 18px;color:var(--muted);max-width:70ch}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--yel);border-radius:10px;padding:16px 18px}
+.card h3{font-size:17px;line-height:1.3}
+.card p{margin:6px 0 8px;font-size:15px}
+.card.wide{grid-column:1/-1}
+.mini{margin:6px 0 8px;padding-left:20px;font-size:15px}.mini li{margin-bottom:4px}
+.card a{color:var(--red);font-weight:600;display:inline-block;margin:2px 12px 2px 0}
+footer{border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
+footer p{max-width:80ch;margin:0 auto 8px}
+#toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:8px;opacity:0;transition:opacity .2s;pointer-events:none}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header class="band">
+  <p style="margin:0 0 14px;font-size:15px"><a href="../../es/" style="color:inherit;font-weight:600">← Volver a ArriveBCN</a></p>
+  <h1>Tus trámites en Barcelona, en el orden correcto</h1>
+  <p>Responde unas preguntas y obtén tu lista personal: qué trámites necesitas, en qué orden, qué llevar y dónde pedir cita.</p>
+  <span class="proto">Revisado con fuentes oficiales el 7 de diciembre de 2026 · no es asesoramiento legal</span>
+</header>
+
+<main class="band">
+ <div class="wrap">
+  <form class="q" id="f" aria-label="Tu situación">
+   <fieldset><legend>1. ¿De dónde es tu pasaporte?</legend><div class="opts">
+    <label><input type="radio" name="nat" value="eu" checked>UE, EEE o Suiza</label>
+    <label><input type="radio" name="nat" value="non">Fuera de la UE (incl. Reino Unido, si llegas ahora)</label></div></fieldset>
+
+   <fieldset><legend>2. ¿Qué vas a hacer aquí?</legend><div class="opts">
+    <label><input type="radio" name="act" value="emp" checked>Trabajar para una empresa</label>
+    <label><input type="radio" name="act" value="free">Trabajar como autónomo</label>
+    <label><input type="radio" name="act" value="stu">Estudiar</label>
+    <label><input type="radio" name="act" value="means">Vivir de mis propios medios</label>
+    <label><input type="radio" name="act" value="nie">Solo necesito un NIE (p. ej., comprar una vivienda)</label></div></fieldset>
+
+   <fieldset id="visaQ" class="hide"><legend>3. ¿Ya tienes visado o autorización de residencia española?</legend><div class="opts">
+    <label><input type="radio" name="visa" value="yes">Sí</label>
+    <label><input type="radio" name="visa" value="no" checked>Todavía no</label></div></fieldset>
+
+   <fieldset id="homeQ"><legend><span id="hn">3</span>. ¿Dónde vas a vivir?</legend><div class="opts">
+    <label><input type="radio" name="home" value="rent" checked>Con mi propio contrato de alquiler</label>
+    <label><input type="radio" name="home" value="room">En una habitación o con otra persona</label></div></fieldset>
+
+   <p class="small">Tus respuestas se quedan en este navegador.</p>
+  </form>
+
+  <section aria-live="polite">
+   <div class="route-head">
+    <div><h2 id="rt">Tu ruta</h2>
+     <div class="meter"><i id="bar"></i></div><div class="small" id="prog"></div></div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap"><button type="button" id="copy">Copiar lista</button><button type="button" id="reset">Borrar marcas</button></div>
+   </div>
+   <ol class="route" id="route"></ol>
+  </section>
+ </div>
+</main>
+
+<section class="band other" aria-labelledby="oth">
+ <h2 id="oth">Otras situaciones</h2>
+ <p>Estas situaciones siguen otra ruta. Cada una enlaza a la página oficial o a un servicio público y gratuito de asesoramiento.</p>
+ <div class="cards">
+  <div class="card"><h3>Has solicitado la regularización extraordinaria</h3><p>El plazo terminó el 30 de junio de 2026. Si la solicitaste, la guía del Ayuntamiento explica cómo seguir tu solicitud, tus derechos mientras esperas y qué hacer cuando te la aprueben. ¿No la solicitaste o no sabes en qué situación estás? Consulta al SAIER.</p><a href="https://bcnroc.ajuntament.barcelona.cat/items/7cd43263-9d0c-4c16-8400-e36201cbb86d" target="_blank" rel="noopener">Guía para solicitantes ↗</a><a href="https://ajuntament.barcelona.cat/novaciutadania/en/care-service-immigrants-emigrants-and-refugees-saier" target="_blank" rel="noopener">SAIER ↗</a></div>
+  <div class="card"><h3>Pides asilo o protección internacional</h3><p>Habla primero con el SAIER: orientación jurídica gratuita, acogida social e intérpretes. Pide cita telefónica en línea o llama al 93 153 28 00. Casos urgentes: sin cita en c/ Tarragona 141, de lunes a viernes, de 9 a 15 h. Ve temprano: las plazas son limitadas.</p><a href="https://ajuntament.barcelona.cat/novaciutadania/en/care-service-immigrants-emigrants-and-refugees-saier" target="_blank" rel="noopener">SAIER ↗</a></div>
+  <div class="card"><h3>Familiar no comunitario de un ciudadano de la UE</h3><p>Solicitas la tarjeta de residencia de familiar de ciudadano de la UE (formulario EX-19), no la TIE normal. Plazo: 3 meses desde tu llegada; tasa: 12 €. Tu familiar de la UE debe tener ya su NIE verde y tenéis que estar empadronados en el mismo domicilio.</p><a href="https://www.barcelona.cat/internationalwelcome/en/residence-card-family-members-eu-nationals" target="_blank" rel="noopener">Página oficial ↗</a></div>
+  <div class="card"><h3>Británicos residentes desde antes de 2021</h3><p>Te protege el Acuerdo de Retirada. Con el nuevo Sistema de Entradas y Salidas de la UE, necesitas la TIE del Acuerdo de Retirada para evitar los nuevos controles fronterizos. Los británicos que llegan ahora siguen la ruta de fuera de la UE.</p><a href="https://www.inclusion.gob.es/en/brexit" target="_blank" rel="noopener">Página oficial ↗</a></div>
+  <div class="card"><h3>Contratar a alguien en proceso de regularización</h3><p>El Ayuntamiento tiene una guía para empresas sobre documentos, seguimiento de solicitudes y ayudas a la contratación.</p><a href="https://bcnroc.ajuntament.barcelona.cat/items/10db147c-e0aa-4f78-a28f-77baffe90751" target="_blank" rel="noopener">Guía para empresas ↗</a></div>
+  <div class="card"><h3>Te mudas a Barcelona desde otro lugar de España</h3><p>Empadrónate en tu nuevo domicilio. Tu NIE, tu TIE y tu número de la Seguridad Social no cambian.</p><a href="https://www.barcelona.cat/internationalwelcome/en/procedure/registration-municipal-register-residents-city-barcelona" target="_blank" rel="noopener">Padrón ↗</a></div>
+  <div class="card"><h3>Vienes con hijos</h3><p>Empadrónalos contigo. ¿Llegas a mitad de curso? Pide plaza escolar en línea (de 3 a 16 años); normalmente responden en dos semanas. El Consorci d&#39;Educació de Barcelona te ayuda con cita previa. Cada hijo necesita su propia tarjeta sanitaria.</p><a href="https://www.barcelona.cat/internationalwelcome/en/procedure/schooling-newly-arrived-students" target="_blank" rel="noopener">Escolarización ↗</a></div>
+  <div class="card wide"><h3>Conducir aquí</h3><p>Lo que necesitas depende del país que expidió tu permiso. Cuando ya vives aquí, tienes un tiempo limitado para actuar.</p>
+   <ul class="mini">
+    <li><strong>Permiso UE/EEE:</strong> sigue siendo válido; el canje es voluntario. Si no tiene fecha de caducidad, debes renovarlo a los 2 años de fijar tu residencia.</li>
+    <li><strong>País con convenio</strong> (p. ej., Argentina, Brasil, Chile, Colombia, Marruecos, Perú, Turquía, Ucrania): válido 6 meses desde que obtienes la residencia; después debes canjearlo. Consulta la lista completa de la DGT.</li>
+    <li><strong>Permiso del Reino Unido:</strong> válido 6 meses desde tu llegada o desde que obtienes la residencia; después, canjéalo.</li>
+    <li><strong>Andorra, Corea, Japón, Suiza, Mónaco:</strong> se pueden canjear, con requisitos administrativos adicionales.</li>
+    <li><strong>Sin convenio:</strong> no se puede canjear; necesitas sacar el permiso español (examen teórico y práctico).</li>
+   </ul>
+   <p><strong>Cómo canjearlo:</strong> pide cita a la DGT en línea o en el 060, espera a que la consulta de tu permiso diga «Contestado» y lleva la solicitud, tu documento de identidad, el de residencia, el permiso original, una foto, la tasa (28,87 € para coche) y, si es de fuera de la UE, un informe médico. Los permisos de coche y moto no necesitan examen. Solo se canjean permisos en formato tarjeta obtenidos antes de tener la residencia. Te dan un permiso provisional ese día y el definitivo llega por correo en unas 6 semanas.</p>
+   <a href="https://www.barcelona.cat/internationalwelcome/en/procedure/exchange-driving-licences" target="_blank" rel="noopener">Canje de permisos ↗</a><a href="https://www.dgt.es/nuestros-servicios/permisos-de-conducir/permisos-extranjeros-y-de-fuerzas-y-cuerpos-de-seguridad/canjes-de-permisos/paises-con-convenio-de-canjes/" target="_blank" rel="noopener">Lista de países de la DGT ↗</a></div>
+  <div class="card"><h3>Renovar una autorización o no sabes qué ruta te corresponde</h3><p>Las normas dependen de tu caso concreto. El SAIER asesora gratis sobre extranjería a cualquier persona que viva en Barcelona; pide cita telefónica antes.</p><a href="https://ajuntament.barcelona.cat/novaciutadania/en/care-service-immigrants-emigrants-and-refugees-saier" target="_blank" rel="noopener">SAIER ↗</a><a href="https://www.barcelona.cat/internationalwelcome/en/procedures/immigration-and-identification-id-procedures" target="_blank" rel="noopener">Todos los trámites ↗</a></div>
+ </div>
+</section>
+
+<footer class="band">
+ <p><strong>ArriveBCN es una guía independiente: no es una web oficial ni ofrece asesoramiento legal.</strong> Cada paso enlaza a su fuente oficial (la mayoría en inglés): consúltala antes de pedir cita. Para tu caso concreto, pregunta al SAIER, a Barcelona Activa, a una gestoría o a un abogado de extranjería.</p>
+ <p>Revisado con fuentes oficiales el 7 de diciembre de 2026. Las páginas oficiales se vigilan a diario. <a href="../" style="color:var(--red)">English version</a></p>
+</footer>
+<div id="toast" role="status"></div>
+
+<script>
+{
+const L={
+ imm:'https://www.barcelona.cat/internationalwelcome/en/procedures/immigration-and-identification-id-procedures',
+ padron:'https://www.barcelona.cat/internationalwelcome/en/procedure/registration-municipal-register-residents-city-barcelona',
+ eu:'https://www.barcelona.cat/internationalwelcome/en/procedure/certificate-registration-eu-national-green-nie',
+ tie:'https://www.barcelona.cat/internationalwelcome/en/identity-card-foreign-nationals-tie',
+ nie:'https://sede.policia.gob.es/portalCiudadano/_es/tramites_extranjeria_tramite_asignacion_nie.php',
+ ss:'https://www.barcelona.cat/internationalwelcome/en/procedure/obtaining-social-security-number-nuss',
+ m036:'https://sede.agenciatributaria.gob.es/Sede/censos-nif-domicilio-fiscal/tramites-censales-relacionados-empresarios-profesionales-retenedores.html',
+ ssg:'https://revista.seg-social.es/-/guia-para-darte-de-alta-en-la-seguridad-social-como-trabajador-autonomo',
+ fnmt:'https://www.sede.fnmt.gob.es/certificados/persona-fisica',
+ tsi:'https://www.barcelona.cat/internationalwelcome/en/procedure/individual-healthcare-card-tsi'
+};
+const S={
+ visa:{t:'Consigue tu visado o autorización de residencia',w:'Consulado de España',d:'Si no eres de la UE, necesitas un visado nacional para quedarte más de 90 días a trabajar, estudiar o vivir. Se pide en el consulado de España del país donde vives. El tipo depende de tu plan: estudios, trabajo por cuenta propia, nómada digital, profesional altamente cualificado, etc.',b:['Pasaporte','Prueba del motivo (admisión, oferta de trabajo, plan de negocio, ingresos)','Seguro médico y certificado de antecedentes penales, según el visado','Traducciones juradas y apostillas de los documentos extranjeros'],l:L.imm,tip:'Para trabajar como autónomo necesitas una autorización específica, como la de cuenta propia o la de nómada digital. Cada consulado tiene su propia página de requisitos: consulta la tuya.'},
+ nie:{t:'Pide un número NIE (no residente)',w:'Policía, con cita',d:'El NIE es tu número de identidad de extranjero. Sin residencia, puedes pedirlo por un motivo concreto, como comprar una vivienda.',b:['Formulario EX-15 por duplicado','Pasaporte y una copia','Tasa modelo 790, código 012, pagada en un banco','Prueba del motivo por el que lo necesitas'],l:L.nie,tip:'En Barcelona hay pocas citas. Mira a primera hora de la mañana y sé flexible con la oficina.'},
+ padron:{t:'Empadrónate en tu domicilio',w:'Ayuntamiento (OAC)',d:'Empadronarte es gratis y te abre la puerta a casi todo lo demás: residencia, tarjeta sanitaria, colegios. Puedes hacerlo en línea con identificación digital, en persona con cita o por teléfono (010).',b:['Pasaporte o documento nacional de identidad (fuera de la UE: pasaporte o TIE)','HOME_DOC','HOME_EXTRA'],l:L.padron,tip:'Pide el volante de empadronamiento el mismo día: otras oficinas lo piden con menos de 3 meses. Renuévalo cada 2 años (fuera de la UE sin residencia de larga duración) o cada 5 años (UE con NIE verde).'},
+ ss:{t:'Consigue tu número de la Seguridad Social',w:'En línea, Import@ss',d:'Lo necesitas antes de empezar a trabajar, por cuenta ajena o como autónomo, y antes de tu registro de residencia si vas a trabajar. Solo en línea, gratis e inmediato. Tu empresa también puede pedirlo por ti.',b:['Pasaporte (UE) o NIE','Fuera de la UE: pasaporte + resolución de la autorización de residencia y trabajo','Formulario TA1, solo si lo pides con pasaporte no comunitario o NIE'],l:L.ss,tip:'¿No tienes certificado digital? Con NIE puedes entrar con un código por SMS.'},
+ auto:{t:'Date de alta como autónomo',w:'Hacienda + Seguridad Social',d:'Dos altas antes de empezar a trabajar: la censal en la Agencia Tributaria y después la del régimen de autónomos (RETA) en la Seguridad Social.',b:['Modelo 036 (el modelo 037 se suprimió en febrero de 2025)','Antes, el modelo 030 si no tienes NIF','Alta en el RETA en la app o web Importass: Servicios → Altas, bajas y modificaciones → Alta en trabajo autónomo (6 pasos guiados)','Tu epígrafe del IAE y una cuenta bancaria española'],l:L.m036,tip:'Pide la tarifa plana al darte de alta en el RETA: 80 €/mes (unos 88,64 € en 2026 con el MEI) durante 12 meses, si no has sido autónomo en los últimos 2 años. Puedes ampliarla 12 meses más si tus rendimientos netos no llegan al salario mínimo. Necesitas NIE para darte de alta en Hacienda. Si eres de la UE y no lo tienes, normalmente puedes pedirlo con el EX-15 (motivo: intereses profesionales), en una comisaría aquí o en un consulado de España antes de venir. Confirma tu caso con la Oficina de Atención a las Empresas de Barcelona Activa.'},
+ euc:{t:'Regístrate como residente de la UE (NIE verde)',w:'Policía, con cita',d:'¿Te quedas más de tres meses? Regístrate como residente en los 3 meses siguientes a tu llegada. El certificado, con tu NIE, te lo dan en el momento.',b:['Formulario EX-18 por duplicado','Pasaporte o documento nacional de identidad','Volante de empadronamiento','Tasa modelo 790, código 012 (12 €), pagada antes de la cita','ACT_PROOF'],l:L.eu,tip:'Lleva originales y copias. Los documentos que no estén en español necesitan traducción jurada, salvo los formularios multilingües de la UE.'},
+ tie:{t:'Consigue tu tarjeta de identidad de extranjero (TIE)',w:'Policía, con cita',d:'La TIE es la tarjeta física de los residentes de fuera de la UE. Pídela en el mes siguiente a tu llegada. En la cita te toman las huellas y la tarjeta está lista en unos 45 días.',b:['Formulario EX-17 (estudiantes, autónomos) o MI-TIE (nómadas digitales, inversores, altamente cualificados)','Pasaporte con el sello de entrada','Volante de empadronamiento (no hace falta en los perfiles MI-TIE)','Foto reciente en color con fondo blanco','Tasa modelo 790, código 012 (16–21,87 €)'],l:L.tie,tip:'Las citas se agotan rápido. Pídela nada más llegar y paga la tasa antes de ir.'},
+ cert:{t:'Consigue un certificado digital o Cl@ve',w:'FNMT, en línea + identificación',d:'No es obligatorio, pero te permite hacer casi todos los trámites en línea: padrón, Hacienda, Seguridad Social, citas. Gratis.',b:['NIE','Identificación en una oficina o por videollamada'],l:L.fnmt,tip:'Hazlo pronto. Te ahorrará horas de colas.'},
+ tsi:{t:'Consigue tu tarjeta sanitaria (TSI)',w:'Tu CAP',d:'Tu tarjeta sanitaria pública en Cataluña, en el centro de atención primaria (CAP) de tu domicilio. Si cotizas a la Seguridad Social, tienes derecho a la asistencia sanitaria desde el día siguiente.',b:['Solicitud firmada','NIE, TIE o pasaporte','Volante de empadronamiento de menos de 3 meses','Documento de afiliación a la Seguridad Social'],l:L.tsi,tip:'¿No trabajas ni cotizas? Antes necesitas el reconocimiento del derecho a la asistencia sanitaria, 3 meses empadronado e ingresos por debajo de un límite.'},
+ stu:{t:'Contrata un seguro médico para tu estancia',w:'Aseguradora',d:'STU_DESC',b:['STU_DOC','Certificado de la póliza, en español si es posible'],l:L.eu,tip:'Comprueba exactamente qué cobertura exige tu certificado o visado antes de contratar.'}
+};
+const actProof={emp:'Prueba de trabajo: certificado de la empresa, contrato registrado o alta en la Seguridad Social',free:'Prueba de actividad por cuenta propia: alta censal en Hacienda o alta en el RETA',stu:'Matrícula + seguro médico + prueba de medios económicos',means:'Prueba de medios económicos suficientes + seguro médico con cobertura en España'};
+const f=document.getElementById('f'),route=document.getElementById('route');
+let done={};try{done=JSON.parse(localStorage.getItem('bpp-done')||'{}');const a=JSON.parse(localStorage.getItem('bpp-ans')||'null');if(a)for(const k in a){const i=f.querySelector(`input[name=${k}][value=${a[k]}]`);if(i)i.checked=true}}catch(e){}
+const val=n=>f.querySelector(`input[name=${n}]:checked`)?.value;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function plan(nat,act,visa){
+ if(act==='nie')return['nie','cert'];
+ const r=[],work=act==='emp'||act==='free';
+ if(act==='stu'||act==='means')r.push('stu');
+ if(nat==='non'&&visa!=='yes')r.push('visa');
+ r.push('padron');
+ if(work)r.push('ss');
+ if(nat==='eu'){if(act==='free')r.push('auto');r.push('euc')}
+ else{r.push('tie');if(act==='free')r.push('auto')}
+ r.push('cert','tsi');
+ return r;
+}
+let cur=[];
+function render(){
+ const nat=val('nat'),act=val('act'),visa=val('visa'),home=val('home');
+ document.getElementById('visaQ').classList.toggle('hide',nat!=='non'||act==='nie');
+ document.getElementById('homeQ').classList.toggle('hide',act==='nie');
+ document.getElementById('hn').textContent=(nat==='non'&&act!=='nie')?'4':'3';
+ cur=plan(nat,act,visa);
+ route.innerHTML=cur.map((k,i)=>{const s=S[k];
+  const sub={HOME_DOC:home==='room'?'Autorización firmada del inquilino o propietario, con copia de su documento':'Contrato de alquiler de al menos 3 meses (o último recibo del alquiler o de un suministro)',HOME_EXTRA:home==='room'?'Solo pueden autorizarte el propietario, el inquilino o tu pareja/padre o madre empadronados':'Prórroga del contrato, si se ha renovado',ACT_PROOF:actProof[act]||'Prueba de trabajo, estudios o medios',STU_DOC:nat==='eu'?(act==='stu'?'Tarjeta Sanitaria Europea o seguro privado':'Seguro médico con cobertura en España'):'Póliza privada: cobertura completa, sin copagos, con repatriación'};
+  const desc=k==='stu'?(nat==='eu'?'Los estudiantes de la UE y quienes viven de sus propios medios necesitan cobertura sanitaria en España para registrarse como residentes.':'Los estudiantes de fuera de la UE y quienes viven de sus propios medios necesitan un seguro médico privado para el visado y la residencia. Los consulados suelen pedir 12 meses pagados por adelantado.'):s.d;
+  const b=s.b.map(x=>sub[x]||x);
+  return `<li class="${done[k]?'ok':''}"><div class="step"><h3>${esc(s.t)}<span class="tag">${esc(s.w)}</span></h3><p>${esc(desc)}</p><ul>${b.map(x=>`<li>${esc(x)}</li>`).join('')}</ul><div class="tip"><strong>Consejo:</strong> ${esc(s.tip)}</div><p><a href="${s.l}" target="_blank" rel="noopener">Fuente oficial ↗</a></p><label class="chk"><input type="checkbox" data-k="${k}" ${done[k]?'checked':''}>Hecho</label></div></li>`}).join('');
+ const n=cur.filter(k=>done[k]).length;
+ document.getElementById('bar').style.width=(cur.length?n/cur.length*100:0)+'%';
+ document.getElementById('prog').textContent=`${n} de ${cur.length} pasos hechos`;
+ document.getElementById('rt').textContent=`Tu ruta: ${cur.length} pasos`;
+ try{localStorage.setItem('bpp-ans',JSON.stringify({nat,act,visa,home}))}catch(e){}
+}
+function save(){try{localStorage.setItem('bpp-done',JSON.stringify(done))}catch(e){}}
+f.addEventListener('change',render);
+route.addEventListener('change',e=>{const k=e.target.dataset.k;if(!k)return;done[k]=e.target.checked;save();render()});
+document.getElementById('reset').addEventListener('click',()=>{done={};save();render()});
+const toast=m=>{const t=document.getElementById('toast');t.textContent=m;t.style.opacity=1;setTimeout(()=>t.style.opacity=0,1800)};
+document.getElementById('copy').addEventListener('click',async()=>{
+ const txt='Mi ruta de trámites en Barcelona\n\n'+cur.map((k,i)=>`${done[k]?'[x]':'[ ]'} ${i+1}. ${S[k].t} (${S[k].w})\n    ${S[k].l}`).join('\n');
+ try{await navigator.clipboard.writeText(txt);toast('Lista copiada')}catch(e){toast('No se puede copiar aquí')}
+});
+render();
+}
+</script>
+</body>
+</html>
