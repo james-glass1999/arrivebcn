@@ -4,6 +4,9 @@ site_description: Your Barcelona paperwork, in the right order. Clear, checked g
 
 theme:
   name: material
+  custom_dir: overrides
+  logo: assets/logo.svg
+  favicon: assets/favicon.png
   language: en
   palette:
     - scheme: default
