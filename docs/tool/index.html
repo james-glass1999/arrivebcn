@@ -11,13 +11,13 @@
 VOICE: calm, practical, a helpful friend who has done this before
 IDEA: a city-hall "expedient" folder — questions on the left, your stamped route on the right
 PICTURE: the live checklist itself, a numbered route with stamp-like markers
-COLOUR and TYPE: white ground, ink, flat Senyera yellow band, one sharp red; Archivo + Inter
+COLOUR and TYPE: white ground, ink, flat Mediterranean blue band, warm orange accent; Archivo + Inter
 LAYOUT: yellow header band; two columns (questions | route); stacks under 860px
 */
 :root{color-scheme:light dark;
 --bg:light-dark(#ffffff,#121214);--ink:light-dark(#18181b,#f1f0ec);--muted:light-dark(#5b5b63,#a8a7a2);
 --line:light-dark(#e4e2dc,#2c2c31);--card:light-dark(#ffffff,#1b1b1f);--soft:light-dark(#f6f5f1,#1d1d21);
---yel:#f6c445;--yelInk:#1a1400;--red:light-dark(#c8102e,#ff5a6e);--done:light-dark(#1f7a4d,#4fd194)}
+--yel:#0B4F8A;--yelInk:#ffffff;--red:light-dark(#C4561E,#F2A070);--done:light-dark(#1f7a4d,#4fd194)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
@@ -47,11 +47,11 @@ legend{font-weight:600;margin-bottom:8px;font-size:16px}
 button{font:inherit;min-height:44px;padding:8px 16px;border-radius:8px;border:1.5px solid var(--ink);background:var(--bg);color:var(--ink);cursor:pointer;font-weight:600}
 button:focus-visible{outline:3px solid var(--red);outline-offset:2px}
 ol.route{list-style:none;margin:0;padding:0;counter-reset:s}
-ol.route li{position:relative;padding:0 0 22px 64px;counter-increment:s}
-ol.route li::before{content:counter(s);position:absolute;left:0;top:0;width:44px;height:44px;border-radius:50%;border:2.5px solid var(--red);color:var(--red);display:grid;place-items:center;font:800 18px Archivo,sans-serif;transform:rotate(-8deg);background:var(--bg)}
-ol.route li::after{content:"";position:absolute;left:21px;top:48px;bottom:4px;border-left:2px dashed var(--line)}
-ol.route li:last-child::after{display:none}
-ol.route li.ok::before{content:"✓";border-color:var(--done);color:var(--done)}
+ol.route>li{position:relative;padding:0 0 22px 64px;counter-increment:s}
+ol.route>li::before{content:counter(s);position:absolute;left:0;top:0;width:44px;height:44px;border-radius:50%;border:2.5px solid var(--red);color:var(--red);display:grid;place-items:center;font:800 18px Archivo,sans-serif;transform:rotate(-8deg);background:var(--bg)}
+ol.route>li::after{content:"";position:absolute;left:21px;top:48px;bottom:4px;border-left:2px dashed var(--line)}
+ol.route>li:last-child::after{display:none}
+ol.route>li.ok::before{content:"✓";border-color:var(--done);color:var(--done)}
 .step{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
 .step h3{font-size:19px;line-height:1.25;display:flex;gap:10px;justify-content:space-between;align-items:start}
 .step p{margin:8px 0 0}
@@ -61,7 +61,7 @@ ol.route li.ok::before{content:"✓";border-color:var(--done);color:var(--done)}
 .tip{margin-top:10px;padding:10px 12px;border-left:3px solid var(--yel);background:var(--soft);font-size:15px}
 .chk{display:flex;align-items:center;gap:10px;margin-top:12px;min-height:44px;cursor:pointer;font-weight:500}
 .chk input{width:22px;height:22px;accent-color:var(--done)}
-li.ok .step{opacity:.65}
+ol.route>li.ok .step{opacity:.65}
 .empty{padding:28px;border:2px dashed var(--line);border-radius:10px;color:var(--muted)}
 .other{max-width:1240px;margin:0 auto}
 .other h2{font-size:clamp(24px,3vw,32px);line-height:1.1;margin-bottom:6px}
@@ -84,7 +84,7 @@ footer p{max-width:80ch;margin:0 auto 8px}
   <p style="margin:0 0 14px;font-size:15px"><a href="../" style="color:inherit;font-weight:600">← Back to ArriveBCN</a></p>
   <h1>Your Barcelona paperwork, in the right order</h1>
   <p>Answer a few questions and get a personal checklist: which procedures you need, in what order, what to bring, and where to book.</p>
-  <span class="proto">Prototype · sample content, not legal advice · verify every step with the official source</span>
+  <span class="proto">Checked against official sources on 3 December 2026 · not legal advice</span>
 </header>
 
 <main class="band">
