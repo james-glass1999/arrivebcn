@@ -3,3 +3,12 @@
   <link rel="icon" type="image/svg+xml" href="{{ 'assets/favicon.svg' | url }}">
   <link rel="apple-touch-icon" href="{{ 'assets/apple-touch-icon.png' | url }}">
 {% endblock %}
+{% block content %}
+  {% if config.theme.language == "es" and not page.file.src_uri.endswith(".es.md") %}
+  <div class="admonition note">
+    <p class="admonition-title">Esta página aún no está traducida</p>
+    <p>Por ahora se muestra en inglés. Estamos traduciendo las guías; mientras tanto, el <a href="{{ 'tool/es/' | url }}">planificador</a> ya está en español.</p>
+  </div>
+  {% endif %}
+  {{ super() }}
+{% endblock %}
