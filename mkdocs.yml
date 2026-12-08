@@ -44,6 +44,7 @@ plugins:
             Guides (all of Spain): Guías (toda España)
             Other situations: Otras situaciones
             About: Acerca de
+            Tax: Impuestos
 extra_css:
   - stylesheets/extra.css
 markdown_extensions:
@@ -64,6 +65,7 @@ nav:
       - Register as autónomo: guides/autonomo.md
       - Digital certificate: guides/digital-certificate.md
       - Driving licence: guides/driving-licence.md
+      - Tax: guides/tax.md
   - Barcelona:
       - barcelona/index.md
       - Padrón (empadronamiento): barcelona/padron.md

@@ -12,3 +12,4 @@ These procedures work the same way everywhere in Spain. For Barcelona-specific s
 | [Autónomo](autonomo.md) | Freelancers |
 | [Digital certificate](digital-certificate.md) | Recommended for everyone |
 | [Driving licence](driving-licence.md) | Anyone who drives |
+| [Tax](tax.md) | Anyone who becomes tax resident, works or has assets abroad |

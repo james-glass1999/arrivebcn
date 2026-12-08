@@ -49,3 +49,12 @@
 - name: flat-rate
   url: https://www.seg-social.es/wps/portal/wss/internet/HerramientasWeb/9d2fd4f1-ab0f-42a6-8d10-2e74b378ee24/mas_informacion
   guide: docs/guides/autonomo.md
+- name: tax-residence
+  url: https://sede.agenciatributaria.gob.es/Sede/en_gb/no-residentes/residencia-personas-fisicas-juridicas/persona-fisica-residente-espana.html
+  guide: docs/guides/tax.md
+- name: special-regime-new-arrivals
+  url: https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/manual-tributacion-no-residentes/regimenes-opcionales/regimen-especial-impatriados.html
+  guide: docs/guides/tax.md
+- name: modelo-720
+  url: https://sede.agenciatributaria.gob.es/Sede/procedimientoini/GI34.shtml
+  guide: docs/guides/tax.md
