@@ -1,0 +1,44 @@
+# TIE: tarjeta de identidad de extranjero (fuera de la UE)
+
+La TIE es la tarjeta física de los residentes de fuera de la UE. Muestra tu NIE y acredita que puedes estar en España más de seis meses. Por sí sola no te da derecho a trabajar: eso depende de tu autorización de residencia.
+
+## Antes de empezar
+
+- Ten aprobado tu [visado o autorización de residencia](visas.md). La TIE es el último paso, no una forma de obtener el permiso.
+- Empadrónate en el [padrón](../barcelona/padron.md) (no hace falta en los perfiles de la Ley de Emprendedores).
+- **Si vas a trabajar:** consigue tu [número de la Seguridad Social](social-security.md).
+
+## Paso a paso
+
+1. **Elige el formulario correcto** y rellénalo por duplicado:
+    - **EX-17:** estudiantes y trabajadores por cuenta propia
+    - **MI-TIE:** inversores, emprendedores, profesionales altamente cualificados, investigadores, traslados intraempresariales, nómadas digitales y sus familiares
+2. **Pide cita** en la [web de cita previa](https://icp.administracionelectronica.gob.es/icpplus/index.html): elige **Barcelona** y después:
+    - Perfiles EX-17: *POLICIA-TOMA DE HUELLAS (EXPEDICIÓN DE TARJETA) Y RENOVACIÓN DE TARJETA DE LARGA DURACIÓN*
+    - Perfiles MI-TIE: *POLICIA-EXPEDICIÓN DE TARJETAS CUYA AUTORIZACIÓN RESUELVE LA DIRECCIÓN GENERAL DE MIGRACIONES*
+3. **Paga la tasa antes de la cita** con el modelo 790, código 012, marcando el tipo de tarjeta correcto.
+4. **Acude a la cita en persona.** Entregas los documentos y te toman las huellas. Te dan un resguardo que indica dónde recoger la tarjeta.
+5. **Recoge tu TIE** pasados unos 40 días, con tu pasaporte y el resguardo.
+
+## Qué llevar
+
+- Formulario de solicitud (dos copias, firmadas)
+- Pasaporte con el sello de entrada
+- Justificante del pago de la tasa
+- Foto de carné reciente, en color y con fondo blanco
+- Volante de empadronamiento (no en los perfiles MI-TIE)
+- Copia de la resolución que te concede la autorización de residencia
+- Justificante de la cita
+
+## Coste y plazos
+
+| | |
+|---|---|
+| Tasa | 21,87 € (larga duración), 16–20 € (otras tarjetas) |
+| Plazo | En el mes siguiente a tu llegada o a la concesión de la autorización |
+| Tiempo | Unos 45 días |
+
+**Fuente oficial:** [Barcelona International Welcome: TIE](https://www.barcelona.cat/internationalwelcome/en/identity-card-foreign-nationals-tie) (en inglés)
+
+!!! info "Última revisión: 7 de diciembre de 2026"
+    Pasos resumidos a partir de la fuente oficial enlazada en esta página. Las normas cambian: consúltala antes de pedir cita. No es asesoramiento legal.

@@ -45,6 +45,16 @@ plugins:
             Other situations: Otras situaciones
             About: Acerca de
             Tax: Impuestos
+            NIE number: Número NIE
+            Green NIE (EU citizens): NIE verde (ciudadanos de la UE)
+            TIE (non-EU citizens): TIE (fuera de la UE)
+            Visas: Visados
+            Social Security number: Número de la Seguridad Social
+            Register as autónomo: Alta como autónomo
+            Digital certificate: Certificado digital
+            Driving licence: Permiso de conducir
+            Health card (TSI): Tarjeta sanitaria (TSI)
+            Free help and advice: Ayuda y asesoramiento gratuitos
 extra_css:
   - stylesheets/extra.css
 markdown_extensions:

@@ -1,0 +1,28 @@
+# Número NIE
+
+El NIE es tu número de identidad de extranjero. Te identifica, pero no te da derecho a vivir ni a trabajar en España. No cambia nunca, aunque cambie tu situación de residencia.
+
+## Quién lo necesita por sí solo
+
+Quienes no van a residir aquí pero necesitan un número por un motivo concreto, como comprar una vivienda o firmar un contrato. Si te mudas aquí, obtienes el NIE con el [NIE verde](green-nie.md) (UE) o con tu visado y tu [TIE](tie.md) (fuera de la UE).
+
+## Paso a paso
+
+1. **Rellena el formulario EX-15** (dos copias), indicando para qué necesitas el número.
+2. **Paga la tasa** con el modelo 790, código 012, en cualquier banco (no hace falta tener cuenta en él).
+3. **Preséntalo:**
+    - **En España:** en una comisaría u oficina de extranjería. En Barcelona, pide cita en la [web de cita previa](https://icp.administracionelectronica.gob.es/icpplus/index.html).
+    - **En el extranjero:** en un consulado de España, antes de mudarte.
+4. **Espera la resolución.** La policía debe resolver en los cinco días siguientes a recibir la solicitud.
+
+## Qué llevar
+
+- Formulario EX-15 (dos copias)
+- Pasaporte y una copia
+- Justificante del pago de la tasa
+- Prueba del motivo por el que lo necesitas (por ejemplo, un contrato de arras para una vivienda)
+
+**Fuente oficial:** [Policía Nacional: asignación de NIE](https://sede.policia.gob.es/portalCiudadano/_es/tramites_extranjeria_tramite_asignacion_nie.php)
+
+!!! info "Última revisión: 7 de diciembre de 2026"
+    Pasos resumidos a partir de la fuente oficial enlazada en esta página. Las normas cambian: consúltala antes de pedir cita. No es asesoramiento legal.
