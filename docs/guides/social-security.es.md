@@ -1,0 +1,30 @@
+# Número de la Seguridad Social
+
+Todo el mundo necesita un número de la Seguridad Social (NUSS) antes de empezar a trabajar, por cuenta ajena o como autónomo. Se obtiene una sola vez y no caduca.
+
+## Paso a paso
+
+1. **Elige cómo identificarte.** Lo mejor es un certificado digital. Sin él, si tienes NIE, puedes entrar con un código por SMS.
+2. **Entra en la web de la Seguridad Social** → Ciudadanos → Afiliación e inscripción → Solicitud del número de la Seguridad Social. Se abre el portal Importass.
+3. **Rellena el formulario en línea** y adjunta tu documento de identidad. Si lo pides con pasaporte no comunitario o con NIE, rellena también el **formulario TA1**.
+4. **Obtienes el número** al instante.
+5. **Antes de empezar a trabajar, date de alta en la Seguridad Social.** Por cuenta ajena: lo hace tu empresa. Autónomos: lo haces tú, después del alta en Hacienda (consulta [autónomo](autonomo.md)).
+
+!!! tip "Consejo"
+    Tu empresa también puede pedir el número por ti a través del sistema RED de la Seguridad Social.
+
+## Qué necesitas
+
+- **Ciudadanos de la UE:** pasaporte (más adelante pueden pedirte el NIE, así que conviene tenerlo)
+- **Ciudadanos de fuera de la UE:** pasaporte y la resolución de la autorización de residencia y trabajo
+- Formulario TA1, si lo pides con pasaporte no comunitario o NIE
+- Teléfono móvil y correo electrónico
+
+## Coste y plazos
+
+Gratis. Obtienes el número en el momento.
+
+**Fuente oficial:** [Barcelona International Welcome: número de la Seguridad Social](https://www.barcelona.cat/internationalwelcome/en/procedure/obtaining-social-security-number-nuss) (en inglés)
+
+!!! info "Última revisión: 7 de diciembre de 2026"
+    Pasos resumidos a partir de la fuente oficial enlazada en esta página. Las normas cambian: consúltala antes de pedir cita. No es asesoramiento legal.

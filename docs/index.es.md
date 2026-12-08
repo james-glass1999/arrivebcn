@@ -2,7 +2,7 @@
 
 Mudarte a Barcelona significa NIE, TIE, padrón, Seguridad Social y más, en un orden que nadie te explica. ArriveBCN te da una lista personal y guías claras, con cada paso revisado en fuentes oficiales.
 
-[Empezar el planificador](planner.md){ .md-button .md-button--primary } [Ver las guías (en inglés)](guides/index.md){ .md-button }
+[Empezar el planificador](planner.md){ .md-button .md-button--primary } [Ver las guías](guides/index.md){ .md-button }
 
 ## Cómo funciona
 
@@ -18,4 +18,4 @@ Mudarte a Barcelona significa NIE, TIE, padrón, Seguridad Social y más, en un 
 - Señalamos dónde se equivocan los consejos no oficiales.
 
 !!! info "Versión en español"
-    El planificador y esta página ya están en español. Las guías detalladas se traducirán en enero de 2027; mientras tanto se muestran en inglés.
+    Toda la web está en español. Algunas fuentes oficiales solo están en inglés; lo indicamos junto al enlace.

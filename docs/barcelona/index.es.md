@@ -1,0 +1,7 @@
+# Barcelona
+
+Estos pasos son propios de Barcelona. Para las normas que se aplican en toda España, consulta las [guías](../guides/index.md).
+
+- [Padrón (empadronamiento)](padron.md)
+- [Tarjeta sanitaria (TSI)](health-card.md)
+- [Ayuda y asesoramiento gratuitos](help.md)

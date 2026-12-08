@@ -1,0 +1,51 @@
+# NIE verde: registro como residente de la UE
+
+Los ciudadanos de la UE, el EEE y Suiza que se quedan más de tres meses deben registrarse como residentes. Recibes un certificado, conocido como NIE verde, con tu número NIE. No caduca.
+
+## Antes de empezar
+
+- Empadrónate en el [padrón](../barcelona/padron.md).
+- **Si vas a trabajar:** consigue antes tu [número de la Seguridad Social](social-security.md).
+- **Si vas a trabajar como autónomo:** date de alta como [autónomo](autonomo.md) primero, porque necesitas acreditar la actividad por cuenta propia.
+
+## Paso a paso
+
+1. **Consigue tu número de la Seguridad Social** (solo si vas a trabajar). Los estudiantes y quienes no trabajan se saltan este paso.
+2. **Rellena el formulario EX-18** y fírmalo, por duplicado.
+3. **Pide cita** en la [web de cita previa](https://icp.administracionelectronica.gob.es/icpplus/index.html): elige **Barcelona** como provincia y luego el trámite de la Policía Nacional para el **certificado de registro de ciudadano de la UE**. Elige «con Cl@ve» o «sin Cl@ve», introduce tus datos y escoge fecha y oficina. Recibirás un correo de confirmación.
+4. **Paga la tasa de 12 € antes de la cita** con el modelo 790, código 012: rellénalo, imprímelo y págalo en un banco (en efectivo) o por domiciliación. Guarda el justificante.
+5. **Acude a la cita** con los originales y copias de todos tus documentos.
+6. **Te dan el certificado en el momento.**
+
+!!! tip "Consejo"
+    Algunos bancos no aceptan el pago de la tasa si solo das el número de pasaporte y no un NIE. Si te pasa, prueba en otro banco o paga por domiciliación.
+
+## Qué llevar
+
+- Formulario EX-18 (dos copias, firmadas)
+- Pasaporte o documento nacional de identidad, con una copia
+- Volante de empadronamiento
+- Justificante del pago de la tasa
+- Prueba de tu situación:
+    - **Trabajo por cuenta ajena:** certificado de la empresa, contrato o alta en la Seguridad Social
+    - **Trabajo por cuenta propia:** alta censal en Hacienda o alta en el RETA
+    - **Estudios:** matrícula, seguro médico (se acepta la Tarjeta Sanitaria Europea) y declaración de recursos suficientes
+    - **Medios propios:** prueba de recursos y seguro médico con cobertura en España
+
+Los documentos que no estén en español necesitan traducción jurada (y apostilla), salvo los formularios multilingües de la UE.
+
+## Coste y plazos
+
+| | |
+|---|---|
+| Tasa | 12 € |
+| Plazo | En los 3 meses siguientes a tu llegada |
+| Tiempo | Se expide en la cita |
+
+**Fuente oficial:** [Barcelona International Welcome: NIE verde](https://www.barcelona.cat/internationalwelcome/en/procedure/certificate-registration-eu-national-green-nie) (en inglés)
+
+!!! warning "Atención"
+    Algunas guías no oficiales y respuestas de IA dicen que el número de la Seguridad Social se pide después del NIE verde. La página oficial dice lo contrario si vas a trabajar.
+
+!!! info "Última revisión: 7 de diciembre de 2026"
+    Pasos resumidos a partir de la fuente oficial enlazada en esta página. Las normas cambian: consúltala antes de pedir cita. No es asesoramiento legal.

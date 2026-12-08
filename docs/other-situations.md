@@ -12,4 +12,5 @@ These need a different route from the planner. Each links to the official page o
 | Moving from elsewhere in Spain | Re-register on the [padrón](barcelona/padron.md) |
 | Coming with children | [Schooling for newly arrived students](https://www.barcelona.cat/internationalwelcome/en/procedure/schooling-newly-arrived-students) |
 | Driving | [Driving licence](guides/driving-licence.md) |
+| Tax | [Tax](guides/tax.md) |
 | Renewing a permit, or not sure | [SAIER](barcelona/help.md) |
