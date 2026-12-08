@@ -100,6 +100,7 @@ footer p{max-width:80ch;margin:0 auto 8px}
    <fieldset><legend>2. What will you do here?</legend><div class="opts">
     <label><input type="radio" name="act" value="emp" checked>Work for a company</label>
     <label><input type="radio" name="act" value="free">Freelance (autónomo)</label>
+    <label><input type="radio" name="act" value="rem">Work remotely for a company abroad</label>
     <label><input type="radio" name="act" value="stu">Study</label>
     <label><input type="radio" name="act" value="means">Live on my own means</label>
     <label><input type="radio" name="act" value="nie">Just need an NIE (e.g. buying property)</label></div></fieldset>
@@ -160,6 +161,7 @@ footer p{max-width:80ch;margin:0 auto 8px}
 <script>
 {
 const L={
+ dnv:'https://barcelona.cat/internationalwelcome/en/residency-digital-nomads-visa-and-permit',
  imm:'https://www.barcelona.cat/internationalwelcome/en/procedures/immigration-and-identification-id-procedures',
  padron:'https://www.barcelona.cat/internationalwelcome/en/procedure/registration-municipal-register-residents-city-barcelona',
  eu:'https://www.barcelona.cat/internationalwelcome/en/procedure/certificate-registration-eu-national-green-nie',
@@ -181,23 +183,28 @@ const S={
  tie:{t:'Get your foreigner ID card (TIE)',w:'Police, by appointment',d:'The TIE is the physical card for non-EU residents. Apply within 1 month of arrival. Fingerprints are taken at the appointment and the card is ready in about 45 days.',b:['Form EX-17 (students, self-employed) or MI-TIE (digital nomads, investors, highly qualified)','Passport with entry stamp','Padrón certificate (not needed for MI-TIE profiles)','Recent colour photo, white background','Fee form 790, code 012 (€16–21.87)'],l:L.tie,tip:'Appointments run out fast. Book as soon as you land, and pay the fee before you go.'},
  cert:{t:'Get a digital certificate or Cl@ve',w:'FNMT, online + ID check',d:'Not required, but it lets you do most procedures online from then on: padrón, tax, Social Security, appointments. Free.',b:['NIE','Identity check at an office or by video'],l:L.fnmt,tip:'Do it early. It saves hours of queuing later.'},
  tsi:{t:'Get your health card (TSI)',w:'Your local CAP',d:'Your public health card in Catalonia, from the primary care centre (CAP) for your address. If you pay into Social Security, your right to healthcare is automatic from the next day.',b:['Signed application form','NIE, TIE or passport','Padrón certificate under 3 months old','Social Security membership document'],l:L.tsi,tip:'Not working or contributing? You first need recognition of your right to healthcare, 3 months on the padrón and income below a set threshold.'},
- stu:{t:'Arrange health insurance for your stay',w:'Insurer',d:'STU_DESC',b:['STU_DOC','Policy certificate, in Spanish if possible'],l:L.eu,tip:'Check exactly what cover your certificate or visa requires before you buy a policy.'}
+ stu:{t:'Arrange health insurance for your stay',w:'Insurer',d:'STU_DESC',b:['STU_DOC','Policy certificate, in Spanish if possible'],l:L.eu,tip:'Check exactly what cover your certificate or visa requires before you buy a policy.'},
+ dnv:{t:'Get the digital nomad visa or permit',w:'Consulate, or UGE in Spain',d:'For non-EU citizens working remotely for companies outside Spain. Freelancers can have Spanish clients for up to 20% of their work. Apply at the Spanish consulate where you live (1-year visa, decided in about 10 days), or online from inside Spain if you are here legally, for example on a 90-day visitor stay (3-year permit, decided in about 20 days).',b:['Income of at least 200% of the Spanish minimum wage (about €2,850 a month in 2026), shown on a bank certificate for the last 3 months','Degree, or a letter showing at least 3 years of experience','Employment contract and your employer’s permission to work from Spain (freelancers: client contracts). The company must have been active for at least 1 year','Social Security certificate of coverage, or proof the company is registered with Spanish Social Security','Health insurance from an insurer authorised in Spain (no co-payments or waiting periods)','Criminal record certificate, with sworn translations and apostilles','Fee: €60 for the visa (varies by country) or €73.26 for the permit (form 790, code 038)'],l:L.dnv,tip:'Applying from Spain needs a digital certificate or Cl@ve, which in turn needs an NIE, so many people use a lawyer who files for them. Family members can apply with you if your income covers them too.'},
+ ssr:{t:'Sort out your Social Security cover',w:'Your employer + Social Security',d:'Working remotely for a company abroad, you are covered in one of two ways. If your home country has a social security agreement with Spain (EU countries, the UK and others), you may stay in your home system for a limited period with a certificate of coverage (form A1 in the EU and UK). Otherwise your employer must register with Spanish Social Security and register you here.',b:['Certificate of coverage from your home social security body, or','Your Spanish Social Security number (online via Import@ss), if your employer registers you here'],l:L.ss,tip:'Ask your employer which route they use before you apply: non-EU digital nomads need this for the application. If you stay in your home system, ask it for an S1 form to register for healthcare here.'},
+ tsix:{t:'Check your access to public healthcare',w:'INSS + your CAP',d:'Students and people living on their own means are usually not covered by Social Security, so your private insurance (or European Health Insurance Card) is your cover at first. A public health card (TSI) without Social Security needs 3 months on the padrón and income below the minimum insertion income, which most people with visa-level funds will not meet.',b:['For now: your private policy or European Health Insurance Card','Pensioner from another EU country or the UK? Ask your pension body for an S1 form and register it with the INSS to get a TSI','Non-insured route: INSS document showing you are not insured, NIE or passport, padrón certificate less than 3 months old, proof of income below the limit'],l:L.tsi,tip:'If you start working, you become insured and can get a normal TSI straight away. If you have lived here for a year, ask your CAP whether you can join a paid public scheme.'}
 };
-const actProof={emp:'Proof of work: employer certificate, registered contract, or Social Security registration',free:'Proof of self-employment: tax registration certificate or Social Security (RETA) registration',stu:'Enrolment proof + health insurance + proof of funds',means:'Proof of sufficient funds + health insurance covering Spain'};
+const actProof={rem:'Proof of work: contract with your employer abroad and its permission to work from Spain',emp:'Proof of work: employer certificate, registered contract, or Social Security registration',free:'Proof of self-employment: tax registration certificate or Social Security (RETA) registration',stu:'Enrolment proof + health insurance + proof of funds',means:'Proof of sufficient funds + health insurance covering Spain'};
 const f=document.getElementById('f'),route=document.getElementById('route');
 let done={};try{done=JSON.parse(localStorage.getItem('bpp-done')||'{}');const a=JSON.parse(localStorage.getItem('bpp-ans')||'null');if(a)for(const k in a){const i=f.querySelector(`input[name=${k}][value=${a[k]}]`);if(i)i.checked=true}}catch(e){}
 const val=n=>f.querySelector(`input[name=${n}]:checked`)?.value;
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function plan(nat,act,visa){
  if(act==='nie')return['nie','cert'];
- const r=[],work=act==='emp'||act==='free';
+ const r=[],work=act==='emp'||act==='free',rem=act==='rem',noVisa=nat==='non'&&visa!=='yes';
  if(act==='stu'||act==='means')r.push('stu');
- if(nat==='non'&&visa!=='yes')r.push('visa');
+ if(rem&&noVisa)r.push('ssr','dnv');
+ else if(noVisa)r.push('visa');
  r.push('padron');
  if(work)r.push('ss');
+ if(rem&&!noVisa)r.push('ssr');
  if(nat==='eu'){if(act==='free')r.push('auto');r.push('euc')}
  else{r.push('tie');if(act==='free')r.push('auto')}
- r.push('cert','tsi');
+ r.push('cert',(act==='stu'||act==='means')?'tsix':'tsi');
  return r;
 }
 let cur=[];

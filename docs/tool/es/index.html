@@ -100,6 +100,7 @@ footer p{max-width:80ch;margin:0 auto 8px}
    <fieldset><legend>2. ¿Qué vas a hacer aquí?</legend><div class="opts">
     <label><input type="radio" name="act" value="emp" checked>Trabajar para una empresa</label>
     <label><input type="radio" name="act" value="free">Trabajar como autónomo</label>
+    <label><input type="radio" name="act" value="rem">Trabajar en remoto para una empresa del extranjero</label>
     <label><input type="radio" name="act" value="stu">Estudiar</label>
     <label><input type="radio" name="act" value="means">Vivir de mis propios medios</label>
     <label><input type="radio" name="act" value="nie">Solo necesito un NIE (p. ej., comprar una vivienda)</label></div></fieldset>
@@ -160,6 +161,7 @@ footer p{max-width:80ch;margin:0 auto 8px}
 <script>
 {
 const L={
+ dnv:'https://barcelona.cat/internationalwelcome/en/residency-digital-nomads-visa-and-permit',
  imm:'https://www.barcelona.cat/internationalwelcome/en/procedures/immigration-and-identification-id-procedures',
  padron:'https://www.barcelona.cat/internationalwelcome/en/procedure/registration-municipal-register-residents-city-barcelona',
  eu:'https://www.barcelona.cat/internationalwelcome/en/procedure/certificate-registration-eu-national-green-nie',
@@ -181,23 +183,28 @@ const S={
  tie:{t:'Consigue tu tarjeta de identidad de extranjero (TIE)',w:'Policía, con cita',d:'La TIE es la tarjeta física de los residentes de fuera de la UE. Pídela en el mes siguiente a tu llegada. En la cita te toman las huellas y la tarjeta está lista en unos 45 días.',b:['Formulario EX-17 (estudiantes, autónomos) o MI-TIE (nómadas digitales, inversores, altamente cualificados)','Pasaporte con el sello de entrada','Volante de empadronamiento (no hace falta en los perfiles MI-TIE)','Foto reciente en color con fondo blanco','Tasa modelo 790, código 012 (16–21,87 €)'],l:L.tie,tip:'Las citas se agotan rápido. Pídela nada más llegar y paga la tasa antes de ir.'},
  cert:{t:'Consigue un certificado digital o Cl@ve',w:'FNMT, en línea + identificación',d:'No es obligatorio, pero te permite hacer casi todos los trámites en línea: padrón, Hacienda, Seguridad Social, citas. Gratis.',b:['NIE','Identificación en una oficina o por videollamada'],l:L.fnmt,tip:'Hazlo pronto. Te ahorrará horas de colas.'},
  tsi:{t:'Consigue tu tarjeta sanitaria (TSI)',w:'Tu CAP',d:'Tu tarjeta sanitaria pública en Cataluña, en el centro de atención primaria (CAP) de tu domicilio. Si cotizas a la Seguridad Social, tienes derecho a la asistencia sanitaria desde el día siguiente.',b:['Solicitud firmada','NIE, TIE o pasaporte','Volante de empadronamiento de menos de 3 meses','Documento de afiliación a la Seguridad Social'],l:L.tsi,tip:'¿No trabajas ni cotizas? Antes necesitas el reconocimiento del derecho a la asistencia sanitaria, 3 meses empadronado e ingresos por debajo de un límite.'},
- stu:{t:'Contrata un seguro médico para tu estancia',w:'Aseguradora',d:'STU_DESC',b:['STU_DOC','Certificado de la póliza, en español si es posible'],l:L.eu,tip:'Comprueba exactamente qué cobertura exige tu certificado o visado antes de contratar.'}
+ stu:{t:'Contrata un seguro médico para tu estancia',w:'Aseguradora',d:'STU_DESC',b:['STU_DOC','Certificado de la póliza, en español si es posible'],l:L.eu,tip:'Comprueba exactamente qué cobertura exige tu certificado o visado antes de contratar.'},
+ dnv:{t:'Consigue el visado o la autorización de nómada digital',w:'Consulado, o UGE en España',d:'Para ciudadanos de fuera de la UE que trabajan en remoto para empresas de fuera de España. Los autónomos pueden tener clientes españoles hasta un 20 % de su actividad. Pídelo en el consulado de España del país donde vives (visado de 1 año, resuelto en unos 10 días) o en línea desde España si estás aquí de forma regular, por ejemplo en una estancia de 90 días como visitante (autorización de 3 años, resuelta en unos 20 días).',b:['Ingresos de al menos el 200 % del salario mínimo (unos 2.850 € al mes en 2026), con un certificado bancario de los últimos 3 meses','Título universitario o una carta que acredite al menos 3 años de experiencia','Contrato de trabajo y autorización de tu empresa para trabajar desde España (autónomos: contratos con clientes). La empresa debe tener al menos 1 año de actividad','Certificado de cobertura de la Seguridad Social, o prueba de que la empresa está inscrita en la Seguridad Social española','Seguro médico de una aseguradora autorizada en España (sin copagos ni carencias)','Certificado de antecedentes penales, con traducción jurada y apostilla','Tasa: 60 € el visado (varía según el país) o 73,26 € la autorización (modelo 790, código 038)'],l:L.dnv,tip:'Para pedirlo desde España necesitas certificado digital o Cl@ve, y para eso, un NIE; por eso mucha gente recurre a un abogado que lo presenta por ellos. Tu familia puede pedirlo contigo si tus ingresos también la cubren.'},
+ ssr:{t:'Resuelve tu cobertura de la Seguridad Social',w:'Tu empresa + Seguridad Social',d:'Si trabajas en remoto para una empresa del extranjero, estás cubierto de una de dos formas. Si tu país tiene un convenio de Seguridad Social con España (países de la UE, el Reino Unido y otros), puedes seguir en el sistema de tu país durante un tiempo limitado con un certificado de cobertura (formulario A1 en la UE y el Reino Unido). Si no, tu empresa debe inscribirse en la Seguridad Social española y darte de alta aquí.',b:['Certificado de cobertura del organismo de Seguridad Social de tu país, o','Tu número de la Seguridad Social española (en línea, Import@ss), si tu empresa te da de alta aquí'],l:L.ss,tip:'Pregunta a tu empresa qué vía usa antes de presentar la solicitud: los nómadas digitales de fuera de la UE lo necesitan para pedirla. Si sigues en el sistema de tu país, pídele el formulario S1 para registrarte en la sanidad de aquí.'},
+ tsix:{t:'Comprueba tu acceso a la sanidad pública',w:'INSS + tu CAP',d:'Los estudiantes y quienes viven de sus propios medios no suelen estar cubiertos por la Seguridad Social, así que al principio te cubre tu seguro privado (o la Tarjeta Sanitaria Europea). Para tener tarjeta sanitaria pública (TSI) sin Seguridad Social necesitas 3 meses empadronado e ingresos por debajo de la renta mínima de inserción, algo que la mayoría no cumple con los medios que pide el visado.',b:['De momento: tu póliza privada o tu Tarjeta Sanitaria Europea','¿Pensionista de otro país de la UE o del Reino Unido? Pide el formulario S1 a tu organismo de pensiones y regístralo en el INSS para obtener la TSI','Vía sin seguro: documento del INSS que acredite que no estás asegurado, NIE o pasaporte, volante de empadronamiento de menos de 3 meses y prueba de ingresos por debajo del límite'],l:L.tsi,tip:'Si empiezas a trabajar, quedas asegurado y puedes pedir la TSI normal enseguida. Si llevas un año viviendo aquí, pregunta en tu CAP si puedes acogerte a un programa público de pago.'}
 };
-const actProof={emp:'Prueba de trabajo: certificado de la empresa, contrato registrado o alta en la Seguridad Social',free:'Prueba de actividad por cuenta propia: alta censal en Hacienda o alta en el RETA',stu:'Matrícula + seguro médico + prueba de medios económicos',means:'Prueba de medios económicos suficientes + seguro médico con cobertura en España'};
+const actProof={rem:'Prueba de trabajo: contrato con tu empresa del extranjero y su autorización para trabajar desde España',emp:'Prueba de trabajo: certificado de la empresa, contrato registrado o alta en la Seguridad Social',free:'Prueba de actividad por cuenta propia: alta censal en Hacienda o alta en el RETA',stu:'Matrícula + seguro médico + prueba de medios económicos',means:'Prueba de medios económicos suficientes + seguro médico con cobertura en España'};
 const f=document.getElementById('f'),route=document.getElementById('route');
 let done={};try{done=JSON.parse(localStorage.getItem('bpp-done')||'{}');const a=JSON.parse(localStorage.getItem('bpp-ans')||'null');if(a)for(const k in a){const i=f.querySelector(`input[name=${k}][value=${a[k]}]`);if(i)i.checked=true}}catch(e){}
 const val=n=>f.querySelector(`input[name=${n}]:checked`)?.value;
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function plan(nat,act,visa){
  if(act==='nie')return['nie','cert'];
- const r=[],work=act==='emp'||act==='free';
+ const r=[],work=act==='emp'||act==='free',rem=act==='rem',noVisa=nat==='non'&&visa!=='yes';
  if(act==='stu'||act==='means')r.push('stu');
- if(nat==='non'&&visa!=='yes')r.push('visa');
+ if(rem&&noVisa)r.push('ssr','dnv');
+ else if(noVisa)r.push('visa');
  r.push('padron');
  if(work)r.push('ss');
+ if(rem&&!noVisa)r.push('ssr');
  if(nat==='eu'){if(act==='free')r.push('auto');r.push('euc')}
  else{r.push('tie');if(act==='free')r.push('auto')}
- r.push('cert','tsi');
+ r.push('cert',(act==='stu'||act==='means')?'tsix':'tsi');
  return r;
 }
 let cur=[];
