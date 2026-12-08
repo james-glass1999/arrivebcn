@@ -100,8 +100,11 @@ It is an **information return**: filing does not, by itself, mean you pay more t
 - [Modelo 149: opting into the special regime](https://sede.agenciatributaria.gob.es/Sede/en_gb/irpf/tengo-que-presentar-declaracion/regimen-fiscal-aplicable-trabajadores-desplazados/modelo-149.html) (Tax Agency, English)
 - [Modelo 720: assets abroad](https://sede.agenciatributaria.gob.es/Sede/procedimientoini/GI34.shtml) (Tax Agency)
 
-## Further reading
+!!! tip "Recommended reading: Lirafin"
+    **[www.lirafin.com](https://www.lirafin.com)**: your essential guide to personal finance in Spain, from bank accounts and savings to tax.
 
-- [www.lirafin.com](https://www.lirafin.com): your essential guide to personal finance in Spain, from bank accounts and savings to tax. Start with [How capital gains tax works in Spain for investors](https://www.lirafin.com/how-capital-gains-tax-works-in-spain-for-investors/).
+    Start with **[How capital gains tax works in Spain for investors](https://www.lirafin.com/how-capital-gains-tax-works-in-spain-for-investors/)**.
+
+    [Visit Lirafin](https://www.lirafin.com){ .md-button }
 
 !!! info "Last checked: 8 December 2026"
