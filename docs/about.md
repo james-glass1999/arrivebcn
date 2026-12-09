@@ -9,3 +9,7 @@ Every step links to its official source and shows when it was last checked. Wher
 ## Not legal advice
 
 Rules change and every case is different. For your situation, ask the official service or a qualified gestoría or lawyer. Free advice: [SAIER](barcelona/help.md) and Barcelona Activa.
+
+## Contact
+
+Spotted a mistake, a broken link or an out-of-date step? Have a situation we don't cover? Email <a class="contact-mail" href="#" data-u="hello" data-d="arrivebcn.com">hello&#64;arrivebcn.com</a>. We read every message and use them to keep the guides accurate.

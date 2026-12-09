@@ -11,4 +11,10 @@
   </div>
   {% endif %}
   {{ super() }}
+  {% if not page.is_homepage %}
+  <p class="report-problem">
+    {% if config.theme.language == "es" %}¿Algo incorrecto o desactualizado en esta página?{% else %}Spotted something wrong or out of date on this page?{% endif %}
+    <a class="contact-mail" data-keep="1" href="#" data-u="hello" data-d="arrivebcn.com">{% if config.theme.language == "es" %}Escríbenos{% else %}Email us{% endif %}</a>.
+  </p>
+  {% endif %}
 {% endblock %}

@@ -20,3 +20,5 @@
 .md-typeset .md-button:not(.md-button--primary) { color: var(--md-primary-fg-color); border-color: var(--md-primary-fg-color); }
 [data-md-color-scheme="slate"] .md-typeset .md-button:not(.md-button--primary) { color: #7FB6E8; border-color: #7FB6E8; }
 .md-typeset .md-button:not(.md-button--primary):hover { background: var(--md-primary-fg-color); color: #fff; }
+
+.report-problem{margin-top:2.5rem;padding-top:1rem;border-top:1px solid var(--md-default-fg-color--lightest);font-size:.75rem;color:var(--md-default-fg-color--light)}

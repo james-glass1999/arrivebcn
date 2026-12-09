@@ -56,6 +56,8 @@ plugins:
             Driving licence: Permiso de conducir
             Health card (TSI): Tarjeta sanitaria (TSI)
             Free help and advice: Ayuda y asesoramiento gratuitos
+extra_javascript:
+  - javascripts/contact.js
 extra_css:
   - stylesheets/extra.css
 markdown_extensions:
