@@ -15,6 +15,9 @@ People who aren't becoming residents but need a number for a specific reason, su
     - **Abroad:** at a Spanish consulate, before you move.
 4. **Wait for the decision.** The police must decide within five days of receiving the application.
 
+!!! tip "Can't find an appointment?"
+    See [How to get an appointment](appointments.md). Appointments are always free: never pay for one.
+
 ## What to bring
 
 - Form EX-15 (two copies)

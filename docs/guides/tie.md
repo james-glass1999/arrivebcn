@@ -20,6 +20,9 @@ The TIE is the physical card for non-EU residents. It shows your NIE and proves 
 4. **Go to the appointment in person.** You hand over your documents and give your fingerprints. You get a receipt saying where to collect the card.
 5. **Collect your TIE** after about 40 days, with your passport and the receipt.
 
+!!! tip "Can't find an appointment?"
+    See [How to get an appointment](appointments.md). Appointments are always free: never pay for one.
+
 ## What to bring
 
 - Application form (two copies, signed)

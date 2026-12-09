@@ -20,6 +20,9 @@ La TIE es la tarjeta física de los residentes de fuera de la UE. Muestra tu NIE
 4. **Acude a la cita en persona.** Entregas los documentos y te toman las huellas. Te dan un resguardo que indica dónde recoger la tarjeta.
 5. **Recoge tu TIE** pasados unos 40 días, con tu pasaporte y el resguardo.
 
+!!! tip "¿No encuentras cita?"
+    Consulta [Cómo conseguir cita previa](appointments.md). La cita siempre es gratuita: no pagues nunca por ella.
+
 ## Qué llevar
 
 - Formulario de solicitud (dos copias, firmadas)

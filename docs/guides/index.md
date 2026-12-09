@@ -4,6 +4,7 @@ These procedures work the same way everywhere in Spain. For Barcelona-specific s
 
 | Procedure | Who needs it |
 |---|---|
+| [Getting an appointment](appointments.md) | Anyone who needs a police appointment (NIE, green NIE, TIE) |
 | [NIE number](nie.md) | Anyone with economic, professional or social ties to Spain |
 | [Green NIE](green-nie.md) | EU/EEA/Swiss citizens staying more than 3 months |
 | [TIE](tie.md) | Non-EU residents |

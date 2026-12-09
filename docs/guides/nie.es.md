@@ -15,6 +15,9 @@ Quienes no van a residir aquí pero necesitan un número por un motivo concreto,
     - **En el extranjero:** en un consulado de España, antes de mudarte.
 4. **Espera la resolución.** La policía debe resolver en los cinco días siguientes a recibir la solicitud.
 
+!!! tip "¿No encuentras cita?"
+    Consulta [Cómo conseguir cita previa](appointments.md). La cita siempre es gratuita: no pagues nunca por ella.
+
 ## Qué llevar
 
 - Formulario EX-15 (dos copias)

@@ -4,6 +4,7 @@ Estos trámites funcionan igual en toda España. Para los pasos propios de Barce
 
 | Trámite | Quién lo necesita |
 |---|---|
+| [Cómo conseguir cita previa](appointments.md) | Quien necesite cita en la policía (NIE, NIE verde, TIE) |
 | [Número NIE](nie.md) | Cualquier persona con vínculos económicos, profesionales o sociales con España |
 | [NIE verde](green-nie.md) | Ciudadanos de la UE, el EEE o Suiza que se quedan más de 3 meses |
 | [TIE](tie.md) | Residentes de fuera de la UE |

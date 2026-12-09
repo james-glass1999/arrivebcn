@@ -1,0 +1,39 @@
+# How to get an appointment (cita previa)
+
+Most police procedures for foreigners (NIE, green NIE, TIE, fingerprints) need an appointment booked online, and in Barcelona they can be hard to find. This page explains how to book, what helps, and what to avoid.
+
+!!! danger "Appointments are always free"
+    Never pay anyone for an appointment. People use bots to grab almost every slot and resell them, often for €50 to €90, sometimes more. Police have arrested people for doing this. A bought appointment may be fake, or booked in someone else's name, and you lose your money.
+
+## Step by step
+
+1. **Have your details ready:** passport or NIE number, full name as on your passport, nationality, phone number and email.
+2. **Go to the official cita previa website:** [icp.administracionelectronica.gob.es](https://icp.administracionelectronica.gob.es/icpplus/index.html). Check the address: it must end in **.gob.es**.
+3. **Choose the province (Barcelona)** and then the exact procedure. Picking the wrong one means you'll be turned away. The guides on this site give the exact option name.
+4. **Choose "with Cl@ve" or "without Cl@ve".** With Cl@ve or a digital certificate, you don't need to type your details each time.
+5. **Pick any office that has a slot.** You don't have to use the one nearest you: any police station in the province of Barcelona can do most procedures, except collecting a TIE, which happens where you were told.
+6. **Confirm and keep the confirmation email.** Bring it, printed or on your phone, to the appointment.
+
+## What helps
+
+- **Check often.** Slots appear when people cancel and when new ones are released. Checking several times a day works better than once a week.
+- **Try other towns in the province.** If Barcelona city has nothing, look at nearby towns.
+- **Be ready to book fast.** Slots go in seconds: have your details ready to paste.
+- **Ask for free help.** SAIER gives free immigration advice. See [Free help and advice](../barcelona/help.md).
+- **Use a professional if you need to.** A gestoría or immigration lawyer can book and file for you. They charge for their work, which is legal; that is different from someone selling you a slot.
+
+!!! warning "What people say, but no official source confirms"
+    You will hear that new slots appear at set times: after midnight, early in the morning (around 8 or 9am), or on certain weekdays. Barcelona's foreigners' office has released appointments at set times in the past, but the days and times changed often and no current official schedule exists. Treat these as tips to try, not rules.
+
+## Report someone selling appointments
+
+If someone offers to sell you an appointment, you can report it to the Policía Nacional on 091 or at any police station.
+
+## Coming soon in Barcelona
+
+L'Hospitalet de Llobregat is testing automatic appointments: when your residence application is approved, the letter gives you your fingerprint appointment, so you don't have to book it. If the test works, it may extend to Barcelona.
+
+**Official sources:** [Cita previa for foreigners' procedures](https://icp.administracionelectronica.gob.es/icpplus/index.html) · [Policía Nacional: arrest of an appointment-selling group](https://www.interior.gob.es/opencms/gl/detalle/articulo/La-Policia-Nacional-desarticula-un-grupo-criminal-dedicado-a-estafar-con-la-venta-de-citas-falsas-para-tramites-de-extranjeria/) · [Barcelona Bar Association: L'Hospitalet pilot](https://www.icab.es/en/actualitat/noticies/news/Se-pone-en-marcha-una-prueba-piloto-de-cita-previa-automatica-para-los-tramites-de-extranjeria-en-Hospitalet-de-Llobregat/)
+
+!!! info "Last checked: 9 December 2026"
+    This is not legal advice.

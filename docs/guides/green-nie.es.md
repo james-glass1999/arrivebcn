@@ -20,6 +20,9 @@ Los ciudadanos de la UE, el EEE y Suiza que se quedan más de tres meses deben r
 !!! tip "Consejo"
     Algunos bancos no aceptan el pago de la tasa si solo das el número de pasaporte y no un NIE. Si te pasa, prueba en otro banco o paga por domiciliación.
 
+!!! tip "¿No encuentras cita?"
+    Consulta [Cómo conseguir cita previa](appointments.md). La cita siempre es gratuita: no pagues nunca por ella.
+
 ## Qué llevar
 
 - Formulario EX-18 (dos copias, firmadas)

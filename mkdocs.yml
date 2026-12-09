@@ -45,6 +45,7 @@ plugins:
             Other situations: Otras situaciones
             About: Acerca de
             Tax: Impuestos
+            Getting an appointment: Cómo conseguir cita previa
             NIE number: Número NIE
             Green NIE (EU citizens): NIE verde (ciudadanos de la UE)
             TIE (non-EU citizens): TIE (fuera de la UE)
@@ -67,6 +68,7 @@ nav:
   - What do I need?: planner.md
   - Guides (all of Spain):
       - guides/index.md
+      - Getting an appointment: guides/appointments.md
       - NIE number: guides/nie.md
       - Green NIE (EU citizens): guides/green-nie.md
       - TIE (non-EU citizens): guides/tie.md

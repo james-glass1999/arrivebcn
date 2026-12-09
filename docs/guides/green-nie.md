@@ -20,6 +20,9 @@ EU, EEA and Swiss citizens staying more than three months must register as resid
 !!! tip
     Some banks refuse the fee payment if you only give a passport number and no NIE. If that happens, try another bank or pay by direct debit.
 
+!!! tip "Can't find an appointment?"
+    See [How to get an appointment](appointments.md). Appointments are always free: never pay for one.
+
 ## What to bring
 
 - Form EX-18 (two copies, signed)
