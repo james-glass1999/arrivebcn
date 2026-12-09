@@ -2,11 +2,11 @@
 
 ArriveBCN is an independent guide for people moving to Barcelona. It is not an official government site and does not give legal advice.
 
-## How we check
+## How we check { #how-we-check }
 
 Every step links to its official source and shows when it was last checked. Where official pages are out of date or unofficial advice is wrong, we say so.
 
-## Not legal advice
+## Not legal advice { #not-legal-advice }
 
 Rules change and every case is different. For your situation, ask the official service or a qualified gestoría or lawyer. Free advice: [SAIER](barcelona/help.md) and Barcelona Activa.
 

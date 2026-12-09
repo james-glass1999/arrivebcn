@@ -1,0 +1,35 @@
+{% set es = config.theme.language == "es" %}
+<footer class="md-footer abcn-footer">
+  <div class="md-grid abcn-footer__grid">
+    <div class="abcn-footer__brand">
+      <a href="{{ '.' | url }}" class="abcn-footer__logo">
+        <img src="{{ 'assets/favicon.svg' | url }}" alt="" width="36" height="36"> ArriveBCN
+      </a>
+      <p class="abcn-footer__tagline">{% if es %}Tus trámites en Barcelona, en el orden correcto.{% else %}Your Barcelona paperwork, in the right order.{% endif %}</p>
+      <p class="abcn-footer__sub">{% if es %}Cada paso, revisado en fuentes oficiales. Sin publicidad y sin atajos de pago.{% else %}Every step checked against official sources. No ads, no paid shortcuts.{% endif %}</p>
+    </div>
+    <nav class="abcn-footer__col" aria-label="ArriveBCN">
+      <h4>ArriveBCN</h4>
+      <a href="{{ 'about/' | url }}">{% if es %}Acerca de{% else %}About{% endif %}</a>
+      <a href="{{ 'about/#how-we-check' | url }}">{% if es %}Cómo lo revisamos{% else %}How we check{% endif %}</a>
+      <a class="contact-mail" data-keep="1" href="#" data-u="hello" data-d="arrivebcn.com">{% if es %}Contacto{% else %}Contact us{% endif %}</a>
+    </nav>
+    <nav class="abcn-footer__col" aria-label="Guides">
+      <h4>{% if es %}Empieza aquí{% else %}Start here{% endif %}</h4>
+      <a href="{{ 'planner/' | url }}">{% if es %}Planificador{% else %}Planner{% endif %}</a>
+      <a href="{{ 'guides/' | url }}">{% if es %}Guías{% else %}Guides{% endif %}</a>
+      <a href="{{ 'guides/appointments/' | url }}">{% if es %}Cita previa{% else %}Getting an appointment{% endif %}</a>
+      <a href="{{ 'barcelona/help/' | url }}">{% if es %}Ayuda gratuita{% else %}Free help{% endif %}</a>
+    </nav>
+    <nav class="abcn-footer__col" aria-label="Legal">
+      <h4>Legal</h4>
+      <a href="{{ 'about/#not-legal-advice' | url }}">{% if es %}Aviso legal{% else %}Disclaimer{% endif %}</a>
+      <a href="{{ 'privacy/' | url }}">{% if es %}Privacidad{% else %}Privacy{% endif %}</a>
+    </nav>
+  </div>
+  <div class="md-grid abcn-footer__bar">
+    <span>&copy; {{ build_date_utc.year }} ArriveBCN</span>
+    <span>{% if es %}Guía independiente, no es asesoramiento legal.{% else %}Independent guide, not legal advice.{% endif %}</span>
+    <span class="abcn-footer__made">{% if es %}Hecho con{% else %}Made with{% endif %} <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">Material for MkDocs</a></span>
+  </div>
+</footer>
