@@ -5,4 +5,5 @@ Estos pasos son propios de Barcelona. Para las normas que se aplican en toda Esp
 - [Padrón (empadronamiento)](padron.md)
 - [Tarjeta sanitaria (TSI)](health-card.md)
 - [Alquilar un piso o una habitación](renting.md)
+- [Colegios y guarderías](schools.md)
 - [Ayuda y asesoramiento gratuitos](help.md)

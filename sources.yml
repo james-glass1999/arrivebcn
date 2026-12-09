@@ -64,3 +64,6 @@
 - name: renting-omic
   url: https://ajuntament.barcelona.cat/omic/en/renting-home
   guide: docs/barcelona/renting.md
+- name: schooling-newly-arrived
+  url: https://www.barcelona.cat/internationalwelcome/en/procedure/schooling-newly-arrived-students
+  guide: docs/barcelona/schools.md

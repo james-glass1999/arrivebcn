@@ -10,7 +10,7 @@ These need a different route from the planner. Each links to the official page o
 | British, living here before 2021 | Withdrawal Agreement TIE: [official page](https://www.inclusion.gob.es/en/brexit) |
 | Hiring someone in the regularisation process | [Guide for employers](https://bcnroc.ajuntament.barcelona.cat/items/10db147c-e0aa-4f78-a28f-77baffe90751) |
 | Moving from elsewhere in Spain | Re-register on the [padrón](barcelona/padron.md) |
-| Coming with children | [Schooling for newly arrived students](https://www.barcelona.cat/internationalwelcome/en/procedure/schooling-newly-arrived-students) |
+| Coming with children | [Schools and childcare guide](barcelona/schools.md) |
 | Driving | [Driving licence](guides/driving-licence.md) |
 | Tax | [Tax](guides/tax.md) |
 | Renting a flat or room | [Renting guide](barcelona/renting.md) |

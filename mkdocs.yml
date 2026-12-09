@@ -57,6 +57,7 @@ plugins:
             Driving licence: Permiso de conducir
             Health card (TSI): Tarjeta sanitaria (TSI)
             Renting a flat or room: Alquilar un piso o una habitación
+            Schools and childcare: Colegios y guarderías
             Free help and advice: Ayuda y asesoramiento gratuitos
 extra_javascript:
   - javascripts/contact.js
@@ -87,6 +88,7 @@ nav:
       - Padrón (empadronamiento): barcelona/padron.md
       - Health card (TSI): barcelona/health-card.md
       - Renting a flat or room: barcelona/renting.md
+      - Schools and childcare: barcelona/schools.md
       - Free help and advice: barcelona/help.md
   - Other situations: other-situations.md
   - About: about.md

@@ -10,7 +10,7 @@ Estas situaciones siguen una ruta distinta a la del planificador. Cada una enlaz
 | Británicos residentes desde antes de 2021 | TIE del Acuerdo de Retirada: [página oficial](https://www.inclusion.gob.es/en/brexit) |
 | Contratar a alguien en proceso de regularización | [Guía para empresas](https://bcnroc.ajuntament.barcelona.cat/items/10db147c-e0aa-4f78-a28f-77baffe90751) |
 | Te mudas desde otro lugar de España | Empadrónate de nuevo en el [padrón](barcelona/padron.md) |
-| Vienes con hijos | [Escolarización del alumnado recién llegado](https://www.barcelona.cat/internationalwelcome/en/procedure/schooling-newly-arrived-students) |
+| Vienes con hijos | [Guía de colegios y guarderías](barcelona/schools.md) |
 | Conducir | [Permiso de conducir](guides/driving-licence.md) |
 | Impuestos | [Impuestos](guides/tax.md) |
 | Alquilar un piso o una habitación | [Guía de alquiler](barcelona/renting.md) |
