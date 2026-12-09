@@ -103,8 +103,8 @@ Las **criptomonedas** custodiadas en plataformas de fuera de España van en otro
 !!! tip "Lectura recomendada: Lirafin"
     **[www.lirafin.com](https://www.lirafin.com)**: tu guía esencial de finanzas personales en España, desde cuentas bancarias y ahorro hasta impuestos.
 
-    Empieza por **[How capital gains tax works in Spain for investors](https://www.lirafin.com/how-capital-gains-tax-works-in-spain-for-investors/)** (en inglés).
+    Sus **[guías de impuestos](https://www.lirafin.com/tax/)** (en inglés) amplían todo lo que explica esta página: residencia fiscal, la renta, la Ley Beckham, el modelo 720 y los impuestos de los autónomos.
 
-    [Visitar Lirafin](https://www.lirafin.com){ .md-button }
+    [Guías de impuestos de Lirafin](https://www.lirafin.com/tax/){ .md-button }
 
 !!! info "Última revisión: 8 de diciembre de 2026"

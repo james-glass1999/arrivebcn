@@ -103,8 +103,8 @@ It is an **information return**: filing does not, by itself, mean you pay more t
 !!! tip "Recommended reading: Lirafin"
     **[www.lirafin.com](https://www.lirafin.com)**: your essential guide to personal finance in Spain, from bank accounts and savings to tax.
 
-    Start with **[How capital gains tax works in Spain for investors](https://www.lirafin.com/how-capital-gains-tax-works-in-spain-for-investors/)**.
+    Their **[tax guides](https://www.lirafin.com/tax/)** go deeper on everything on this page: tax residency, the Renta, the Beckham law, Modelo 720 and autónomo taxes.
 
-    [Visit Lirafin](https://www.lirafin.com){ .md-button }
+    [Lirafin tax guides](https://www.lirafin.com/tax/){ .md-button }
 
 !!! info "Last checked: 8 December 2026"
