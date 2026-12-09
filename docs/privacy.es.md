@@ -2,7 +2,7 @@
 
 ArriveBCN no recoge datos personales.
 
-- **Sin cuentas, sin seguimiento y sin cookies publicitarias.** No usamos herramientas de analítica ni de publicidad.
+- **Sin cuentas, sin cookies y sin publicidad.** Contamos las visitas con [GoatCounter](https://www.goatcounter.com/), que no usa cookies ni guarda datos personales. Solo vemos totales: qué páginas se leen, el país, el tipo de dispositivo y la web desde la que llegas. No podemos identificarte y nunca vendemos ni compartimos estos datos.
 - **El planificador** guarda tus respuestas y marcas solo en tu propio navegador (almacenamiento local), para que sigan ahí cuando vuelvas. Nunca nos llegan. Bórralas con «Borrar marcas» o desde los ajustes del navegador.
 - **Alojamiento:** la web está alojada en GitHub Pages. GitHub puede guardar registros técnicos, como direcciones IP, por seguridad. Consulta la [declaración de privacidad de GitHub](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement) (en inglés).
 - **Correo:** si nos escribes, usamos tu mensaje solo para responderte y mejorar las guías, y no lo compartimos.
