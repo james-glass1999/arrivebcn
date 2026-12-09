@@ -13,4 +13,5 @@ Estas situaciones siguen una ruta distinta a la del planificador. Cada una enlaz
 | Vienes con hijos | [Escolarización del alumnado recién llegado](https://www.barcelona.cat/internationalwelcome/en/procedure/schooling-newly-arrived-students) |
 | Conducir | [Permiso de conducir](guides/driving-licence.md) |
 | Impuestos | [Impuestos](guides/tax.md) |
+| Alquilar un piso o una habitación | [Guía de alquiler](barcelona/renting.md) |
 | Renovar una autorización o no sabes qué hacer | [SAIER](barcelona/help.md) |

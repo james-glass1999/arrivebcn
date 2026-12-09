@@ -58,3 +58,9 @@
 - name: modelo-720
   url: https://sede.agenciatributaria.gob.es/Sede/procedimientoini/GI34.shtml
   guide: docs/guides/tax.md
+- name: renting-international-welcome
+  url: https://barcelona.cat/internationalwelcome/en/need/housing/renting-flat
+  guide: docs/barcelona/renting.md
+- name: renting-omic
+  url: https://ajuntament.barcelona.cat/omic/en/renting-home
+  guide: docs/barcelona/renting.md
