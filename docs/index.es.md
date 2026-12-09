@@ -10,12 +10,12 @@ Mudarte a Barcelona significa NIE, TIE, padrón, Seguridad Social y más, en un 
 2. **Obtén tu ruta:** los trámites que necesitas, en orden, con los documentos que debes llevar.
 3. **Sigue los enlaces:** cada paso enlaza a la página oficial y te dice cuándo lo revisamos por última vez.
 
-## Por qué puedes fiarte
+!!! trust "Por qué puedes fiarte"
 
-- Cada paso enlaza a su fuente oficial.
-- Cada página muestra la fecha de su última revisión.
-- Vigilamos a diario las páginas oficiales para detectar cambios.
-- Señalamos dónde se equivocan los consejos no oficiales.
+    - **Cada paso enlaza a su fuente oficial**, para que puedas comprobarlo tú.
+    - **Cada página muestra la fecha de su última revisión.**
+    - **Vigilamos a diario las páginas oficiales** para detectar cambios.
+    - **Señalamos dónde se equivocan los consejos no oficiales**, de blogs a respuestas de IA.
 
 !!! info "Versión en español"
     Toda la web está en español. Algunas fuentes oficiales solo están en inglés; lo indicamos junto al enlace.

@@ -10,9 +10,9 @@ Moving to Barcelona means NIE, TIE, padrón, Social Security and more, in an ord
 2. **Get your route:** the procedures you need, in order, with the documents to bring.
 3. **Follow the links:** every step points to the official page and tells you when we last checked it.
 
-## Why trust it
+!!! trust "Why trust it"
 
-- Every step links to the official source.
-- Each page shows the date it was last checked.
-- We point out where unofficial advice gets it wrong.
-
+    - **Every step links to the official source**, so you can check it yourself.
+    - **Each page shows the date it was last checked.**
+    - **Official pages are monitored every day** for changes.
+    - **We point out where unofficial advice gets it wrong**, from blogs to AI answers.
