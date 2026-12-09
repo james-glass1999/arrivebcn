@@ -60,3 +60,7 @@
 .md-typeset .trust ul{list-style:none;padding-left:0;margin-left:0}
 .md-typeset .trust ul li{position:relative;padding-left:1.6rem;margin-left:0}
 .md-typeset .trust ul li::before{content:"✓";position:absolute;left:0;top:0;color:#E8743B;font-weight:700}
+
+/* Section links: link icon instead of the ¶ symbol */
+.md-typeset .headerlink{font-size:0;width:.9em;height:.9em;vertical-align:middle;display:inline-block}
+.md-typeset .headerlink::before{content:"";display:inline-block;width:.95rem;height:.95rem;background-color:currentColor;-webkit-mask:url('data:image/svg+xml;charset=utf-8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3.9 12c0-1.71 1.39-3.1 3.1-3.1h4V7H7a5 5 0 0 0 0 10h4v-1.9H7c-1.71 0-3.1-1.39-3.1-3.1M8 13h8v-2H8v2m9-6h-4v1.9h4c1.71 0 3.1 1.39 3.1 3.1s-1.39 3.1-3.1 3.1h-4V17h4a5 5 0 0 0 0-10Z"/></svg>') center/contain no-repeat;mask:url('data:image/svg+xml;charset=utf-8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3.9 12c0-1.71 1.39-3.1 3.1-3.1h4V7H7a5 5 0 0 0 0 10h4v-1.9H7c-1.71 0-3.1-1.39-3.1-3.1M8 13h8v-2H8v2m9-6h-4v1.9h4c1.71 0 3.1 1.39 3.1 3.1s-1.39 3.1-3.1 3.1h-4V17h4a5 5 0 0 0 0-10Z"/></svg>') center/contain no-repeat}
