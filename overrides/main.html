@@ -6,6 +6,9 @@
 {% endblock %}
 {% block content %}
   {% if page.file.src_uri in ["index.md","index.es.md"] %}{% include "partials/skyline.html" %}{% endif %}
+  {% set art = {"planner":"planner","guides/index":"guides","barcelona/index":"barcelona","other-situations":"other","about":"about"} %}
+  {% set key = page.file.src_uri | replace(".es.md","") | replace(".md","") %}
+  {% if key in art %}{% include "partials/art/" ~ art[key] ~ ".html" %}{% endif %}
   {% if config.theme.language == "es" and not page.file.src_uri.endswith(".es.md") %}
   <div class="admonition note">
     <p class="admonition-title">Esta página aún no está traducida</p>
