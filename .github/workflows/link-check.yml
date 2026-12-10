@@ -19,7 +19,7 @@ jobs:
         id: lychee
         uses: lycheeverse/lychee-action@v2
         with:
-          args: --config lychee.toml --no-progress "docs/**/*.md" "docs/tool/index.html"
+          args: --config lychee.toml --no-progress --root-dir ${{ github.workspace }}/docs "docs/**/*.md" "docs/tool/index.html" "docs/tool/es/index.html"
           output: ./link-report.md
           fail: false
       - name: Open an issue if any link is broken

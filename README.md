@@ -18,7 +18,8 @@ Four official sites block automated checkers, so they are excluded from the dail
 - https://bcnroc.ajuntament.barcelona.cat/items/7cd43263-9d0c-4c16-8400-e36201cbb86d (regularisation guide, applicants)
 - https://bcnroc.ajuntament.barcelona.cat/items/10db147c-e0aa-4f78-a28f-77baffe90751 (regularisation guide, employers)
 - https://www.inclusion.gob.es/en/brexit (British nationals)
-- https://revista.seg-social.es/-/guia-para-darte-de-alta-en-la-seguridad-social-como-trabajador-autonomo (autónomo guide)
+- https://revista.seg-social.es
+- www.interior.gob.es (news page on appointment sellers, used in the appointment guide)/-/guia-para-darte-de-alta-en-la-seguridad-social-como-trabajador-autonomo (autónomo guide)
 
 ## Official-page change check
 

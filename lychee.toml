@@ -11,4 +11,9 @@ exclude = [
   "^https://bcnroc\\.ajuntament\\.barcelona\\.cat/",
   "^https://www\\.inclusion\\.gob\\.es/",
   "^https://revista\\.seg-social\\.es/",
+  "^https://www\\.interior\\.gob\\.es/",
 ]
+
+# Resolve site-internal links the way the built site does
+fallback_extensions = ["md", "html"]
+index_files = ["index.html", "index.md", "."]
