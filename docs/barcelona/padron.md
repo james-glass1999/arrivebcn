@@ -1,3 +1,7 @@
+---
+description: "How to register on the padrón in Barcelona (empadronamiento): online, in person or by phone, proof of address and documents."
+---
+
 # Padrón (empadronamiento)
 
 Registering where you live is compulsory, free, and unlocks almost everything else: residence, the health card, schools.

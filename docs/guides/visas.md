@@ -1,3 +1,7 @@
+---
+description: "Visas and residence permits for non-EU citizens moving to Barcelona: types, the general route, and which permits you can apply for from Spain."
+---
+
 # Visas and residence permits
 
 Non-EU citizens need a national visa to stay in Spain more than 90 days to work, study or live. The exact documents depend on the type of visa and on the consulate, so this page gives the general route and where to find your version.

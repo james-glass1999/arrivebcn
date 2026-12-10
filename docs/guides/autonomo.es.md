@@ -1,3 +1,7 @@
+---
+description: "Cómo darte de alta como autónomo en España: modelo 036, Seguridad Social con Import@ss y la tarifa plana de 80 €."
+---
+
 # Alta como autónomo
 
 Los autónomos se dan de alta dos veces, **antes** de empezar a trabajar: primero en Hacienda (Agencia Tributaria) y después en la Seguridad Social (RETA). Las dos altas son gratuitas.

@@ -1,3 +1,7 @@
+---
+description: "Cómo conseguir el certificado digital de la FNMT para hacer tus trámites en línea: solicitud, acreditación y descarga."
+---
+
 # Certificado digital
 
 No es obligatorio, pero te permite hacer casi todo en línea: padrón, impuestos, Seguridad Social, citas. Es gratis para cualquier persona mayor de edad con DNI o NIE.

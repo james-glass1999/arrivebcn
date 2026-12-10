@@ -1,3 +1,7 @@
+---
+description: "Privacidad en ArriveBCN: sin cuentas, sin cookies y sin publicidad. Las visitas se cuentan de forma anónima y tus respuestas se quedan en tu navegador."
+---
+
 # Privacidad
 
 ArriveBCN no recoge datos personales.

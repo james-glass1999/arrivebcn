@@ -1,3 +1,7 @@
+---
+description: "Renting a flat or room in Barcelona: legal deposit, extra guarantees, agency fees, contract length, 2026 rules and avoiding scams."
+---
+
 # Renting a flat or room
 
 Barcelona is one of Spain's hardest places to rent, and newcomers are a favourite target for scams. This guide covers what you can legally be asked to pay, how long a contract lasts, the new 2026 rules for seasonal and room rentals, and where to get free help.

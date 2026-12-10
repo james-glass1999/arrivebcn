@@ -1,3 +1,7 @@
+---
+description: "Visados y autorizaciones de residencia para ciudadanos de fuera de la UE que se mudan a Barcelona: tipos, la ruta general y cuáles se piden desde España."
+---
+
 # Visados y autorizaciones de residencia
 
 Los ciudadanos de fuera de la UE necesitan un visado nacional para quedarse en España más de 90 días a trabajar, estudiar o vivir. Los documentos exactos dependen del tipo de visado y del consulado, así que esta página explica la ruta general y dónde encontrar la tuya.

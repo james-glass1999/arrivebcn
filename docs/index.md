@@ -1,3 +1,7 @@
+---
+description: "Your Barcelona paperwork, in the right order. Free planner and step-by-step guides for NIE, TIE, padrón and more, checked against official sources."
+---
+
 # Your Barcelona paperwork, in the right order
 
 Moving to Barcelona means NIE, TIE, padrón, Social Security and more, in an order nobody explains. ArriveBCN gives you a personal checklist and plain-language guides, every step checked against official sources.

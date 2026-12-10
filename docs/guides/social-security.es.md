@@ -1,3 +1,7 @@
+---
+description: "Cómo conseguir tu número de la Seguridad Social en línea, gratis y al momento con Import@ss, incluso sin certificado digital."
+---
+
 # Número de la Seguridad Social
 
 Todo el mundo necesita un número de la Seguridad Social (NUSS) antes de empezar a trabajar, por cuenta ajena o como autónomo. Se obtiene una sola vez y no caduca.

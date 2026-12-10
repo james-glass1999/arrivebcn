@@ -1,3 +1,7 @@
+---
+description: "Cómo conseguir cita previa para tu NIE, NIE verde o TIE en Barcelona. La cita es gratuita: por qué no debes pagar nunca por ella."
+---
+
 # Cómo conseguir cita previa
 
 La mayoría de los trámites de extranjería en la policía (NIE, NIE verde, TIE, huellas) necesitan cita previa en línea, y en Barcelona cuesta encontrarla. Esta página explica cómo pedirla, qué ayuda y qué evitar.

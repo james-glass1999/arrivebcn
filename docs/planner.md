@@ -1,3 +1,7 @@
+---
+description: "Answer 4 questions and get your personal checklist of Barcelona paperwork: which procedures you need, in what order, and what to bring."
+---
+
 # What do I need?
 
 The planner asks a few questions and gives you a personal checklist of procedures, in the right order.

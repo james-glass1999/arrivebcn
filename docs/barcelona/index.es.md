@@ -1,3 +1,7 @@
+---
+description: "Trámites propios de Barcelona: empadronamiento, tarjeta sanitaria, alquiler, colegios y ayuda gratuita para recién llegados."
+---
+
 # Barcelona
 
 Estos pasos son propios de Barcelona. Para las normas que se aplican en toda España, consulta las [guías](../guides/index.md).

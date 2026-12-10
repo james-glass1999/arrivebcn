@@ -1,3 +1,7 @@
+---
+description: "Impuestos al mudarte a España: la regla de los 183 días, la declaración de la renta, la Ley Beckham (modelo 149) y los bienes en el extranjero (modelo 720)."
+---
+
 # Impuestos al mudarte a España
 
 Tu tarjeta de residencia y tu situación fiscal son cosas distintas. Esta guía explica cuándo pasas a ser residente fiscal en España, la declaración anual de la renta, el régimen especial para quienes vienen a trabajar y la declaración de bienes en el extranjero.

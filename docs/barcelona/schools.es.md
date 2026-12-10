@@ -1,3 +1,7 @@
+---
+description: "Colegios y guarderías en Barcelona para recién llegados: cómo funciona el sistema, plaza a mitad de curso, preinscripción y escoles bressol."
+---
+
 # Colegios y guarderías
 
 ¿Te mudas con hijos? La escolarización es obligatoria de los **6 a los 16 años**, y los colegios públicos son gratuitos. En Barcelona, las plazas escolares las gestiona el **Consorci d'Educació de Barcelona**. Esta guía explica el sistema, cómo conseguir plaza si llegas a mitad de curso y la preinscripción anual para septiembre.

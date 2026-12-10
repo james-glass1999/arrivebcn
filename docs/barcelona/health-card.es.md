@@ -1,3 +1,7 @@
+---
+description: "Cómo conseguir la tarjeta sanitaria (TSI) en Barcelona: quién tiene derecho, solicitud en línea o en tu CAP, documentos y plazos."
+---
+
 # Tarjeta sanitaria (TSI)
 
 Tu tarjeta sanitaria individual del sistema público de salud de Cataluña (CatSalut). La necesitas para tener médico de familia, pedir visita y obtener medicamentos subvencionados. Es gratis, y cada miembro de la familia necesita la suya.

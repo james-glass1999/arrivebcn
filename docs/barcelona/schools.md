@@ -1,3 +1,7 @@
+---
+description: "Schools and childcare in Barcelona for newcomers: how the system works, getting a place mid-year, pre-enrolment and nurseries."
+---
+
 # Schools and childcare
 
 Moving with children? School is compulsory from **6 to 16**, and public schools are free. In Barcelona, school places are managed by the **Barcelona Education Consortium** (Consorci d'Educació de Barcelona). This guide explains the system, how to get a place when you arrive mid-year, and the yearly application for September.

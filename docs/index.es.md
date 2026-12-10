@@ -1,3 +1,7 @@
+---
+description: "Tus trámites en Barcelona, en el orden correcto. Planificador gratuito y guías paso a paso de NIE, TIE, padrón y más, revisadas en fuentes oficiales."
+---
+
 # Tus trámites en Barcelona, en el orden correcto
 
 Mudarte a Barcelona significa NIE, TIE, padrón, Seguridad Social y más, en un orden que nadie te explica. ArriveBCN te da una lista personal y guías claras, con cada paso revisado en fuentes oficiales.

@@ -1,3 +1,7 @@
+---
+description: "How to register as autónomo (self-employed) in Spain: Modelo 036, Social Security via Import@ss, and the €80 flat rate."
+---
+
 # Register as autónomo
 
 Freelancers register twice, **before** they start working: first with the tax agency (Hacienda), then with Social Security (RETA). Both are free.

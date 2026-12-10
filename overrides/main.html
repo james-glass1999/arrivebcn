@@ -5,7 +5,7 @@
   {% set home = page.file.src_uri in ["index.md","index.es.md"] %}
   {% set tagline = "Tus trámites en Barcelona, en el orden correcto" if es else "Your Barcelona paperwork, in the right order" %}
   {% set og_title = ("ArriveBCN – " ~ tagline) if home else (page.title ~ " – ArriveBCN") %}
-  {% set og_desc = config.site_description %}
+  {% set og_desc = page.meta.description if page.meta and page.meta.description else config.site_description %}
   {% set og_img = "https://arrivebcn.com/assets/social-card" ~ ("-es" if es else "") ~ ".png" %}
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="ArriveBCN">

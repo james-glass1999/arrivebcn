@@ -1,3 +1,7 @@
+---
+description: "Canjear un permiso de conducir extranjero en España: UE, Reino Unido y países con convenio, la regla de 6 meses, pasos en la DGT, tasas y documentos."
+---
+
 # Permiso de conducir
 
 Lo que necesitas depende del país que expidió tu permiso.

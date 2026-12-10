@@ -1,3 +1,7 @@
+---
+description: "Cómo empadronarte en Barcelona: en línea, en persona o por teléfono, prueba del domicilio y documentos."
+---
+
 # Padrón (empadronamiento)
 
 Empadronarte en tu domicilio es obligatorio y gratis, y te abre la puerta a casi todo lo demás: la residencia, la tarjeta sanitaria y los colegios.

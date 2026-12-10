@@ -1,3 +1,7 @@
+---
+description: "ArriveBCN privacy: no accounts, no cookies, no advertising. Visits are counted anonymously and your planner answers stay in your browser."
+---
+
 # Privacy
 
 ArriveBCN does not collect personal data.

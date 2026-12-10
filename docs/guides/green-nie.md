@@ -1,3 +1,7 @@
+---
+description: "How EU citizens register as residents in Barcelona (green NIE): form EX-18, the €12 fee, appointment, documents and the right order."
+---
+
 # Green NIE: registering as an EU resident
 
 EU, EEA and Swiss citizens staying more than three months must register as residents. You get a certificate, often called the green NIE, with your NIE number on it. It does not expire.

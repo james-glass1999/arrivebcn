@@ -1,3 +1,7 @@
+---
+description: "Tax when you move to Spain: the 183-day rule, the yearly Renta return, the Beckham law (Modelo 149) and declaring assets abroad (Modelo 720)."
+---
+
 # Tax when you move to Spain
 
 Your residence card and your tax status are two different things. This guide covers when you become a Spanish tax resident, the yearly income tax return, the special regime for people moving here for work, and the declaration of assets held abroad.

@@ -1,3 +1,7 @@
+---
+description: "How to get your health card (TSI) in Barcelona: who qualifies, applying online or at your CAP, documents and timing."
+---
+
 # Health card (TSI)
 
 Your individual health card for Catalonia's public health service (CatSalut). You need it to get a family doctor, book appointments and get subsidised medicines. Free; each family member needs their own.

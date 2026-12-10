@@ -1,3 +1,7 @@
+---
+description: "How to get a Spanish digital certificate (FNMT) to do your paperwork online: request, identity check and download."
+---
+
 # Digital certificate
 
 Not required, but it lets you do almost everything online afterwards: padrón, tax, Social Security, appointments. Free for anyone of legal age with a DNI or NIE.

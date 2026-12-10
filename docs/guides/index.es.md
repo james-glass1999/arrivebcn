@@ -1,3 +1,7 @@
+---
+description: "Guías paso a paso de trámites en España: NIE, NIE verde, TIE, visados, Seguridad Social, autónomo, impuestos, permiso de conducir y cita previa."
+---
+
 # Guías: las normas en toda España
 
 Estos trámites funcionan igual en toda España. Para los pasos propios de Barcelona (padrón, tarjeta sanitaria, ayuda local), consulta [Barcelona](../barcelona/index.md).

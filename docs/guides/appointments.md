@@ -1,3 +1,7 @@
+---
+description: "How to get a cita previa for your NIE, green NIE or TIE in Barcelona. Appointments are free: why you should never pay for one."
+---
+
 # How to get an appointment (cita previa)
 
 Most police procedures for foreigners (NIE, green NIE, TIE, fingerprints) need an appointment booked online, and in Barcelona they can be hard to find. This page explains how to book, what helps, and what to avoid.

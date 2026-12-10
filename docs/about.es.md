@@ -1,3 +1,7 @@
+---
+description: "Sobre ArriveBCN: una guía independiente de trámites en Barcelona. Cómo revisamos cada paso en fuentes oficiales y cómo contactarnos."
+---
+
 # Acerca de ArriveBCN
 
 ArriveBCN es una guía independiente para quienes se mudan a Barcelona. No es una web oficial ni ofrece asesoramiento legal.

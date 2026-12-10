@@ -1,3 +1,7 @@
+---
+description: "About ArriveBCN: an independent guide to Barcelona paperwork. How we check every step against official sources, and how to contact us."
+---
+
 # About ArriveBCN
 
 ArriveBCN is an independent guide for people moving to Barcelona. It is not an official government site and does not give legal advice.

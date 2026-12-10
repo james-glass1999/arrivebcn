@@ -1,3 +1,7 @@
+---
+description: "Montar un negocio en España: autónomo o SL, crear una sociedad, capitalizar el paro (pago único) y permisos para emprendedores de fuera de la UE."
+---
+
 # Montar un negocio
 
 En España puedes trabajar por tu cuenta de dos formas principales: como **autónomo** (a tu nombre) o mediante una **sociedad**, normalmente una sociedad limitada (**SL**). Esta guía las compara, explica cómo crear una SL y cubre las dos formas de usar tu **prestación por desempleo (paro)** para empezar.

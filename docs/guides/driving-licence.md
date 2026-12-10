@@ -1,3 +1,7 @@
+---
+description: "Exchanging a foreign driving licence in Spain: EU, UK and agreement countries, the 6-month rule, DGT steps, fees and documents."
+---
+
 # Driving licence
 
 What you need depends on where your licence was issued.

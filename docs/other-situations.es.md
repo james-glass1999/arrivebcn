@@ -1,3 +1,7 @@
+---
+description: "Trámites en Barcelona para otras situaciones: asilo, familiares de ciudadanos de la UE, británicos, mudanzas dentro de España, hijos, conducir, impuestos y alquiler."
+---
+
 # Otras situaciones
 
 Estas situaciones siguen una ruta distinta a la del planificador. Cada una enlaza a la página oficial o a asesoramiento gratuito.

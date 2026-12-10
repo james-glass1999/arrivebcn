@@ -1,3 +1,7 @@
+---
+description: "Alquilar un piso o una habitación en Barcelona: fianza legal, garantías, honorarios de agencia, duración, normas de 2026 y cómo evitar estafas."
+---
+
 # Alquilar un piso o una habitación
 
 Barcelona es uno de los lugares de España donde más cuesta alquilar, y los recién llegados son un objetivo habitual de las estafas. Esta guía explica qué te pueden pedir legalmente, cuánto dura un contrato, las nuevas normas de 2026 para alquileres de temporada y de habitaciones, y dónde pedir ayuda gratuita.

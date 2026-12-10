@@ -1,3 +1,7 @@
+---
+description: "Cómo conseguir el número NIE en Barcelona: formulario EX-15, tasa 790-012, cita previa con la policía y qué llevar."
+---
+
 # Número NIE
 
 El NIE es tu número de identidad de extranjero. Te identifica, pero no te da derecho a vivir ni a trabajar en España. No cambia nunca, aunque cambie tu situación de residencia.

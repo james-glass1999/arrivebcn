@@ -1,3 +1,7 @@
+---
+description: "Cómo se registran como residentes los ciudadanos de la UE en Barcelona (NIE verde): formulario EX-18, tasa de 12 €, cita, documentos y el orden correcto."
+---
+
 # NIE verde: registro como residente de la UE
 
 Los ciudadanos de la UE, el EEE y Suiza que se quedan más de tres meses deben registrarse como residentes. Recibes un certificado, conocido como NIE verde, con tu número NIE. No caduca.

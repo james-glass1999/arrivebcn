@@ -1,3 +1,7 @@
+---
+description: "How non-EU residents get the TIE card in Barcelona: EX-17 or MI-TIE, the fingerprint appointment, fees, documents and timing."
+---
+
 # TIE: foreigner ID card (non-EU)
 
 The TIE is the physical card for non-EU residents. It shows your NIE and proves you're allowed to stay in Spain for more than six months. It does not, on its own, give you the right to work: that comes from your residence permit.

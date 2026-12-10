@@ -1,3 +1,7 @@
+---
+description: "Barcelona paperwork for other situations: asylum, family of EU citizens, British residents, moving within Spain, children, driving, tax and renting."
+---
+
 # Other situations
 
 These need a different route from the planner. Each links to the official page or free advice.

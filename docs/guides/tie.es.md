@@ -1,3 +1,7 @@
+---
+description: "Cómo consiguen la TIE los residentes de fuera de la UE en Barcelona: EX-17 o MI-TIE, cita de huellas, tasas, documentos y plazos."
+---
+
 # TIE: tarjeta de identidad de extranjero (fuera de la UE)
 
 La TIE es la tarjeta física de los residentes de fuera de la UE. Muestra tu NIE y acredita que puedes estar en España más de seis meses. Por sí sola no te da derecho a trabajar: eso depende de tu autorización de residencia.

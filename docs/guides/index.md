@@ -1,3 +1,7 @@
+---
+description: "Step-by-step guides to Spanish paperwork: NIE, green NIE, TIE, visas, Social Security, autónomo, tax, driving licence and appointments."
+---
+
 # Guides: the rules across Spain
 
 These procedures work the same way everywhere in Spain. For Barcelona-specific steps (padrón, health card, local help), see [Barcelona](../barcelona/index.md).

@@ -1,3 +1,7 @@
+---
+description: "How to get your Spanish Social Security number online, free and instantly with Import@ss, even without a digital certificate."
+---
+
 # Social Security number
 
 Everyone needs a Social Security number (NUSS) before they start working, as an employee or autónomo. You only get it once, and it never expires.

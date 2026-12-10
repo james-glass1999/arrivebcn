@@ -1,3 +1,7 @@
+---
+description: "How to get an NIE number in Barcelona: form EX-15, the 790-012 fee, booking a police appointment and what to bring."
+---
+
 # NIE number
 
 The NIE is your foreigner identification number. It identifies you; it does not give you the right to live or work in Spain. It never changes, even if your residence status does.

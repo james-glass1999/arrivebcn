@@ -1,3 +1,7 @@
+---
+description: "Starting a business in Spain: autónomo vs SL, setting up a company, using your paro (pago único), and permits for non-EU founders."
+---
+
 # Starting a business
 
 You can work for yourself in Spain in two main ways: as an **autónomo** (self-employed, in your own name) or through a **company**, usually a limited company (**SL**). This guide compares them, explains how to set up an SL, and covers the two ways to use your **unemployment benefit (paro)** to get started.
