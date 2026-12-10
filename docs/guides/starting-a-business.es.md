@@ -5,6 +5,9 @@ En España puedes trabajar por tu cuenta de dos formas principales: como **autó
 !!! warning "¿Cobras el paro? Lee el apartado 3 antes de darte de alta"
     El orden de los trámites importa. Si te das de alta como autónomo antes de pedir el pago único, pierdes esa opción para siempre.
 
+!!! info "¿No eres de la UE?"
+    Primero necesitas una autorización de residencia que permita trabajar por cuenta propia. Consulta el [apartado 4](#4-si-vienes-de-fuera-de-la-ue-para-montar-un-negocio).
+
 ## 1. ¿Autónomo o sociedad?
 
 | | Autónomo | Sociedad limitada (SL) |
@@ -69,6 +72,47 @@ Sigues cobrando tu prestación mensual mientras trabajas por tu cuenta, durante 
 - Se acaba si empiezas a trabajar por cuenta ajena.
 
 **¿No sabes cuál te conviene?** Pregunta al SEPE cuánta prestación te queda y compara. El pago único te da más dinero al principio; la opción B te da un ingreso mensual mientras pruebas tu negocio.
+
+## 4. Si vienes de fuera de la UE para montar un negocio
+
+Si no eres ciudadano de la UE, el EEE o Suiza, necesitas una **autorización de residencia que permita trabajar por cuenta propia** antes de darte de alta como autónomo o dirigir tu propia empresa. Hay tres vías principales:
+
+| | Residencia y trabajo por cuenta propia | Residencia para emprendedores | Nómada digital |
+|---|---|---|---|
+| Para | Cualquier negocio viable: una tienda, un oficio, servicios como freelance | Un proyecto **innovador** o de especial interés económico para España | Teletrabajo para clientes o empresas **de fuera** de España |
+| Requisito clave | Plan de negocio, inversión suficiente y la cualificación o experiencia para la actividad | Informe favorable de **ENISA**, la entidad pública que evalúa el proyecto | Ingresos del 200 % del salario mínimo; hasta el 20 % del trabajo puede ser para clientes españoles |
+| Solicitud desde fuera | En el consulado de España donde vives | En línea ante la UGE y después el visado en el consulado | En el consulado de España donde vives |
+| Solicitud desde España | Solo tras al menos 1 año viviendo aquí de forma regular como residente o estudiante | En línea ante la UGE, si estás aquí de forma regular | En línea ante la UGE, si estás aquí de forma regular |
+| Resolución | En 3 meses | En 20 días | En 20 días |
+| Duración inicial | En general, 1 año | 3 años, y renovaciones de 2 | 3 años, y renovaciones de 2 |
+| Tasas | Residencia 10,94 €; trabajo hasta 203,84 € (exento con ingresos inferiores a 30.000 € el último año) | 73,26 € la autorización; el visado suele costar 60 € | 73,26 € la autorización; el visado suele costar 60 € |
+
+!!! tip "Solicítalo en línea aquí"
+    - **Residencia por cuenta propia, formulario EX-07:** [modelos oficiales, Ministerio de Inclusión](https://www.inclusion.gob.es/web/migraciones/modelos-generales). Se presenta en el consulado de España donde vives (consulta su página de «Visados») o en la Oficina de Extranjería de Barcelona si ya vives aquí
+    - **Emprendedores, paso 1, informe de ENISA:** [ENISA](https://www.enisa.es/), elige «Autorización de residencia para emprendedores»
+    - **Emprendedores o nómada digital, paso 2, solicitud en línea:** [UGE, Unidad de Grandes Empresas y Colectivos Estratégicos](https://www.inclusion.gob.es/web/unidadgrandesempresas/autorizaciones-y-requisitos)
+    - **Guía paso a paso del Gobierno para emprendedores:** [ONE, ventanilla única de talento](https://one.gob.es/en/procedures/residence-application-entrepreneurs) (en inglés)
+
+### Residencia y trabajo por cuenta propia: los pasos
+
+1. **Prepara tu plan de negocio**, con la inversión, cómo la financiarás y las licencias que necesite la actividad.
+2. **Pide un informe de valoración del plan** a una organización de trabajadores autónomos reconocida, como ATA, UPTA, CIAE, OPA o UATAE.
+3. **Preséntalo en el consulado de España** donde vives, con el formulario EX-07, tu pasaporte, el certificado de antecedentes penales, la prueba de medios económicos para vivir y tu titulación. Paga las tasas antes de la cita.
+4. **Cuando te la concedan, recoge el visado** en el consulado en el plazo de un mes.
+5. **Al llegar, date de alta en la Seguridad Social en los 3 meses siguientes**, antes de empezar a trabajar. Tu autorización depende de ello. Antes, consigue tu [número de la Seguridad Social](social-security.md).
+6. **Pide tu [TIE](tie.md)** en el mes siguiente al alta y completa tu alta como [autónomo](autonomo.md) o la constitución de tu sociedad.
+
+### Residencia para emprendedores: los pasos
+
+1. **Pide el informe de ENISA** en su web, eligiendo «Autorización de residencia para emprendedores». ENISA valora la innovación y la escalabilidad del proyecto y tu papel en él.
+2. **Presenta la solicitud en línea ante la UGE** (Unidad de Grandes Empresas y Colectivos Estratégicos), con certificado digital o Cl@ve, y los formularios MI-T y, para tu familia, MI-F. Necesitarás acreditar medios económicos (200 % del salario mínimo, más un porcentaje por cada familiar) y un seguro médico de una aseguradora autorizada en España.
+3. **Si estás fuera de España, recoge el visado** en el consulado una vez concedida la autorización.
+4. **Tu familia** (pareja, hijos, familiares a cargo) puede solicitarlo contigo o más adelante.
+
+!!! tip "¿No sabes qué vía te corresponde?"
+    Una tienda, un bar o un oficio suele ir por la **residencia y trabajo por cuenta propia**. Una startup tecnológica o innovadora debería mirar la **residencia para emprendedores**. ¿Trabajas en remoto para clientes extranjeros? Consulta la [vía de nómada digital](visas.md). El SAIER asesora gratis sobre cuál te encaja.
+
+**Fuentes oficiales:** [Barcelona International Welcome: residencia y trabajo por cuenta propia](https://barcelona.cat/internationalwelcome/en/residence-and-self-employment) (en inglés) · [Barcelona International Welcome: residencia para emprendedores](https://barcelona.cat/internationalwelcome/en/residence-for-entrepreneurs-and-business-activity) (en inglés) · [UGE: emprendedores](https://www.inclusion.gob.es/web/unidadgrandesempresas/emprendedores)
 
 ## Dónde pedir ayuda gratuita
 

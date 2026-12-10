@@ -5,6 +5,9 @@ You can work for yourself in Spain in two main ways: as an **autónomo** (self-e
 !!! warning "On unemployment benefit? Read section 3 before you register"
     The order you do things in matters. If you register as autónomo before applying for the lump sum, you lose that option for good.
 
+!!! info "Not from the EU?"
+    You need a residence permit that allows self-employment first. See [section 4](#4-arriving-from-outside-the-eu-to-start-a-business).
+
 ## 1. Autónomo or company?
 
 | | Autónomo | Limited company (SL) |
@@ -69,6 +72,47 @@ You keep receiving your monthly benefit while working for yourself, for **up to 
 - It ends if you start working for an employer.
 
 **Not sure which suits you?** Ask SEPE how much benefit you have left, then compare. The lump sum gives you more money up front; option B gives you a monthly income while you test your business.
+
+## 4. Arriving from outside the EU to start a business
+
+If you're not an EU, EEA or Swiss citizen, you need a **residence permit that allows self-employment** before you can register as autónomo or run your own company. There are three main routes:
+
+| | Self-employment permit | Entrepreneur permit | Digital nomad permit |
+|---|---|---|---|
+| For | Any viable business: a shop, a trade, freelance services | An **innovative** project or one of special economic interest to Spain | Remote work for clients or employers **outside** Spain |
+| Key requirement | A business plan, a sufficient investment and the qualifications or experience for the activity | A favourable report from **ENISA**, the state agency that assesses the project | Income of 200% of the minimum wage; up to 20% of your work can be for Spanish clients |
+| Apply from abroad | At the Spanish consulate where you live | Online with the UGE, then a visa at the consulate | At the Spanish consulate where you live |
+| Apply from Spain | Only after at least 1 year living here legally as a resident or student | Online with the UGE, if you're here legally | Online with the UGE, if you're here legally |
+| Decision | Within 3 months | Within 20 days | Within 20 days |
+| First permit lasts | Generally 1 year | 3 years, then 2-year renewals | 3 years, then 2-year renewals |
+| Fees | Residence €10.94; work fee up to €203.84 (exempt below €30,000 income last year) | €73.26 for the permit; visa usually €60 | €73.26 for the permit; visa usually €60 |
+
+!!! tip "Apply online here"
+    - **Self-employment permit, form EX-07:** [official forms, Ministry of Inclusion](https://www.inclusion.gob.es/web/migraciones/modelos-generales). Apply at the Spanish consulate where you live (check its "Visados" page), or at the Barcelona immigration office if you're already living here
+    - **Entrepreneur permit, step 1, ENISA report:** [ENISA](https://www.enisa.es/), choose "Autorización de residencia para emprendedores"
+    - **Entrepreneur or digital nomad permit, step 2, apply online:** [UGE, Large Companies and Strategic Groups Unit](https://www.inclusion.gob.es/en/web/unidadgrandesempresas/autorizaciones-y-requisitos)
+    - **Step-by-step government guide for entrepreneurs:** [ONE, Spain's single window for talent](https://one.gob.es/en/procedures/residence-application-entrepreneurs)
+
+### Self-employment permit: the steps
+
+1. **Prepare your business plan**, with the investment, how you'll fund it and any licences the activity needs.
+2. **Get a valuation report on the plan** from a recognised self-employed workers' organisation, such as ATA, UPTA, CIAE, OPA or UATAE.
+3. **Apply at the Spanish consulate** where you live, with form EX-07, your passport, criminal record certificate, proof of funds for living costs and your qualifications. Pay the fees before your appointment.
+4. **Once it's approved, collect your visa** at the consulate within one month.
+5. **After you arrive, register with Social Security within 3 months**, before you start working. Your permit depends on it. Get your [Social Security number](social-security.md) first.
+6. **Apply for your [TIE](tie.md)** within one month of registering, and complete your [autónomo](autonomo.md) or company registration.
+
+### Entrepreneur permit: the steps
+
+1. **Request the ENISA report** on its website, choosing "Autorización de residencia para emprendedores". ENISA assesses how innovative and scalable the project is and your role in it.
+2. **Apply online through the UGE** (the government unit for large companies and strategic groups), with a digital certificate or Cl@ve, forms MI-T and, for family members, MI-F. You'll need proof of funds (200% of the minimum wage, plus more for each family member) and health insurance from an insurer authorised in Spain.
+3. **If you're outside Spain, collect your visa** at the consulate once the permit is granted.
+4. **Your family** (partner, children, dependent relatives) can apply with you or later.
+
+!!! tip "Not sure which route fits?"
+    A local shop, café or trade usually goes through the **self-employment permit**. A tech or innovative start-up should look at the **entrepreneur permit**. Working remotely for foreign clients? See the [digital nomad route](visas.md). SAIER gives free advice on which one fits you.
+
+**Official sources:** [Barcelona International Welcome: residence and self-employment](https://barcelona.cat/internationalwelcome/en/residence-and-self-employment) · [Barcelona International Welcome: residence for entrepreneurs](https://barcelona.cat/internationalwelcome/en/residence-for-entrepreneurs-and-business-activity) · [UGE: entrepreneurs](https://www.inclusion.gob.es/en/web/unidadgrandesempresas/emprendedores)
 
 ## Where to get free help
 

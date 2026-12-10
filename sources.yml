@@ -73,3 +73,9 @@
 - name: sepe-benefit-while-self-employed
   url: https://sepe.es/HomeSepe/prestaciones-desempleo/cobrando-prestacion-subsidio-desempleo/trabajo-como-autonomo.html
   guide: docs/guides/starting-a-business.md
+- name: self-employment-permit
+  url: https://barcelona.cat/internationalwelcome/en/residence-and-self-employment
+  guide: docs/guides/starting-a-business.md
+- name: entrepreneur-permit
+  url: https://barcelona.cat/internationalwelcome/en/residence-for-entrepreneurs-and-business-activity
+  guide: docs/guides/starting-a-business.md
