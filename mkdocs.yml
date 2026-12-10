@@ -46,6 +46,7 @@ plugins:
             About: Acerca de
             Privacy: Privacidad
             Tax: Impuestos
+            Starting a business: Montar un negocio
             Getting an appointment: Cómo conseguir cita previa
             NIE number: Número NIE
             Green NIE (EU citizens): NIE verde (ciudadanos de la UE)
@@ -80,6 +81,7 @@ nav:
       - Visas: guides/visas.md
       - Social Security number: guides/social-security.md
       - Register as autónomo: guides/autonomo.md
+      - Starting a business: guides/starting-a-business.md
       - Digital certificate: guides/digital-certificate.md
       - Driving licence: guides/driving-licence.md
       - Tax: guides/tax.md

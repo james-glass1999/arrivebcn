@@ -11,6 +11,7 @@ These procedures work the same way everywhere in Spain. For Barcelona-specific s
 | [Visas](visas.md) | Non-EU citizens staying more than 90 days |
 | [Social Security number](social-security.md) | Anyone who will work |
 | [Autónomo](autonomo.md) | Freelancers |
+| [Starting a business](starting-a-business.md) | Anyone setting up as autónomo or a company, including people on unemployment benefit |
 | [Digital certificate](digital-certificate.md) | Recommended for everyone |
 | [Driving licence](driving-licence.md) | Anyone who drives |
 | [Tax](tax.md) | Anyone who becomes tax resident, works or has assets abroad |

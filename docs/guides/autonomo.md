@@ -8,6 +8,13 @@ Freelancers register twice, **before** they start working: first with the tax ag
 - **Non-EU citizens** also need a residence permit that allows self-employment, and a [Social Security number](social-security.md).
 - A [digital certificate](digital-certificate.md) lets you do everything online.
 
+!!! tip "Apply online here"
+    - **Get a tax number (NIF), if you don't have one:** [Modelo 030, Tax Agency](https://sede.agenciatributaria.gob.es/Sede/procedimientoini/G321.shtml)
+    - **Register with the Tax Agency:** [Modelo 036, Tax Agency](https://sede.agenciatributaria.gob.es/Sede/procedimientoini/G322.shtml)
+    - **Register with Social Security:** [Import@ss portal](https://portal.seg-social.gob.es/wps/portal/importass/importass/inicio), then *Altas, bajas y modificaciones → Alta en trabajo autónomo*
+
+    You'll need a digital certificate or Cl@ve for all three. **On unemployment benefit?** Read [Starting a business](starting-a-business.md) first: the order you do things in can cost you your paro options.
+
 ## Step by step
 
 **1. Tax registration (Hacienda)**

@@ -67,3 +67,9 @@
 - name: schooling-newly-arrived
   url: https://www.barcelona.cat/internationalwelcome/en/procedure/schooling-newly-arrived-students
   guide: docs/barcelona/schools.md
+- name: sepe-lump-sum
+  url: https://www.sepe.es/HomeSepe/autonomos/capitaliza-tu-prestacion.html
+  guide: docs/guides/starting-a-business.md
+- name: sepe-benefit-while-self-employed
+  url: https://sepe.es/HomeSepe/prestaciones-desempleo/cobrando-prestacion-subsidio-desempleo/trabajo-como-autonomo.html
+  guide: docs/guides/starting-a-business.md

@@ -11,6 +11,7 @@ Estos trámites funcionan igual en toda España. Para los pasos propios de Barce
 | [Visados](visas.md) | Ciudadanos de fuera de la UE que se quedan más de 90 días |
 | [Número de la Seguridad Social](social-security.md) | Cualquier persona que vaya a trabajar |
 | [Autónomo](autonomo.md) | Trabajadores por cuenta propia |
+| [Montar un negocio](starting-a-business.md) | Quien vaya a trabajar como autónomo o crear una sociedad, incluso cobrando el paro |
 | [Certificado digital](digital-certificate.md) | Recomendado para todos |
 | [Permiso de conducir](driving-licence.md) | Cualquier persona que conduzca |
 | [Impuestos](tax.md) | Quien pasa a ser residente fiscal, trabaja o tiene bienes en el extranjero |

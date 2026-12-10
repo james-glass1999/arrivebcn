@@ -8,6 +8,13 @@ Los autónomos se dan de alta dos veces, **antes** de empezar a trabajar: primer
 - **Los ciudadanos de fuera de la UE** también necesitan una autorización de residencia que permita trabajar por cuenta propia y un [número de la Seguridad Social](social-security.md).
 - Con un [certificado digital](digital-certificate.md) puedes hacerlo todo en línea.
 
+!!! tip "Solicítalo en línea aquí"
+    - **Obtén tu número fiscal (NIF), si no lo tienes:** [Modelo 030, Agencia Tributaria](https://sede.agenciatributaria.gob.es/Sede/procedimientoini/G321.shtml)
+    - **Alta en Hacienda:** [Modelo 036, Agencia Tributaria](https://sede.agenciatributaria.gob.es/Sede/procedimientoini/G322.shtml)
+    - **Alta en la Seguridad Social:** [portal Import@ss](https://portal.seg-social.gob.es/wps/portal/importass/importass/inicio), y después *Altas, bajas y modificaciones → Alta en trabajo autónomo*
+
+    Para los tres necesitas certificado digital o Cl@ve. **¿Cobras el paro?** Lee antes [Montar un negocio](starting-a-business.md): el orden en que haces los trámites puede hacerte perder opciones con tu prestación.
+
 ## Paso a paso
 
 **1. Alta en Hacienda**
