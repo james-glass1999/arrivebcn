@@ -70,7 +70,6 @@ markdown_extensions:
   - toc: {permalink: true}
 nav:
   - Home: index.md
-  - About: about.md
   - What do I need?: planner.md
   - Guides (all of Spain):
       - guides/index.md
@@ -92,3 +91,4 @@ nav:
       - Schools and childcare: barcelona/schools.md
       - Free help and advice: barcelona/help.md
   - Other situations: other-situations.md
+  - About: about.md
