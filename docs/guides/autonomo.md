@@ -54,5 +54,7 @@ Freelancers register twice, **before** they start working: first with the tax ag
 !!! warning "Low income does not mean no registration"
     Earning less than the minimum wage does not automatically exempt you. What matters is whether the activity is regular. Receiving unemployment benefit? Check with SEPE before you register: you may be able to keep it, but only if you apply within 15 working days.
 
+*Also known as: autonomo, self-employed, freelancer, freelance, sole trader, RETA.*
+
 !!! info "Last checked: 7 December 2026"
     Steps summarised from the official sources linked on this page. Rules change: check them before you book anything. This is not legal advice.

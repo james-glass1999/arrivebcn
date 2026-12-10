@@ -86,5 +86,7 @@ You keep receiving your monthly benefit while working for yourself, for **up to 
 
 **Official sources:** [SEPE: options for autónomos](https://www.sepe.es/HomeSepe/autonomos) · [Government of Spain: creating a company](https://administracion.gob.es/pag_Home/Tu-espacio-europeo/derechos-obligaciones/empresas/inicio-gestion-cierre/registro-cambio-cierre/crear.html) · [Tax Agency: Modelo 036](https://sede.agenciatributaria.gob.es/Sede/procedimientoini/G322.shtml) · [Social Security: Import@ss](https://portal.seg-social.gob.es/wps/portal/importass/importass/inicio)
 
+*Also known as: capitalizacion, pago unico, paro, unemployment benefit, company, sociedad limitada, SL.*
+
 !!! info "Last checked: 10 December 2026"
     Steps summarised from the official sources linked on this page. Rules on benefits and companies change: confirm your case with SEPE or Barcelona Activa. This is not legal or financial advice.

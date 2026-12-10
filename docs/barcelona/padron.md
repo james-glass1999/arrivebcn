@@ -51,5 +51,7 @@ Free. Same day in person; about 7 days online. Renew every 2 years (non-EU witho
 !!! tip
     No paperwork proving your right to live there? You can still register: the city verifies that you live at the address. It can take up to 3 months.
 
+*Also known as: padron, empadronamiento, empadronament, padró, census registration, registering your address.*
+
 !!! info "Last checked: 7 December 2026"
     Steps summarised from the official source linked on this page. Rules change: check it before you book anything. This is not legal advice.

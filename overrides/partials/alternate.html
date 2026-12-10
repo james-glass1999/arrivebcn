@@ -1,0 +1,12 @@
+{# Language switcher: a clear EN | ES toggle instead of the translate icon #}
+<div class="md-header__option abcn-lang" role="group" aria-label="Language / Idioma">
+  {% for alt in config.extra.alternate %}
+    {% set code = alt.lang | default("") %}
+    {% set active = code == config.theme.language %}
+    <a href="{{ alt.link | url }}" hreflang="{{ code }}" lang="{{ code }}"
+       class="abcn-lang__opt{% if active %} abcn-lang__opt--active{% endif %}"
+       title="{{ alt.name }}" aria-label="{{ alt.name }}"{% if active %} aria-current="true"{% endif %}>
+      {{ code | upper }}
+    </a>
+  {% endfor %}
+</div>

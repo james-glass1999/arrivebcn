@@ -86,5 +86,7 @@ Sigues cobrando tu prestación mensual mientras trabajas por tu cuenta, durante 
 
 **Fuentes oficiales:** [SEPE: opciones para autónomos](https://www.sepe.es/HomeSepe/autonomos) · [Gobierno de España: crear una empresa](https://administracion.gob.es/pag_Home/Tu-espacio-europeo/derechos-obligaciones/empresas/inicio-gestion-cierre/registro-cambio-cierre/crear.html) · [Agencia Tributaria: modelo 036](https://sede.agenciatributaria.gob.es/Sede/procedimientoini/G322.shtml) · [Seguridad Social: Import@ss](https://portal.seg-social.gob.es/wps/portal/importass/importass/inicio)
 
+*También se busca como: capitalizacion, pago unico, paro, sociedad limitada, SL, emprender.*
+
 !!! info "Última revisión: 10 de diciembre de 2026"
     Pasos resumidos a partir de las fuentes oficiales enlazadas en esta página. Las normas sobre prestaciones y sociedades cambian: confirma tu caso con el SEPE o con Barcelona Activa. No es asesoramiento legal ni financiero.

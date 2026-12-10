@@ -51,5 +51,7 @@ Gratis. En persona, en el momento; en línea, unos 7 días. Renuévalo cada 2 a�
 !!! tip "Consejo"
     ¿No tienes ningún papel que acredite tu derecho a vivir allí? Puedes empadronarte igualmente: el Ayuntamiento comprueba que vives en ese domicilio. Puede tardar hasta 3 meses.
 
+*También se busca como: padron, empadronamiento, empadronament, padró, registro de domicilio.*
+
 !!! info "Última revisión: 7 de diciembre de 2026"
     Pasos resumidos a partir de la fuente oficial enlazada en esta página. Las normas cambian: consúltala antes de pedir cita. No es asesoramiento legal.

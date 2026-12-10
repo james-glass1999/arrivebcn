@@ -42,5 +42,7 @@ Free (replacement cards: €10). About 2–3 weeks by post. Help in English: 061
 
 **Official source:** [Barcelona International Welcome: TSI](https://www.barcelona.cat/internationalwelcome/en/procedure/individual-healthcare-card-tsi)
 
+*Also known as: TSI, tarjeta sanitaria, targeta sanitaria, health insurance card, CAP, doctor.*
+
 !!! info "Last checked: 7 December 2026"
     Steps summarised from the official source linked on this page. Rules change: check it before you book anything. This is not legal advice.

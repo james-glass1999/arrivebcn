@@ -54,5 +54,7 @@ Los autónomos se dan de alta dos veces, **antes** de empezar a trabajar: primer
 !!! warning "Ingresar poco no te exime del alta"
     Ganar menos del salario mínimo no te exime automáticamente. Lo que cuenta es si la actividad es habitual. ¿Cobras el paro? Consulta al SEPE antes de darte de alta: puede que puedas mantenerlo, pero solo si lo solicitas en los 15 días hábiles siguientes.
 
+*También se busca como: autonomo, trabajador por cuenta propia, freelance, RETA.*
+
 !!! info "Última revisión: 7 de diciembre de 2026"
     Pasos resumidos a partir de las fuentes oficiales enlazadas en esta página. Las normas cambian: consúltalas antes de pedir cita. No es asesoramiento legal.

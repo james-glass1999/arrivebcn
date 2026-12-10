@@ -55,5 +55,7 @@ Los documentos que no estén en español necesitan traducción jurada (y apostil
 !!! warning "Atención"
     Algunas guías no oficiales y respuestas de IA dicen que el número de la Seguridad Social se pide después del NIE verde. La página oficial dice lo contrario si vas a trabajar.
 
+*También se busca como: NIE verde, certificado de registro de ciudadano de la UE, residencia comunitaria, EX-18.*
+
 !!! info "Última revisión: 7 de diciembre de 2026"
     Pasos resumidos a partir de la fuente oficial enlazada en esta página. Las normas cambian: consúltala antes de pedir cita. No es asesoramiento legal.

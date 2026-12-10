@@ -55,5 +55,7 @@ Documents not in Spanish need a sworn translation (and an apostille), except mul
 !!! warning "Watch out"
     Some unofficial guides and AI answers say to get your Social Security number after the green NIE. The official page says the opposite if you will work.
 
+*Also known as: green NIE, EU registration certificate, certificado de registro, residencia comunitaria, EX-18.*
+
 !!! info "Last checked: 7 December 2026"
     Steps summarised from the official source linked on this page. Rules change: check it before you book anything. This is not legal advice.

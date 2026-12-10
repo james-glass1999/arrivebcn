@@ -12,6 +12,8 @@ exclude = [
   "^https://www\\.inclusion\\.gob\\.es/",
   "^https://revista\\.seg-social\\.es/",
   "^https://www\\.interior\\.gob\\.es/",
+  # Spanish-site paths only exist in the built site, not in docs/
+  "^file://.*/docs/es(/|$)",
 ]
 
 # Resolve site-internal links the way the built site does
