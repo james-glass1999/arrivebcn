@@ -1,4 +1,3 @@
-En estos momentos tenemos incidencias con el servicio de pago. En breve se reestablecerá.
 Cert. Electrónico Ciudadano
 Certificado Electrónico de Ciudadano
 El Certificado electrónico FNMT de Ciudadano es la certificación electrónica expedida por la FNMT-RCM que vincula a su suscriptor con unos Datos de verificación de Firma y confirma su identidad.
