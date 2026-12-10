@@ -18,5 +18,5 @@ No es obligatorio, pero te permite hacer casi todo en línea: padrón, impuestos
 
 **Fuente oficial:** [FNMT: certificado de persona física](https://www.sede.fnmt.gob.es/certificados/persona-fisica)
 
-!!! info "Última revisión: 7 de diciembre de 2026"
-    Pasos resumidos a partir de la fuente oficial enlazada en esta página. Las normas cambian: consúltala antes de pedir cita. No es asesoramiento legal.
+!!! info "Contenido revisado: 7 de diciembre de 2026"
+    Comprobamos las fuentes oficiales automáticamente cada día y actualizamos esta página cuando cambian. Pasos resumidos a partir de la fuente oficial enlazada en esta página. Las normas cambian: consúltala antes de pedir cita. No es asesoramiento legal.

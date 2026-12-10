@@ -71,5 +71,5 @@ Barcelona tiene una amplia red de guarderías municipales (escoles bressol) para
 
 **Fuentes oficiales:** [Barcelona International Welcome: escolarización del alumnado recién llegado](https://www.barcelona.cat/internationalwelcome/en/procedure/schooling-newly-arrived-students) (en inglés) · [Barcelona International Welcome: preinscripción en centros con fondos públicos](https://www.barcelona.cat/internationalwelcome/en/pre-primary-primary-and-compulsory-secondary-education-preregistration-and-enrolment) (en inglés) · [Barcelona International Welcome: escoles bressol](https://www.barcelona.cat/internationalwelcome/en/kindergarten) (en inglés) · [Consorci d'Educació de Barcelona](https://www.edubcn.cat/)
 
-!!! info "Última revisión: 9 de diciembre de 2026"
-    Pasos resumidos a partir de las fuentes oficiales enlazadas en esta página. Las fechas cambian cada año: compruébalas antes de presentar la solicitud. No es asesoramiento legal.
+!!! info "Contenido revisado: 9 de diciembre de 2026"
+    Comprobamos las fuentes oficiales automáticamente cada día y actualizamos esta página cuando cambian. Pasos resumidos a partir de las fuentes oficiales enlazadas en esta página. Las fechas cambian cada año: compruébalas antes de presentar la solicitud. No es asesoramiento legal.

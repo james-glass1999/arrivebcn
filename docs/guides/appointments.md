@@ -35,5 +35,5 @@ L'Hospitalet de Llobregat is testing automatic appointments: when your residence
 
 **Official sources:** [Cita previa for foreigners' procedures](https://icp.administracionelectronica.gob.es/icpplus/index.html) · [Policía Nacional: arrest of an appointment-selling group](https://www.interior.gob.es/opencms/gl/detalle/articulo/La-Policia-Nacional-desarticula-un-grupo-criminal-dedicado-a-estafar-con-la-venta-de-citas-falsas-para-tramites-de-extranjeria/) · [Barcelona Bar Association: L'Hospitalet pilot](https://www.icab.es/en/actualitat/noticies/news/Se-pone-en-marcha-una-prueba-piloto-de-cita-previa-automatica-para-los-tramites-de-extranjeria-en-Hospitalet-de-Llobregat/)
 
-!!! info "Last checked: 9 December 2026"
-    This is not legal advice.
+!!! info "Content reviewed: 9 December 2026"
+    We check the official sources automatically every day and update this page when they change. This is not legal advice.

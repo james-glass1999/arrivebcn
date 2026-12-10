@@ -88,5 +88,5 @@ Sigues cobrando tu prestación mensual mientras trabajas por tu cuenta, durante 
 
 *También se busca como: capitalizacion, pago unico, paro, sociedad limitada, SL, emprender.*
 
-!!! info "Última revisión: 10 de diciembre de 2026"
-    Pasos resumidos a partir de las fuentes oficiales enlazadas en esta página. Las normas sobre prestaciones y sociedades cambian: confirma tu caso con el SEPE o con Barcelona Activa. No es asesoramiento legal ni financiero.
+!!! info "Contenido revisado: 10 de diciembre de 2026"
+    Comprobamos las fuentes oficiales automáticamente cada día y actualizamos esta página cuando cambian. Pasos resumidos a partir de las fuentes oficiales enlazadas en esta página. Las normas sobre prestaciones y sociedades cambian: confirma tu caso con el SEPE o con Barcelona Activa. No es asesoramiento legal ni financiero.

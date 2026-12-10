@@ -44,5 +44,5 @@ Free (replacement cards: €10). About 2–3 weeks by post. Help in English: 061
 
 *Also known as: TSI, tarjeta sanitaria, targeta sanitaria, health insurance card, CAP, doctor.*
 
-!!! info "Last checked: 7 December 2026"
-    Steps summarised from the official source linked on this page. Rules change: check it before you book anything. This is not legal advice.
+!!! info "Content reviewed: 7 December 2026"
+    We check the official sources automatically every day and update this page when they change. Steps summarised from the official source linked on this page. Rules change: check it before you book anything. This is not legal advice.

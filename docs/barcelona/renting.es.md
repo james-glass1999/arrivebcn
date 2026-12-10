@@ -62,5 +62,5 @@ Desde el **1 de enero de 2026**, la ley catalana de vivienda también regula los
 
 **Fuentes oficiales:** [Ley de Arrendamientos Urbanos (LAU), texto consolidado](https://www.boe.es/eli/es/l/1994/11/24/29/con) · [OMIC: alquilar una vivienda](https://ajuntament.barcelona.cat/omic/en/renting-home) (en inglés) · [Barcelona International Welcome: alquilar un piso](https://barcelona.cat/internationalwelcome/en/need/housing/renting-flat) (en inglés) · [Ayuntamiento de Barcelona: vivienda pública y Oficinas de Vivienda](https://www.barcelona.cat/en/living-in-bcn/with-public-housing) (en inglés)
 
-!!! info "Última revisión: 9 de diciembre de 2026"
-    Las normas de alquiler en Cataluña han cambiado varias veces en los últimos años. Consulta en una Oficina de Vivienda antes de firmar. No es asesoramiento legal.
+!!! info "Contenido revisado: 9 de diciembre de 2026"
+    Comprobamos las fuentes oficiales automáticamente cada día y actualizamos esta página cuando cambian. Las normas de alquiler en Cataluña han cambiado varias veces en los últimos años. Consulta en una Oficina de Vivienda antes de firmar. No es asesoramiento legal.

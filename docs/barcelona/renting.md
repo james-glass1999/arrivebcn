@@ -62,5 +62,5 @@ Since **1 January 2026**, Catalonia's housing law also covers seasonal ("tempora
 
 **Official sources:** [Spanish Urban Leases Act (LAU), consolidated text](https://www.boe.es/eli/es/l/1994/11/24/29/con) · [OMIC: renting a home](https://ajuntament.barcelona.cat/omic/en/renting-home) · [Barcelona International Welcome: renting a flat](https://barcelona.cat/internationalwelcome/en/need/housing/renting-flat) · [Barcelona City Council: public housing and Housing Offices](https://www.barcelona.cat/en/living-in-bcn/with-public-housing)
 
-!!! info "Last checked: 9 December 2026"
-    Rental rules in Catalonia have changed several times in recent years. Check with a Housing Office before you sign. This is not legal advice.
+!!! info "Content reviewed: 9 December 2026"
+    We check the official sources automatically every day and update this page when they change. Rental rules in Catalonia have changed several times in recent years. Check with a Housing Office before you sign. This is not legal advice.

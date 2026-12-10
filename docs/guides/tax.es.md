@@ -112,4 +112,5 @@ Las **criptomonedas** custodiadas en plataformas de fuera de España van en otro
 
     [Guías de impuestos de Lirafin](https://www.lirafin.com/tax/){ .md-button }
 
-!!! info "Última revisión: 8 de diciembre de 2026"
+!!! info "Contenido revisado: 8 de diciembre de 2026"
+    Comprobamos las fuentes oficiales automáticamente cada día y actualizamos esta página cuando cambian.

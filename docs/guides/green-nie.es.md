@@ -57,5 +57,5 @@ Los documentos que no estén en español necesitan traducción jurada (y apostil
 
 *También se busca como: NIE verde, certificado de registro de ciudadano de la UE, residencia comunitaria, EX-18.*
 
-!!! info "Última revisión: 7 de diciembre de 2026"
-    Pasos resumidos a partir de la fuente oficial enlazada en esta página. Las normas cambian: consúltala antes de pedir cita. No es asesoramiento legal.
+!!! info "Contenido revisado: 7 de diciembre de 2026"
+    Comprobamos las fuentes oficiales automáticamente cada día y actualizamos esta página cuando cambian. Pasos resumidos a partir de la fuente oficial enlazada en esta página. Las normas cambian: consúltala antes de pedir cita. No es asesoramiento legal.

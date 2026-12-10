@@ -57,5 +57,5 @@ Documents not in Spanish need a sworn translation (and an apostille), except mul
 
 *Also known as: green NIE, EU registration certificate, certificado de registro, residencia comunitaria, EX-18.*
 
-!!! info "Last checked: 7 December 2026"
-    Steps summarised from the official source linked on this page. Rules change: check it before you book anything. This is not legal advice.
+!!! info "Content reviewed: 7 December 2026"
+    We check the official sources automatically every day and update this page when they change. Steps summarised from the official source linked on this page. Rules change: check it before you book anything. This is not legal advice.

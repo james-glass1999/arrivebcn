@@ -30,5 +30,5 @@ Barcelona's official list explains each type: [non-EU procedures](https://www.ba
 
 **Official source:** [Barcelona International Welcome: non-EU procedures](https://www.barcelona.cat/internationalwelcome/en/procedures/immigration-and-identification-id-procedures)
 
-!!! info "Last checked: 7 December 2026"
-    Steps summarised from the official sources linked on this page. Rules change: check them before you book anything. This is not legal advice.
+!!! info "Content reviewed: 7 December 2026"
+    We check the official sources automatically every day and update this page when they change. Steps summarised from the official sources linked on this page. Rules change: check them before you book anything. This is not legal advice.

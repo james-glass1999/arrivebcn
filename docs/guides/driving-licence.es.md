@@ -58,5 +58,5 @@ Paga en línea, en la app miDGT, con tarjeta en la Jefatura de Tráfico (no en e
 !!! warning "Atención"
     Algunos blogs dicen que el permiso británico vale 2 años. La página oficial dice 6 meses.
 
-!!! info "Última revisión: 7 de diciembre de 2026"
-    Pasos resumidos a partir de las fuentes oficiales enlazadas en esta página. Las normas cambian: consúltalas antes de pedir cita. No es asesoramiento legal.
+!!! info "Contenido revisado: 7 de diciembre de 2026"
+    Comprobamos las fuentes oficiales automáticamente cada día y actualizamos esta página cuando cambian. Pasos resumidos a partir de las fuentes oficiales enlazadas en esta página. Las normas cambian: consúltalas antes de pedir cita. No es asesoramiento legal.

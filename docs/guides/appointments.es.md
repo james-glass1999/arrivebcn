@@ -35,5 +35,5 @@ L'Hospitalet de Llobregat está probando la cita automática: cuando te aprueban
 
 **Fuentes oficiales:** [Cita previa para trámites de extranjería](https://icp.administracionelectronica.gob.es/icpplus/index.html) · [Policía Nacional: desarticulado un grupo que vendía citas](https://www.interior.gob.es/opencms/gl/detalle/articulo/La-Policia-Nacional-desarticula-un-grupo-criminal-dedicado-a-estafar-con-la-venta-de-citas-falsas-para-tramites-de-extranjeria/) · [Colegio de la Abogacía de Barcelona: prueba piloto en L'Hospitalet](https://www.icab.es/en/actualitat/noticies/news/Se-pone-en-marcha-una-prueba-piloto-de-cita-previa-automatica-para-los-tramites-de-extranjeria-en-Hospitalet-de-Llobregat/)
 
-!!! info "Última revisión: 9 de diciembre de 2026"
-    No es asesoramiento legal.
+!!! info "Contenido revisado: 9 de diciembre de 2026"
+    Comprobamos las fuentes oficiales automáticamente cada día y actualizamos esta página cuando cambian. No es asesoramiento legal.

@@ -56,5 +56,5 @@ Los autónomos se dan de alta dos veces, **antes** de empezar a trabajar: primer
 
 *También se busca como: autonomo, trabajador por cuenta propia, freelance, RETA.*
 
-!!! info "Última revisión: 7 de diciembre de 2026"
-    Pasos resumidos a partir de las fuentes oficiales enlazadas en esta página. Las normas cambian: consúltalas antes de pedir cita. No es asesoramiento legal.
+!!! info "Contenido revisado: 7 de diciembre de 2026"
+    Comprobamos las fuentes oficiales automáticamente cada día y actualizamos esta página cuando cambian. Pasos resumidos a partir de las fuentes oficiales enlazadas en esta página. Las normas cambian: consúltalas antes de pedir cita. No es asesoramiento legal.

@@ -32,5 +32,5 @@ People who aren't becoming residents but need a number for a specific reason, su
 
 **Official source:** [Policía Nacional: NIE assignment](https://sede.policia.gob.es/portalCiudadano/_es/tramites_extranjeria_tramite_asignacion_nie.php)
 
-!!! info "Last checked: 7 December 2026"
-    Steps summarised from the official source linked on this page. Rules change: check it before you book anything. This is not legal advice.
+!!! info "Content reviewed: 7 December 2026"
+    We check the official sources automatically every day and update this page when they change. Steps summarised from the official source linked on this page. Rules change: check it before you book anything. This is not legal advice.

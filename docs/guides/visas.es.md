@@ -30,5 +30,5 @@ La lista oficial de Barcelona explica cada tipo: [trámites para ciudadanos de f
 
 **Fuente oficial:** [Barcelona International Welcome: trámites para ciudadanos de fuera de la UE](https://www.barcelona.cat/internationalwelcome/en/procedures/immigration-and-identification-id-procedures) (en inglés)
 
-!!! info "Última revisión: 7 de diciembre de 2026"
-    Pasos resumidos a partir de las fuentes oficiales enlazadas en esta página. Las normas cambian: consúltalas antes de pedir cita. No es asesoramiento legal.
+!!! info "Contenido revisado: 7 de diciembre de 2026"
+    Comprobamos las fuentes oficiales automáticamente cada día y actualizamos esta página cuando cambian. Pasos resumidos a partir de las fuentes oficiales enlazadas en esta página. Las normas cambian: consúltalas antes de pedir cita. No es asesoramiento legal.

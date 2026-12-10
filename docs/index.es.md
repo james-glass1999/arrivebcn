@@ -13,7 +13,7 @@ Mudarte a Barcelona significa NIE, TIE, padrón, Seguridad Social y más, en un 
 !!! trust "Por qué puedes fiarte"
 
     - **Cada paso enlaza a su fuente oficial**, para que puedas comprobarlo tú.
-    - **Cada página muestra la fecha de su última revisión.**
+    - **Cada página muestra cuándo se revisó su contenido**, y las fuentes oficiales se comprueban automáticamente cada día.
     - **Vigilamos a diario las páginas oficiales** para detectar cambios.
     - **Señalamos dónde se equivocan los consejos no oficiales**, de blogs a respuestas de IA.
 

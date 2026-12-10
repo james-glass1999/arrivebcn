@@ -88,5 +88,5 @@ You keep receiving your monthly benefit while working for yourself, for **up to 
 
 *Also known as: capitalizacion, pago unico, paro, unemployment benefit, company, sociedad limitada, SL.*
 
-!!! info "Last checked: 10 December 2026"
-    Steps summarised from the official sources linked on this page. Rules on benefits and companies change: confirm your case with SEPE or Barcelona Activa. This is not legal or financial advice.
+!!! info "Content reviewed: 10 December 2026"
+    We check the official sources automatically every day and update this page when they change. Steps summarised from the official sources linked on this page. Rules on benefits and companies change: confirm your case with SEPE or Barcelona Activa. This is not legal or financial advice.

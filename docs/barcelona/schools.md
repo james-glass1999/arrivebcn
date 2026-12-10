@@ -71,5 +71,5 @@ Barcelona has a large network of municipal nurseries (escoles bressol) for child
 
 **Official sources:** [Barcelona International Welcome: schooling for newly arrived students](https://www.barcelona.cat/internationalwelcome/en/procedure/schooling-newly-arrived-students) · [Barcelona International Welcome: pre-enrolment for publicly funded schools](https://www.barcelona.cat/internationalwelcome/en/pre-primary-primary-and-compulsory-secondary-education-preregistration-and-enrolment) · [Barcelona International Welcome: nursery schools](https://www.barcelona.cat/internationalwelcome/en/kindergarten) · [Barcelona Education Consortium](https://www.edubcn.cat/)
 
-!!! info "Last checked: 9 December 2026"
-    Steps summarised from the official sources linked on this page. Dates change every year: check them before you apply. This is not legal advice.
+!!! info "Content reviewed: 9 December 2026"
+    We check the official sources automatically every day and update this page when they change. Steps summarised from the official sources linked on this page. Dates change every year: check them before you apply. This is not legal advice.

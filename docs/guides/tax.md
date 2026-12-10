@@ -112,4 +112,5 @@ It is an **information return**: filing does not, by itself, mean you pay more t
 
     [Lirafin tax guides](https://www.lirafin.com/tax/){ .md-button }
 
-!!! info "Last checked: 8 December 2026"
+!!! info "Content reviewed: 8 December 2026"
+    We check the official sources automatically every day and update this page when they change.

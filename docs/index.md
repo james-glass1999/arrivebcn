@@ -13,6 +13,6 @@ Moving to Barcelona means NIE, TIE, padrón, Social Security and more, in an ord
 !!! trust "Why trust it"
 
     - **Every step links to the official source**, so you can check it yourself.
-    - **Each page shows the date it was last checked.**
+    - **Each page shows when its content was last reviewed**, and official sources are checked automatically every day.
     - **Official pages are monitored every day** for changes.
     - **We point out where unofficial advice gets it wrong**, from blogs to AI answers.

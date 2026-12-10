@@ -48,5 +48,5 @@ The TIE is the physical card for non-EU residents. It shows your NIE and proves 
 
 **Official source:** [Barcelona International Welcome: TIE](https://www.barcelona.cat/internationalwelcome/en/identity-card-foreign-nationals-tie)
 
-!!! info "Last checked: 7 December 2026"
-    Steps summarised from the official source linked on this page. Rules change: check it before you book anything. This is not legal advice.
+!!! info "Content reviewed: 7 December 2026"
+    We check the official sources automatically every day and update this page when they change. Steps summarised from the official source linked on this page. Rules change: check it before you book anything. This is not legal advice.

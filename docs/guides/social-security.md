@@ -31,5 +31,5 @@ Free. You get the number immediately.
 
 **Official source:** [Barcelona International Welcome: Social Security number](https://www.barcelona.cat/internationalwelcome/en/procedure/obtaining-social-security-number-nuss)
 
-!!! info "Last checked: 7 December 2026"
-    Steps summarised from the official source linked on this page. Rules change: check it before you book anything. This is not legal advice.
+!!! info "Content reviewed: 7 December 2026"
+    We check the official sources automatically every day and update this page when they change. Steps summarised from the official source linked on this page. Rules change: check it before you book anything. This is not legal advice.

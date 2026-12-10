@@ -58,5 +58,5 @@ Pay online, in the miDGT app, by card at the traffic office (no cash) or at a ba
 !!! warning "Watch out"
     Some blogs say UK licences can be used for 2 years. The official page says 6 months.
 
-!!! info "Last checked: 7 December 2026"
-    Steps summarised from the official sources linked on this page. Rules change: check them before you book anything. This is not legal advice.
+!!! info "Content reviewed: 7 December 2026"
+    We check the official sources automatically every day and update this page when they change. Steps summarised from the official sources linked on this page. Rules change: check them before you book anything. This is not legal advice.

@@ -44,5 +44,5 @@ Gratis (los duplicados cuestan 10 €). Unas 2–3 semanas por correo. Atención
 
 *También se busca como: TSI, tarjeta sanitaria, targeta sanitaria, CAP, médico de cabecera.*
 
-!!! info "Última revisión: 7 de diciembre de 2026"
-    Pasos resumidos a partir de la fuente oficial enlazada en esta página. Las normas cambian: consúltala antes de pedir cita. No es asesoramiento legal.
+!!! info "Contenido revisado: 7 de diciembre de 2026"
+    Comprobamos las fuentes oficiales automáticamente cada día y actualizamos esta página cuando cambian. Pasos resumidos a partir de la fuente oficial enlazada en esta página. Las normas cambian: consúltala antes de pedir cita. No es asesoramiento legal.
