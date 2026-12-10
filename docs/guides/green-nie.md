@@ -8,6 +8,11 @@ EU, EEA and Swiss citizens staying more than three months must register as resid
 - **If you will work:** get your [Social Security number](social-security.md) first.
 - **If you will freelance:** register as [autónomo](autonomo.md) first: you need proof of self-employment.
 
+!!! tip "Apply online here"
+    - **Form EX-18:** [official forms, Ministry of Inclusion](https://www.inclusion.gob.es/web/migraciones/modelos-generales)
+    - **Pay the €12 fee** (form 790, code 012): [fill it in online](https://sede.policia.gob.es/Tasa790_012/ImpresoRellenar), print it and pay at a bank before your appointment
+    - **Book your appointment:** [cita previa](https://icp.administracionelectronica.gob.es/icpplus/index.html)
+
 ## Step by step
 
 1. **Get your Social Security number** (only if you will work). Students and people not working skip this.

@@ -13,6 +13,10 @@ Non-EU citizens need a national visa to stay in Spain more than 90 days to work,
 
 Barcelona's official list explains each type: [non-EU procedures](https://www.barcelona.cat/internationalwelcome/en/procedures/immigration-and-identification-id-procedures).
 
+!!! tip "Where to apply"
+    - **Digital nomad visa or permit:** [Barcelona International Welcome](https://barcelona.cat/internationalwelcome/en/residency-digital-nomads-visa-and-permit)
+    - **Other visas:** the website of the Spanish consulate in the country where you live, under "Visados nacionales"
+
 ## Step by step (general route)
 
 1. **Choose your visa type** and read its requirements.

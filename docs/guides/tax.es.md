@@ -86,6 +86,11 @@ Las **criptomonedas** custodiadas en plataformas de fuera de España van en otro
 !!! warning "Atención"
     Presentar el 720 tarde o no presentarlo puede acarrear multas, aunque no debas impuestos. Si tienes ahorros, inversiones o una vivienda en el extranjero, compruébalo antes de tu primer marzo aquí. Si estás en el régimen especial, pregunta a un asesor si te afecta.
 
+!!! tip "Preséntalo en línea aquí"
+    - **Declaración anual (Renta):** [Agencia Tributaria, Renta](https://sede.agenciatributaria.gob.es/Sede/Renta.html)
+    - **Régimen especial, modelo 149:** [Agencia Tributaria](https://sede.agenciatributaria.gob.es/Sede/procedimientos/G606.shtml)
+    - **Bienes en el extranjero, modelo 720:** [Agencia Tributaria](https://sede.agenciatributaria.gob.es/Sede/procedimientoini/GI34.shtml)
+
 ## Dónde pedir ayuda
 
 - **Información tributaria de la Agencia Tributaria:** 91 554 87 70 o 901 33 55 33.

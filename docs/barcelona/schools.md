@@ -28,6 +28,13 @@ Children go into the school year of the **calendar year they were born in**, not
 
 **Language:** Catalan is the main teaching language in public and concertada schools, and children also learn Spanish and English. Schools have support for newly arrived pupils who don't speak Catalan yet, and most children pick it up quickly.
 
+!!! tip "Apply online here"
+    - **Mid-year place:** [admission outside pre-enrolment, Generalitat](https://tramits.gencat.cat/ca/tramits/tramits-temes/admissio-centre-fora-proces-preinscripcio)
+    - **September pre-enrolment:** [preinscripcio.gencat.cat](https://preinscripcio.gencat.cat/)
+    - **Book help from the Education Consortium:** call 012 or 93 551 10 00
+
+    Mid-year applications close during the March pre-enrolment fortnight, then reopen.
+
 ## Arriving mid-year: getting a school place
 
 If you arrive after the school year has started, or after the yearly application period, you can apply at any time for children aged **3 to 16**.

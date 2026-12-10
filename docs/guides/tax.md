@@ -86,6 +86,11 @@ It is an **information return**: filing does not, by itself, mean you pay more t
 !!! warning "Watch out"
     Late or missing 720 returns can still bring fines, even if no tax was owed. If you have savings, investments or a home abroad, check this before your first March here. Ask an adviser whether it applies to you if you are on the special regime.
 
+!!! tip "File online here"
+    - **Yearly return (Renta):** [Tax Agency, Renta](https://sede.agenciatributaria.gob.es/Sede/Renta.html)
+    - **Special regime, Modelo 149:** [Tax Agency](https://sede.agenciatributaria.gob.es/Sede/en_gb/irpf/tengo-que-presentar-declaracion/regimen-fiscal-aplicable-trabajadores-desplazados/modelo-149.html)
+    - **Assets abroad, Modelo 720:** [Tax Agency](https://sede.agenciatributaria.gob.es/Sede/procedimientoini/GI34.shtml)
+
 ## Where to get help
 
 - **Tax Agency information line:** 91 554 87 70 or 901 33 55 33 (general tax information).

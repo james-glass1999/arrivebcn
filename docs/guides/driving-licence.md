@@ -12,14 +12,21 @@ What you need depends on where your licence was issued.
 
 Only plastic-card licences can be exchanged, and only if you got them **before** becoming resident in Spain.
 
+!!! tip "Apply or book here"
+    - **Country with an agreement (non-EU):** [start the exchange online, DGT](https://sede.dgt.gob.es/es/permisos-de-conducir/canjes-de-permisos/canjes-de-permisos-extranjeros/extracomunitarios/canje-paises-G4-CL-CP/index.html)
+    - **EU/EEA licence:** [exchange page, DGT](https://sede.dgt.gob.es/es/permisos-de-conducir/canjes-de-permisos/canjes-de-permisos-extranjeros/canjes-inscripcion-renovacion-y-sustitucion-de-permisos-de-la-ue-y-eee/canje-de-permisos-de-la-ue-y-eee/index.html)
+    - **Book a DGT appointment:** [cita previa, DGT](https://sede.dgt.gob.es/es/otros-tramites/cita-previa/index.html), or call 060
+
 ## Step by step
 
-1. **Book a DGT appointment** online or on 060, choosing *Driving licence exchanges* ("Canjes de permisos"). Booking starts the check with your country, so don't cancel it: cancelling restarts the check.
+1. **Start the exchange:**
+    - **EU/EEA licence:** book a DGT appointment online or on 060, choosing *Driving licence exchanges* ("Canjes de permisos").
+    - **Country with an agreement:** start online at the DGT e-office with Cl@ve or a digital certificate. The DGT first checks your licence with the country that issued it. You can also book an appointment; booking starts the same check, so don't cancel it.
 2. **Check the status** online with your NIE:
     - *Pending:* your country hasn't replied yet
-    - *Answered:* go to your appointment
+    - *Answered:* finish the exchange
     - *Rejected:* your country has no record of you
-3. **Go to the appointment** with your documents. If your country hasn't answered by then, you get a new date.
+3. **Finish the exchange** with your documents: at your appointment, or online. If the DGT asks you to finish in person after starting online, you can go to the office without an appointment.
 4. **Get a temporary licence** on the day (valid in Spain only, for up to 6 months). Lorry and bus licences need tests first.
 5. **Receive your Spanish licence** by post in about 6 weeks.
 

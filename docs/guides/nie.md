@@ -6,6 +6,11 @@ The NIE is your foreigner identification number. It identifies you; it does not 
 
 People who aren't becoming residents but need a number for a specific reason, such as buying property or signing a contract. If you're moving here, you get your NIE through the [green NIE](green-nie.md) (EU) or your visa and [TIE](tie.md) (non-EU).
 
+!!! tip "Apply online here"
+    - **Form EX-15** (fillable PDF): [download from the Ministry](https://www.inclusion.gob.es/documents/d/migraciones/ex15-formulario-solicitud-numero-de-identidad-de-extranjero-y-certificados-editable.pdf)
+    - **Pay the fee** (form 790, code 012): [fill it in online](https://sede.policia.gob.es/Tasa790_012/ImpresoRellenar), print it and pay at a bank
+    - **Book your appointment:** [cita previa](https://icp.administracionelectronica.gob.es/icpplus/index.html). See [How to get an appointment](appointments.md)
+
 ## Step by step
 
 1. **Fill in form EX-15** (two copies), saying why you need the number.

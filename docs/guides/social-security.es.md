@@ -2,6 +2,11 @@
 
 Todo el mundo necesita un número de la Seguridad Social (NUSS) antes de empezar a trabajar, por cuenta ajena o como autónomo. Se obtiene una sola vez y no caduca.
 
+!!! tip "Solicítalo en línea aquí"
+    - **Pide tu número:** [Import@ss, «Solicitar el Número de la Seguridad Social»](https://portal.seg-social.gob.es/wps/portal/importass/importass/Categorias/altas%2C+bajas+y+modificaciones/altas+y+afiliacion+de+trabajadores/solicitar+el+numero+de+la+seguridad+social)
+
+    ¿No tienes certificado digital ni Cl@ve? Puedes pedirlo igualmente con fotos de las dos caras de tu NIE o documento y un selfie sujetándolo.
+
 ## Paso a paso
 
 1. **Elige cómo identificarte.** Lo mejor es un certificado digital. Sin él, si tienes NIE, puedes entrar con un código por SMS.

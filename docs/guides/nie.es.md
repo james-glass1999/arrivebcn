@@ -6,6 +6,11 @@ El NIE es tu número de identidad de extranjero. Te identifica, pero no te da de
 
 Quienes no van a residir aquí pero necesitan un número por un motivo concreto, como comprar una vivienda o firmar un contrato. Si te mudas aquí, obtienes el NIE con el [NIE verde](green-nie.md) (UE) o con tu visado y tu [TIE](tie.md) (fuera de la UE).
 
+!!! tip "Solicítalo en línea aquí"
+    - **Formulario EX-15** (PDF editable): [descárgalo del Ministerio](https://www.inclusion.gob.es/documents/d/migraciones/ex15-formulario-solicitud-numero-de-identidad-de-extranjero-y-certificados-editable.pdf)
+    - **Paga la tasa** (modelo 790, código 012): [rellénala en línea](https://sede.policia.gob.es/Tasa790_012/ImpresoRellenar), imprímela y págala en un banco
+    - **Pide cita:** [cita previa](https://icp.administracionelectronica.gob.es/icpplus/index.html). Consulta [Cómo conseguir cita previa](appointments.md)
+
 ## Paso a paso
 
 1. **Rellena el formulario EX-15** (dos copias), indicando para qué necesitas el número.

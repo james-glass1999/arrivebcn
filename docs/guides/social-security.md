@@ -2,6 +2,11 @@
 
 Everyone needs a Social Security number (NUSS) before they start working, as an employee or autónomo. You only get it once, and it never expires.
 
+!!! tip "Apply online here"
+    - **Request your number:** [Import@ss, "Solicitar el Número de la Seguridad Social"](https://portal.seg-social.gob.es/wps/portal/importass/importass/Categorias/altas%2C+bajas+y+modificaciones/altas+y+afiliacion+de+trabajadores/solicitar+el+numero+de+la+seguridad+social)
+
+    No digital certificate or Cl@ve? You can still apply there with photos of both sides of your NIE or ID and a selfie holding it.
+
 ## Step by step
 
 1. **Choose how to log in.** A digital certificate is best. Without one, if you have an NIE, you can log in with an SMS code.

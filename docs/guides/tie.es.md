@@ -8,6 +8,11 @@ La TIE es la tarjeta física de los residentes de fuera de la UE. Muestra tu NIE
 - Empadrónate en el [padrón](../barcelona/padron.md) (no hace falta en los perfiles de la Ley de Emprendedores).
 - **Si vas a trabajar:** consigue tu [número de la Seguridad Social](social-security.md).
 
+!!! tip "Solicítalo en línea aquí"
+    - **Formularios EX-17 y MI-TIE:** [modelos oficiales, Ministerio de Inclusión](https://www.inclusion.gob.es/web/migraciones/modelos-generales)
+    - **Paga la tasa** (modelo 790, código 012): [rellénala en línea](https://sede.policia.gob.es/Tasa790_012/ImpresoRellenar), imprímela y págala en un banco antes de la cita
+    - **Pide cita para las huellas:** [cita previa](https://icp.administracionelectronica.gob.es/icpplus/index.html)
+
 ## Paso a paso
 
 1. **Elige el formulario correcto** y rellénalo por duplicado:

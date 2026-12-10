@@ -8,6 +8,11 @@ Los ciudadanos de la UE, el EEE y Suiza que se quedan más de tres meses deben r
 - **Si vas a trabajar:** consigue antes tu [número de la Seguridad Social](social-security.md).
 - **Si vas a trabajar como autónomo:** date de alta como [autónomo](autonomo.md) primero, porque necesitas acreditar la actividad por cuenta propia.
 
+!!! tip "Solicítalo en línea aquí"
+    - **Formulario EX-18:** [modelos oficiales, Ministerio de Inclusión](https://www.inclusion.gob.es/web/migraciones/modelos-generales)
+    - **Paga la tasa de 12 €** (modelo 790, código 012): [rellénala en línea](https://sede.policia.gob.es/Tasa790_012/ImpresoRellenar), imprímela y págala en un banco antes de la cita
+    - **Pide cita:** [cita previa](https://icp.administracionelectronica.gob.es/icpplus/index.html)
+
 ## Paso a paso
 
 1. **Consigue tu número de la Seguridad Social** (solo si vas a trabajar). Los estudiantes y quienes no trabajan se saltan este paso.

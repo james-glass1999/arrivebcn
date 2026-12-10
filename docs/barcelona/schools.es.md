@@ -28,6 +28,13 @@ Los niños van al curso que corresponde a su **año natural de nacimiento**, no 
 
 **Idioma:** el catalán es la lengua principal de enseñanza en los centros públicos y concertados, y también se aprende castellano e inglés. Los colegios tienen apoyo para el alumnado recién llegado que aún no habla catalán, y la mayoría de los niños lo aprende rápido.
 
+!!! tip "Solicítalo en línea aquí"
+    - **Plaza a mitad de curso:** [admisión fuera de preinscripción, Generalitat](https://tramits.gencat.cat/es/tramits/tramits-temes/admissio-centre-fora-proces-preinscripcio)
+    - **Preinscripción de septiembre:** [preinscripcio.gencat.cat](https://preinscripcio.gencat.cat/)
+    - **Pide ayuda al Consorci d'Educació:** llama al 012 o al 93 551 10 00
+
+    Las solicitudes a mitad de curso se cierran durante las dos semanas de preinscripción de marzo y después se reabren.
+
 ## Si llegas a mitad de curso: cómo conseguir plaza
 
 Si llegas una vez empezado el curso, o después del periodo de preinscripción, puedes pedir plaza en cualquier momento para niños de **3 a 16 años**.

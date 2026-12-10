@@ -12,14 +12,21 @@ Lo que necesitas depende del país que expidió tu permiso.
 
 Solo se canjean permisos en formato tarjeta, y solo si los obtuviste **antes** de tener la residencia en España.
 
+!!! tip "Solicítalo o pide cita aquí"
+    - **País con convenio (fuera de la UE):** [inicia el canje en línea, DGT](https://sede.dgt.gob.es/es/permisos-de-conducir/canjes-de-permisos/canjes-de-permisos-extranjeros/extracomunitarios/canje-paises-G4-CL-CP/index.html)
+    - **Permiso UE/EEE:** [página de canje, DGT](https://sede.dgt.gob.es/es/permisos-de-conducir/canjes-de-permisos/canjes-de-permisos-extranjeros/canjes-inscripcion-renovacion-y-sustitucion-de-permisos-de-la-ue-y-eee/canje-de-permisos-de-la-ue-y-eee/index.html)
+    - **Pide cita en la DGT:** [cita previa, DGT](https://sede.dgt.gob.es/es/otros-tramites/cita-previa/index.html) o llama al 060
+
 ## Paso a paso
 
-1. **Pide cita en la DGT** en línea o en el 060, eligiendo «Canjes de permisos». Al pedir cita empieza la consulta a tu país, así que no la anules: si la anulas, la consulta vuelve a empezar.
+1. **Inicia el canje:**
+    - **Permiso UE/EEE:** pide cita en la DGT en línea o en el 060, eligiendo «Canjes de permisos».
+    - **País con convenio:** inícialo en línea en la Sede Electrónica de la DGT con Cl@ve o certificado digital. Primero la DGT verifica tu permiso con el país que lo expidió. También puedes pedir cita; al pedirla empieza la misma consulta, así que no la anules.
 2. **Consulta el estado** en línea con tu NIE:
     - *Pendiente:* tu país aún no ha contestado
-    - *Contestado:* acude a tu cita
+    - *Contestado:* termina el canje
     - *Rechazado:* tu país no tiene constancia de ti
-3. **Acude a la cita** con tus documentos. Si tu país no ha contestado para entonces, te dan una nueva fecha.
+3. **Termina el canje** con tus documentos: en tu cita o en línea. Si lo iniciaste en línea y la DGT te pide terminarlo en persona, puedes ir a la oficina sin cita.
 4. **Te dan un permiso provisional** ese mismo día (válido solo en España, hasta 6 meses). Los permisos de camión y autobús necesitan examen antes.
 5. **Recibes el permiso español** por correo en unas 6 semanas.
 

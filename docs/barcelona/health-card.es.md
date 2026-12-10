@@ -8,6 +8,11 @@ Tu tarjeta sanitaria individual del sistema público de salud de Cataluña (CatS
 - **Si cotizas a la Seguridad Social** (por cuenta ajena o como autónomo), tienes derecho a la asistencia sanitaria automáticamente desde el día siguiente.
 - **Si no cotizas:** primero necesitas el reconocimiento del derecho a la asistencia sanitaria. Los extranjeros no asegurados necesitan 3 meses empadronados e ingresos por debajo de un límite.
 
+!!! tip "Solicítalo en línea aquí"
+    - **Pide tu tarjeta en línea:** [Tarjeta sanitaria (TSI), trámites de la Generalitat](https://tramits.gencat.cat/es/tramits/tramits-temes/8144_-_Targeta_sanitaria_individual_TSI)
+
+    ¿La pides por primera vez? CatSalut recomienda hacerlo en línea en lugar de ir al CAP.
+
 ## Paso a paso
 
 **En persona**

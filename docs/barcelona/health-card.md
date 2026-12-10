@@ -8,6 +8,11 @@ Your individual health card for Catalonia's public health service (CatSalut). Yo
 - **If you pay into Social Security** (employee or autónomo), your right to healthcare is automatic from the next day.
 - **If you don't:** you first need recognition of your right to healthcare. Non-insured foreigners need 3 months on the padrón and income below a set threshold.
 
+!!! tip "Apply online here"
+    - **Request your card online:** [CatSalut health card (TSI), Generalitat procedures](https://tramits.gencat.cat/en/tramits/tramits-temes/8144_-_Targeta_sanitaria_individual_TSI)
+
+    Applying for the first time? CatSalut asks you to apply online rather than going to your CAP.
+
 ## Step by step
 
 **In person**

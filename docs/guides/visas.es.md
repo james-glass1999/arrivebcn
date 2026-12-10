@@ -13,6 +13,10 @@ Los ciudadanos de fuera de la UE necesitan un visado nacional para quedarse en E
 
 La lista oficial de Barcelona explica cada tipo: [trámites para ciudadanos de fuera de la UE](https://www.barcelona.cat/internationalwelcome/en/procedures/immigration-and-identification-id-procedures) (en inglés).
 
+!!! tip "Dónde solicitarlo"
+    - **Visado o autorización de nómada digital:** [Barcelona International Welcome](https://barcelona.cat/internationalwelcome/en/residency-digital-nomads-visa-and-permit) (en inglés)
+    - **Otros visados:** la web del consulado de España del país donde vives, en «Visados nacionales»
+
 ## Paso a paso (ruta general)
 
 1. **Elige tu tipo de visado** y lee sus requisitos.

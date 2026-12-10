@@ -2,6 +2,11 @@
 
 Registering where you live is compulsory, free, and unlocks almost everything else: residence, the health card, schools.
 
+!!! tip "Apply or book here"
+    - **Register online** (digital ID needed): [City Council virtual office](https://seuelectronica.ajuntament.barcelona.cat/oficinavirtual/ca/tramit/20160001216)
+    - **Book an in-person appointment:** [OAC appointments, padrón](https://seuelectronica.ajuntament.barcelona.cat/APPS/portaltramits/formulari/ptbcitaprevia/T128/init/es/default.html?T128_tema=PAD)
+    - **By phone:** call 010
+
 ## Step by step
 
 Choose one of three ways:

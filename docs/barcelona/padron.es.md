@@ -2,6 +2,11 @@
 
 Empadronarte en tu domicilio es obligatorio y gratis, y te abre la puerta a casi todo lo demás: la residencia, la tarjeta sanitaria y los colegios.
 
+!!! tip "Solicítalo o pide cita aquí"
+    - **Empadrónate en línea** (con identificación digital): [Oficina Virtual del Ayuntamiento](https://seuelectronica.ajuntament.barcelona.cat/oficinavirtual/ca/tramit/20160001216)
+    - **Pide cita en persona:** [cita previa OAC, padrón](https://seuelectronica.ajuntament.barcelona.cat/APPS/portaltramits/formulari/ptbcitaprevia/T128/init/es/default.html?T128_tema=PAD)
+    - **Por teléfono:** llama al 010
+
 ## Paso a paso
 
 Elige una de estas tres vías:

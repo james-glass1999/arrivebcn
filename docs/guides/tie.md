@@ -8,6 +8,11 @@ The TIE is the physical card for non-EU residents. It shows your NIE and proves 
 - Register on the [padrón](../barcelona/padron.md) (not needed for Entrepreneurs Act profiles).
 - **If you will work:** get your [Social Security number](social-security.md).
 
+!!! tip "Apply online here"
+    - **Forms EX-17 and MI-TIE:** [official forms, Ministry of Inclusion](https://www.inclusion.gob.es/web/migraciones/modelos-generales)
+    - **Pay the fee** (form 790, code 012): [fill it in online](https://sede.policia.gob.es/Tasa790_012/ImpresoRellenar), print it and pay at a bank before your appointment
+    - **Book your fingerprint appointment:** [cita previa](https://icp.administracionelectronica.gob.es/icpplus/index.html)
+
 ## Step by step
 
 1. **Choose the right form** and fill it in twice:
