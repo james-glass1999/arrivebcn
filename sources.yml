@@ -94,3 +94,15 @@
 - name: file-status
   url: https://sede.administracionespublicas.gob.es/infoext2/
   guide: docs/guides/renewals.md
+- name: permit-non-lucrative
+  url: https://www.inclusion.gob.es/web/migraciones/w/autorizacion-inicial-de-residencia-temporal-no-lucrativa
+  guide: docs/guides/visas.md
+- name: permit-job-search-after-studies
+  url: https://www.inclusion.gob.es/web/migraciones/w/20.-autorizacion-de-residencia-para-busqueda-de-empleo-o-inicio-de-proyecto-empresarial
+  guide: docs/guides/visas.md
+- name: permit-family-of-spanish-citizen
+  url: https://www.inclusion.gob.es/web/migraciones/w/18.-autorizacion-de-residencia-temporal-de-familiares-de-personas-con-nacionalidad-espanola
+  guide: docs/guides/visas.md
+- name: permit-researcher
+  url: https://www.inclusion.gob.es/web/migraciones/w/68.-autorizacion-de-residencia-temporal-y-trabajo-para-investigacion
+  guide: docs/guides/visas.md
