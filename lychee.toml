@@ -12,6 +12,7 @@ exclude = [
   "^https://www\\.inclusion\\.gob\\.es/",
   "^https://revista\\.seg-social\\.es/",
   "^https://www\\.interior\\.gob\\.es/",
+  "^https://www\\.linkedin\\.com/",
   # Spanish-site paths only exist in the built site, not in docs/
   "^file://.*/docs/es(/|$)",
 ]

@@ -72,7 +72,7 @@
 .abcn-lang__opt--active{background:#fff;color:#0B4F8A!important;opacity:1}
 [data-md-color-scheme="slate"] .abcn-lang__opt--active{color:#10243A!important}
 
-.abcn-footer__social{margin-top:1rem}
+.abcn-footer__social{margin-top:1rem;display:flex;flex-wrap:wrap;gap:.5rem}
 .abcn-footer__social a{display:inline-flex;align-items:center;gap:.45rem;font-size:.75rem;font-weight:700;color:#0B4F8A!important;border:1.5px solid rgba(11,79,138,.3);border-radius:999px;padding:.3rem .8rem}
 [data-md-color-scheme="slate"] .abcn-footer__social a{color:#8DB8E8!important;border-color:rgba(141,184,232,.35)}
 .abcn-footer__social a:hover{color:#E8743B!important;border-color:#E8743B}

@@ -16,6 +16,6 @@ Las normas cambian y cada caso es distinto. Para tu situación, pregunta al serv
 
 ## Contacto
 
-Síguenos en Instagram para consejos breves y novedades: [@arrivebcn](https://www.instagram.com/arrivebcn/).
+Síguenos para consejos breves y novedades en [Instagram (@arrivebcn)](https://www.instagram.com/arrivebcn/) y [LinkedIn](https://www.linkedin.com/company/arrivebcn/).
 
 ¿Has visto un error, un enlace roto o un paso desactualizado? ¿Tu situación no aparece? Escríbenos a <a class="contact-mail" href="#" data-u="hello" data-d="arrivebcn.com">hello&#64;arrivebcn.com</a>. Leemos todos los mensajes y los usamos para mantener las guías al día.
