@@ -1,4 +1,8 @@
 {
-  "long-term-residence": 2,
-  "renewal-non-lucrative": 2
+  "long-term-residence": 3,
+  "permit-family-of-spanish-citizen": 1,
+  "permit-job-search-after-studies": 1,
+  "permit-non-lucrative": 1,
+  "permit-researcher": 1,
+  "renewal-non-lucrative": 3
 }
