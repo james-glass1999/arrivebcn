@@ -8,6 +8,8 @@ Moving to Barcelona means NIE, TIE, padrón, Social Security and more, in an ord
 
 [Start the planner](planner.md){ .md-button .md-button--primary } [Browse the guides](guides/index.md){ .md-button }
 
+<p class="abcn-quick"><strong>Quick tools:</strong> <a href="guides/stay-calculator/">90/180-day calculator</a> · <a href="guides/appointments/">Getting an appointment</a> · <a href="guides/renewals/">Renewals and lost cards</a></p>
+
 ## How it works
 
 1. **Answer 3–4 questions** about your passport, what you'll do here and where you'll live.
@@ -17,6 +19,5 @@ Moving to Barcelona means NIE, TIE, padrón, Social Security and more, in an ord
 !!! trust "Why trust it"
 
     - **Every step links to the official source**, so you can check it yourself.
-    - **Each page shows when its content was last reviewed**, and official sources are checked automatically every day.
-    - **Official pages are monitored every day** for changes.
+    - **Official pages are checked automatically every day** for changes, and each page shows when its content was last reviewed.
     - **We point out where unofficial advice gets it wrong**, from blogs to AI answers.

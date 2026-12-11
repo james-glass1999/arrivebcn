@@ -91,3 +91,7 @@
 .abcn-stay__result.warn{background:rgba(196,86,30,.1);border-left-color:#C4561E}
 .abcn-stay__result p{margin:.3rem 0}
 .abcn-stay__privacy{font-size:.7rem;color:var(--md-default-fg-color--light);margin:.6rem 0 0}
+
+/* Home quick tools line */
+.md-typeset .abcn-quick{font-size:.8rem;margin:.9rem 0 0;color:var(--md-default-fg-color--light)}
+.md-typeset .abcn-quick a{font-weight:600}
