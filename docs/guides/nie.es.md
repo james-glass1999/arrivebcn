@@ -22,7 +22,7 @@ Quienes no van a residir aquí pero necesitan un número por un motivo concreto,
 3. **Preséntalo:**
     - **En España:** en una comisaría u oficina de extranjería. En Barcelona, pide cita en la [web de cita previa](https://icp.administracionelectronica.gob.es/icpplus/index.html).
     - **En el extranjero:** en un consulado de España, antes de mudarte.
-4. **Espera la resolución.** La policía debe resolver en los cinco días siguientes a recibir la solicitud.
+4. **Espera la resolución.** La policía debe resolver en los cinco días siguientes a recibir la solicitud. Si no recibes respuesta en ese plazo, la solicitud se entiende denegada.
 
 !!! tip "¿No encuentras cita?"
     Consulta [Cómo conseguir cita previa](appointments.md). La cita siempre es gratuita: no pagues nunca por ella.
@@ -36,5 +36,5 @@ Quienes no van a residir aquí pero necesitan un número por un motivo concreto,
 
 **Fuente oficial:** [Policía Nacional: asignación de NIE](https://sede.policia.gob.es/portalCiudadano/_es/tramites_extranjeria_tramite_asignacion_nie.php)
 
-!!! info "Contenido revisado: 7 de diciembre de 2026"
+!!! info "Contenido revisado: 11 de diciembre de 2026"
     Comprobamos las fuentes oficiales automáticamente cada día y actualizamos esta página cuando cambian. Pasos resumidos a partir de la fuente oficial enlazada en esta página. Las normas cambian: consúltala antes de pedir cita. No es asesoramiento legal.

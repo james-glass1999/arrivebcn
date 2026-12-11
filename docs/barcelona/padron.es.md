@@ -39,13 +39,13 @@ Elige una de estas tres vías:
 - **Prueba del domicilio**, una de estas:
     - **De alquiler:** un contrato vigente de al menos 3 meses; o el último recibo del alquiler (de los últimos 2 meses), una factura de un suministro a tu nombre (de los últimos 3 meses) o una transferencia bancaria del alquiler
     - **Propietario:** nada más si figuras en el recibo del IBI; si no, la escritura
-    - **En casa de otra persona:** una autorización firmada por el propietario o el inquilino, con copia de su documento de identidad. La autorización vale un mes.
+    - **En casa de otra persona:** una autorización firmada por el propietario o el inquilino, con copia de su documento de identidad.
 
 Los documentos deben estar en castellano o catalán, o llevar traducción jurada.
 
 ## Coste y plazos
 
-Gratis. En persona, en el momento; en línea, unos 7 días. Renuévalo cada 2 años (fuera de la UE sin residencia de larga duración) o cada 5 años (UE con NIE verde).
+Gratis. En persona, en el momento; en línea, unos 7 días. Renuévalo cada 2 años (fuera de la UE sin residencia de larga duración, y ciudadanos de la UE sin NIE verde) o cada 5 años (ciudadanos de la UE con NIE verde).
 
 **Fuente oficial:** [Barcelona International Welcome: padrón](https://www.barcelona.cat/internationalwelcome/en/procedure/registration-municipal-register-residents-city-barcelona) (en inglés)
 
@@ -57,5 +57,5 @@ Gratis. En persona, en el momento; en línea, unos 7 días. Renuévalo cada 2 a�
 
 *También se busca como: padron, empadronamiento, empadronament, padró, registro de domicilio.*
 
-!!! info "Contenido revisado: 7 de diciembre de 2026"
+!!! info "Contenido revisado: 11 de diciembre de 2026"
     Comprobamos las fuentes oficiales automáticamente cada día y actualizamos esta página cuando cambian. Pasos resumidos a partir de la fuente oficial enlazada en esta página. Las normas cambian: consúltala antes de pedir cita. No es asesoramiento legal.

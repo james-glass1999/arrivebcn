@@ -39,13 +39,13 @@ Choose one of three ways:
 - **Proof of address**, one of:
     - **Renting:** a current contract of at least 3 months; or the last rent receipt (within 2 months), a utility bill in your name (within 3 months), or a bank transfer showing the rent
     - **Owner:** nothing extra if you're on the property tax (IBI) bill; otherwise the deeds
-    - **Living in someone else's home:** a signed authorisation from the owner or tenant, plus a copy of their ID. Authorisations are valid for one month.
+    - **Living in someone else's home:** a signed authorisation from the owner or tenant, plus a copy of their ID.
 
 Documents must be in Spanish or Catalan, or come with a sworn translation.
 
 ## Cost and time
 
-Free. Same day in person; about 7 days online. Renew every 2 years (non-EU without long-stay residence) or every 5 years (EU with green NIE).
+Free. Same day in person; about 7 days online. Renew every 2 years (non-EU without long-stay residence, and EU citizens without the green NIE) or every 5 years (EU citizens with the green NIE).
 
 **Official source:** [Barcelona International Welcome: padrón](https://www.barcelona.cat/internationalwelcome/en/procedure/registration-municipal-register-residents-city-barcelona)
 
@@ -57,5 +57,5 @@ Free. Same day in person; about 7 days online. Renew every 2 years (non-EU witho
 
 *Also known as: padron, empadronamiento, empadronament, padró, census registration, registering your address.*
 
-!!! info "Content reviewed: 7 December 2026"
+!!! info "Content reviewed: 11 December 2026"
     We check the official sources automatically every day and update this page when they change. Steps summarised from the official source linked on this page. Rules change: check it before you book anything. This is not legal advice.

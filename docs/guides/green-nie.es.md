@@ -8,9 +8,9 @@ Los ciudadanos de la UE, el EEE y Suiza que se quedan más de tres meses deben r
 
 ## Antes de empezar
 
-- Empadrónate en el [padrón](../barcelona/padron.md).
+- Empadrónate en el [padrón](../barcelona/padron.md). Lo necesitas para la tarjeta sanitaria y mucho más, aunque la página del Ayuntamiento ahora solo lo pide en esta cita si has cambiado de domicilio.
 - **Si vas a trabajar:** consigue antes tu [número de la Seguridad Social](social-security.md).
-- **Si vas a trabajar como autónomo:** date de alta como [autónomo](autonomo.md) primero, porque necesitas acreditar la actividad por cuenta propia.
+- **Si vas a trabajar como autónomo:** date de alta como [autónomo](autonomo.md) primero: necesitas acreditar tanto el alta en Hacienda como el alta en la Seguridad Social.
 
 !!! tip "Solicítalo en línea aquí"
     - **Formulario EX-18:** [modelos oficiales, Ministerio de Inclusión](https://www.inclusion.gob.es/web/migraciones/modelos-generales)
@@ -35,12 +35,13 @@ Los ciudadanos de la UE, el EEE y Suiza que se quedan más de tres meses deben r
 ## Qué llevar
 
 - Formulario EX-18 (dos copias, firmadas)
-- Pasaporte o documento nacional de identidad, con una copia
-- Volante de empadronamiento
+- Pasaporte o documento nacional de identidad en vigor, con una copia. Si el pasaporte ha caducado, lleva una copia y el justificante de haber pedido la renovación.
+- Volante de empadronamiento, solo si has cambiado de domicilio
 - Justificante del pago de la tasa
 - Prueba de tu situación:
     - **Trabajo por cuenta ajena:** certificado de la empresa, contrato o alta en la Seguridad Social
-    - **Trabajo por cuenta propia:** alta censal en Hacienda o alta en el RETA
+    - **Trabajo por cuenta propia:** certificado de alta censal en Hacienda (o inscripción en el Registro Mercantil) **y** justificante de alta en el RETA
+    - **Desplazado a España por una empresa de la UE:** contrato con la empresa de origen, las tres últimas nóminas y los formularios A1 y S1 (E-106)
     - **Estudios:** matrícula, seguro médico (se acepta la Tarjeta Sanitaria Europea) y declaración de recursos suficientes
     - **Medios propios:** prueba de recursos y seguro médico con cobertura en España
 
@@ -61,5 +62,5 @@ Los documentos que no estén en español necesitan traducción jurada (y apostil
 
 *También se busca como: NIE verde, certificado de registro de ciudadano de la UE, residencia comunitaria, EX-18.*
 
-!!! info "Contenido revisado: 7 de diciembre de 2026"
+!!! info "Contenido revisado: 11 de diciembre de 2026"
     Comprobamos las fuentes oficiales automáticamente cada día y actualizamos esta página cuando cambian. Pasos resumidos a partir de la fuente oficial enlazada en esta página. Las normas cambian: consúltala antes de pedir cita. No es asesoramiento legal.

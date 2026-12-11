@@ -17,6 +17,9 @@ La TIE es la tarjeta física de los residentes de fuera de la UE. Muestra tu NIE
     - **Paga la tasa** (modelo 790, código 012): [rellénala en línea](https://sede.policia.gob.es/Tasa790_012/ImpresoRellenar), imprímela y págala en un banco antes de la cita
     - **Pide cita para las huellas:** [cita previa](https://icp.administracionelectronica.gob.es/icpplus/index.html)
 
+!!! info "Novedad: cita de huellas automática (prueba piloto)"
+    Desde octubre de 2026 la policía está probando citas automáticas en Barcelona para algunos expedientes aprobados (alrededor de 1 de cada 10). Si estás incluido, la cita te llega por **correo electrónico y SMS**. Si no recibes nada en los **20 días** siguientes a la aprobación, pídela tú como se explica abajo.
+
 ## Paso a paso
 
 1. **Elige el formulario correcto** y rellénalo por duplicado:
@@ -38,8 +41,9 @@ La TIE es la tarjeta física de los residentes de fuera de la UE. Muestra tu NIE
 - Pasaporte con el sello de entrada
 - Justificante del pago de la tasa
 - Foto de carné reciente, en color y con fondo blanco
-- Volante de empadronamiento (no en los perfiles MI-TIE)
-- Copia de la resolución que te concede la autorización de residencia
+- Uno de estos: volante de empadronamiento o copia de la resolución que te concede la autorización (los perfiles MI-TIE no necesitan el padrón). Para un duplicado: la denuncia o la tarjeta dañada.
+- Menores: deben ir con su padre, madre o tutor. Reagrupación familiar: la tarjeta original del familiar.
+- Documentos extranjeros: traducción jurada al español y apostilla (o legalización)
 - Justificante de la cita
 
 ## Coste y plazos
@@ -54,5 +58,5 @@ La TIE es la tarjeta física de los residentes de fuera de la UE. Muestra tu NIE
 
 **Fuente oficial:** [Barcelona International Welcome: TIE](https://www.barcelona.cat/internationalwelcome/en/identity-card-foreign-nationals-tie) (en inglés)
 
-!!! info "Contenido revisado: 7 de diciembre de 2026"
+!!! info "Contenido revisado: 11 de diciembre de 2026"
     Comprobamos las fuentes oficiales automáticamente cada día y actualizamos esta página cuando cambian. Pasos resumidos a partir de la fuente oficial enlazada en esta página. Las normas cambian: consúltala antes de pedir cita. No es asesoramiento legal.

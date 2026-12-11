@@ -8,7 +8,7 @@ The NIE is your foreigner identification number. It identifies you; it does not 
 
 ## Who needs one on its own
 
-People who aren't becoming residents but need a number for a specific reason, such as buying property or signing a contract. If you're moving here, you get your NIE through the [green NIE](green-nie.md) (EU) or your visa and [TIE](tie.md) (non-EU).
+People who aren't becoming residents but need a number for a specific economic, professional or social reason, such as buying property or signing a contract. You must state the reason, and you can't apply if you are in Spain irregularly. If you're moving here, you get your NIE through the [green NIE](green-nie.md) (EU) or your visa and [TIE](tie.md) (non-EU).
 
 !!! tip "Apply online here"
     - **Form EX-15** (fillable PDF): [download from the Ministry](https://www.inclusion.gob.es/documents/d/migraciones/ex15-formulario-solicitud-numero-de-identidad-de-extranjero-y-certificados-editable.pdf)
@@ -22,7 +22,7 @@ People who aren't becoming residents but need a number for a specific reason, su
 3. **Apply:**
     - **In Spain:** at a police station or foreigners' office. In Barcelona, book on the [cita previa website](https://icp.administracionelectronica.gob.es/icpplus/index.html).
     - **Abroad:** at a Spanish consulate, before you move.
-4. **Wait for the decision.** The police must decide within five days of receiving the application.
+4. **Wait for the decision.** The police must decide within five days of receiving the application. If you hear nothing in that time, the application counts as refused.
 
 !!! tip "Can't find an appointment?"
     See [How to get an appointment](appointments.md). Appointments are always free: never pay for one.
@@ -36,5 +36,5 @@ People who aren't becoming residents but need a number for a specific reason, su
 
 **Official source:** [Policía Nacional: NIE assignment](https://sede.policia.gob.es/portalCiudadano/_es/tramites_extranjeria_tramite_asignacion_nie.php)
 
-!!! info "Content reviewed: 7 December 2026"
+!!! info "Content reviewed: 11 December 2026"
     We check the official sources automatically every day and update this page when they change. Steps summarised from the official source linked on this page. Rules change: check it before you book anything. This is not legal advice.

@@ -15,7 +15,7 @@ Most police procedures for foreigners (NIE, green NIE, TIE, fingerprints) need a
 2. **Go to the official cita previa website:** [icp.administracionelectronica.gob.es](https://icp.administracionelectronica.gob.es/icpplus/index.html). Check the address: it must end in **.gob.es**.
 3. **Choose the province (Barcelona)** and then the exact procedure. Picking the wrong one means you'll be turned away. The guides on this site give the exact option name.
 4. **Choose "with Cl@ve" or "without Cl@ve".** With Cl@ve or a digital certificate, you don't need to type your details each time.
-5. **Pick any office that has a slot.** You don't have to use the one nearest you: any police station in the province of Barcelona can do most procedures, except collecting a TIE, which happens where you were told.
+5. **Pick any office that has a slot.** The site lists every office in the province that offers your procedure, and you don't have to use the nearest one. Collecting a TIE happens where your receipt tells you.
 6. **Confirm and keep the confirmation email.** Bring it, printed or on your phone, to the appointment.
 
 ## What helps
@@ -33,11 +33,11 @@ Most police procedures for foreigners (NIE, green NIE, TIE, fingerprints) need a
 
 If someone offers to sell you an appointment, you can report it to the Policía Nacional on 091 or at any police station.
 
-## Coming soon in Barcelona
+## Automatic appointments (pilot)
 
-L'Hospitalet de Llobregat is testing automatic appointments: when your residence application is approved, the letter gives you your fingerprint appointment, so you don't have to book it. If the test works, it may extend to Barcelona.
+Since October 2026 the police are testing automatic fingerprint appointments for the TIE in Barcelona, Madrid and other large provinces, after an earlier test in L'Hospitalet de Llobregat. It covers about 1 in 10 approved files. If you're included, you get the date and time by **email and SMS**. If nothing arrives within **20 days** of your approval, book the appointment yourself as usual. Problems with the booking system go to its [help desk](https://ssweb.seap.minhap.es/ayuda/consulta/extranjeria).
 
-**Official sources:** [Cita previa for foreigners' procedures](https://icp.administracionelectronica.gob.es/icpplus/index.html) · [Policía Nacional: arrest of an appointment-selling group](https://www.interior.gob.es/opencms/gl/detalle/articulo/La-Policia-Nacional-desarticula-un-grupo-criminal-dedicado-a-estafar-con-la-venta-de-citas-falsas-para-tramites-de-extranjeria/) · [Barcelona Bar Association: L'Hospitalet pilot](https://www.icab.es/en/actualitat/noticies/news/Se-pone-en-marcha-una-prueba-piloto-de-cita-previa-automatica-para-los-tramites-de-extranjeria-en-Hospitalet-de-Llobregat/)
+**Official sources:** [Cita previa for foreigners' procedures](https://icp.administracionelectronica.gob.es/icpplus/index.html) · [Policía Nacional: arrest of an appointment-selling group](https://www.interior.gob.es/opencms/gl/detalle/articulo/La-Policia-Nacional-desarticula-un-grupo-criminal-dedicado-a-estafar-con-la-venta-de-citas-falsas-para-tramites-de-extranjeria/) · [Barcelona Bar Association: automatic appointment pilot (October 2026)](https://www.icab.es/es/actualidad/noticias/noticia/Comunicado-informando-del-inicio-de-un-proyecto-piloto-de-asignacion-automatica-de-cita-para-la-toma-de-huellas/)
 
-!!! info "Content reviewed: 9 December 2026"
+!!! info "Content reviewed: 11 December 2026"
     We check the official sources automatically every day and update this page when they change. This is not legal advice.

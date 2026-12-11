@@ -15,7 +15,7 @@ La mayoría de los trámites de extranjería en la policía (NIE, NIE verde, TIE
 2. **Entra en la web oficial de cita previa:** [icp.administracionelectronica.gob.es](https://icp.administracionelectronica.gob.es/icpplus/index.html). Comprueba la dirección: debe terminar en **.gob.es**.
 3. **Elige la provincia (Barcelona)** y después el trámite exacto. Si eliges el equivocado, no te atenderán. Las guías de esta web indican el nombre exacto de la opción.
 4. **Elige «con Cl@ve» o «sin Cl@ve».** Con Cl@ve o certificado digital no tienes que escribir tus datos cada vez.
-5. **Elige cualquier oficina que tenga hueco.** No tiene que ser la más cercana: cualquier comisaría de la provincia de Barcelona puede hacer la mayoría de los trámites, salvo la recogida de la TIE, que se hace donde te indiquen.
+5. **Elige cualquier oficina que tenga hueco.** La web muestra todas las oficinas de la provincia que hacen tu trámite, y no tiene que ser la más cercana. La TIE se recoge donde te indique el resguardo.
 6. **Confirma y guarda el correo de confirmación.** Llévalo a la cita, impreso o en el móvil.
 
 ## Qué ayuda
@@ -33,11 +33,11 @@ La mayoría de los trámites de extranjería en la policía (NIE, NIE verde, TIE
 
 Si alguien te ofrece venderte una cita, puedes denunciarlo a la Policía Nacional en el 091 o en cualquier comisaría.
 
-## Próximamente en Barcelona
+## Citas automáticas (prueba piloto)
 
-L'Hospitalet de Llobregat está probando la cita automática: cuando te aprueban la autorización de residencia, la carta te da la cita para las huellas, así que no tienes que pedirla. Si la prueba funciona, podría extenderse a Barcelona.
+Desde octubre de 2026 la policía está probando citas automáticas de huellas para la TIE en Barcelona, Madrid y otras provincias grandes, tras una primera prueba en L'Hospitalet de Llobregat. Abarca alrededor de 1 de cada 10 expedientes aprobados. Si estás incluido, recibes el día y la hora por **correo electrónico y SMS**. Si no te llega nada en los **20 días** siguientes a la aprobación, pide la cita tú como siempre. Los problemas con el sistema de citas se consultan en su [centro de ayuda](https://ssweb.seap.minhap.es/ayuda/consulta/extranjeria).
 
-**Fuentes oficiales:** [Cita previa para trámites de extranjería](https://icp.administracionelectronica.gob.es/icpplus/index.html) · [Policía Nacional: desarticulado un grupo que vendía citas](https://www.interior.gob.es/opencms/gl/detalle/articulo/La-Policia-Nacional-desarticula-un-grupo-criminal-dedicado-a-estafar-con-la-venta-de-citas-falsas-para-tramites-de-extranjeria/) · [Colegio de la Abogacía de Barcelona: prueba piloto en L'Hospitalet](https://www.icab.es/en/actualitat/noticies/news/Se-pone-en-marcha-una-prueba-piloto-de-cita-previa-automatica-para-los-tramites-de-extranjeria-en-Hospitalet-de-Llobregat/)
+**Fuentes oficiales:** [Cita previa para trámites de extranjería](https://icp.administracionelectronica.gob.es/icpplus/index.html) · [Policía Nacional: desarticulado un grupo que vendía citas](https://www.interior.gob.es/opencms/gl/detalle/articulo/La-Policia-Nacional-desarticula-un-grupo-criminal-dedicado-a-estafar-con-la-venta-de-citas-falsas-para-tramites-de-extranjeria/) · [Colegio de la Abogacía de Barcelona: prueba piloto de cita automática (octubre de 2026)](https://www.icab.es/es/actualidad/noticias/noticia/Comunicado-informando-del-inicio-de-un-proyecto-piloto-de-asignacion-automatica-de-cita-para-la-toma-de-huellas/)
 
-!!! info "Contenido revisado: 9 de diciembre de 2026"
+!!! info "Contenido revisado: 11 de diciembre de 2026"
     Comprobamos las fuentes oficiales automáticamente cada día y actualizamos esta página cuando cambian. No es asesoramiento legal.

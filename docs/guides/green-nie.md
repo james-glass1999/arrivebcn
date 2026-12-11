@@ -8,9 +8,9 @@ EU, EEA and Swiss citizens staying more than three months must register as resid
 
 ## Before you start
 
-- Register on the [padrón](../barcelona/padron.md).
+- Register on the [padrón](../barcelona/padron.md). You need it for the health card and much else, although the city's page now asks for proof of it at this appointment only if your address has changed.
 - **If you will work:** get your [Social Security number](social-security.md) first.
-- **If you will freelance:** register as [autónomo](autonomo.md) first: you need proof of self-employment.
+- **If you will freelance:** register as [autónomo](autonomo.md) first: you need proof of both your tax registration and your Social Security registration.
 
 !!! tip "Apply online here"
     - **Form EX-18:** [official forms, Ministry of Inclusion](https://www.inclusion.gob.es/web/migraciones/modelos-generales)
@@ -35,12 +35,13 @@ EU, EEA and Swiss citizens staying more than three months must register as resid
 ## What to bring
 
 - Form EX-18 (two copies, signed)
-- Passport or national ID, plus a copy
-- Padrón certificate
+- Valid passport or national ID, plus a copy. If your passport has expired, bring a copy of it and proof that you have applied to renew it.
+- Padrón certificate, only if your address has changed
 - Proof of fee payment
 - Proof of your situation:
     - **Employed:** employer certificate, contract or Social Security registration
-    - **Self-employed:** tax registration or Social Security (RETA) registration
+    - **Self-employed:** tax registration certificate (or Companies Register entry) **and** proof of Social Security (RETA) registration
+    - **Posted to Spain by an EU employer:** contract with the home company, last three payslips, and forms A1 and S1 (E-106)
     - **Studying:** enrolment, health insurance (EHIC accepted) and a statement of sufficient funds
     - **Own means:** proof of funds and health insurance covering Spain
 
@@ -61,5 +62,5 @@ Documents not in Spanish need a sworn translation (and an apostille), except mul
 
 *Also known as: green NIE, EU registration certificate, certificado de registro, residencia comunitaria, EX-18.*
 
-!!! info "Content reviewed: 7 December 2026"
+!!! info "Content reviewed: 11 December 2026"
     We check the official sources automatically every day and update this page when they change. Steps summarised from the official source linked on this page. Rules change: check it before you book anything. This is not legal advice.
