@@ -40,7 +40,7 @@ Las principales opciones, una al lado de otra. Pulsa el nombre de cada autorizac
 | [Investigación](https://www.inclusion.gob.es/web/migraciones/w/68.-autorizacion-de-residencia-temporal-y-trabajo-para-investigacion) | Hasta 3 años | UGE (el centro) | 2 años | Sí | Sí |
 | [Emprendedor](https://www.inclusion.gob.es/web/unidadgrandesempresas/emprendedores) | 3 años | ENISA + UGE | Sí | Sí | Sí |
 | [Familiar de una persona española](https://www.inclusion.gob.es/web/migraciones/w/18.-autorizacion-de-residencia-temporal-de-familiares-de-personas-con-nacionalidad-espanola) | 5 años | España o consulado | Sí | Sí | – |
-| [Reagrupación familiar](https://inclusion.gob.es/web/migraciones/w/autorizacion-de-residencia-temporal-por-reagrupacion-familiar) | Ligada al familiar⁸ | Familiar, en España³ | Con el familiar | Ver hoja | – |
+| [Reagrupación familiar](https://www.inclusion.gob.es/web/migraciones/w/autorizacion-de-residencia-temporal-por-reagrupacion-familiar) | Ligada al familiar⁸ | Familiar, en España³ | Con el familiar | Ver hoja | – |
 | [Familiar de un ciudadano de la UE](https://www.barcelona.cat/internationalwelcome/en/residence-card-family-members-eu-nationals) | 5 años | España | Permanente a los 5 años | Sí | – |
 
 <small>

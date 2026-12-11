@@ -40,7 +40,7 @@ The main options side by side. Click a permit's name for its official informatio
 | [Researcher](https://www.inclusion.gob.es/web/migraciones/w/68.-autorizacion-de-residencia-temporal-y-trabajo-para-investigacion) | Up to 3 years | UGE (by employer) | 2 years | Yes | Yes |
 | [Entrepreneur](https://www.inclusion.gob.es/web/unidadgrandesempresas/emprendedores) | 3 years | ENISA + UGE | Yes | Yes | Yes |
 | [Family of a Spanish citizen](https://www.inclusion.gob.es/web/migraciones/w/18.-autorizacion-de-residencia-temporal-de-familiares-de-personas-con-nacionalidad-espanola) | 5 years | Spain or consulate | Yes | Yes | – |
-| [Family reunification](https://inclusion.gob.es/web/migraciones/w/autorizacion-de-residencia-temporal-por-reagrupacion-familiar) | Linked to sponsor⁸ | Sponsor, in Spain³ | With sponsor | See sheet | – |
+| [Family reunification](https://www.inclusion.gob.es/web/migraciones/w/autorizacion-de-residencia-temporal-por-reagrupacion-familiar) | Linked to sponsor⁸ | Sponsor, in Spain³ | With sponsor | See sheet | – |
 | [Family of an EU citizen](https://www.barcelona.cat/internationalwelcome/en/residence-card-family-members-eu-nationals) | 5 years | Spain | Permanent at 5 yrs | Yes | – |
 
 <small>
