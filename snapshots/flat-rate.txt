@@ -1,296 +1,295 @@
-Valore este contenido
-Encuesta de satisfacción
-Gracias por su participación
-Juntos podemos seguir mejorando este Portal
+Rate this content
+Satisfaction Survey
+Thanks for your participation
+Together we can keep improving this Portal.
 {}
-9d2fd4f1-ab0f-42a6-8d10-2e74b378ee24
-Inicio
-Sistema de cotización para autónomos
-Con la entrada en vigor el
-1 de enero de 2023
-del
-Real Decreto-ley 13/2022 de 26 de julio de 2022
-, se establece un nuevo sistema de cotización para los trabajadores por cuenta propia o autónomos y se mejora la protección por cese de actividad.
-A continuación, se muestran los aspectos principales de este nuevo sistema de cotización.
-Comunicación de actividades
-Cotización basada en los rendimientos obtenidos
-Posibilidad de cambiar la base de cotización si varían los rendimientos
-Tarifa plana para nuevos autónomos
-Novedades en los beneficios aplicables a la cotización para autónomos
-Más información: Guía de trabajo autónomo, folleto informativo y simulador de cuotas
-Comunicación de actividades
-Aquellas personas que inicien su actividad por cuenta propia y tramiten su alta, a partir del día 1 de enero de 2023, deberán comunicar todas las actividades que realicen como autónomo a la Tesorería General de la Seguridad Social.
-Las personas que ya figurasen de alta a día 1 de enero de 2023 y realicen más de una actividad por cuenta propia, también tendrán que comunicar todas sus actividades a la Tesorería General de la Seguridad Social.
-Tanto el alta en el Régimen Especial de Trabajadores Autónomos, como la comunicación de dichas actividades, se podrán realizar a través de
+44d3c425-ca57-4193-b912-8b5ac7eedc99
+Home
+Contribution system for the self-employed in 2023.
+With the entry into force on
+1 January 2023
+of
+Royal Decree-Law 13/2022 of 26 July 2022
+, a new contribution system for self-employed workers and improved protection in the event of cessation of activity is established.
+The main aspects of this new contribution system are shown below.
+Communication of activities
+Contribution based on the returns obtained
+Possibility to change the contribution basis if income changes
+Flat rate for new self-employed workers
+New benefits applicable to self-employed workers' contributions
+Further information: Self-employment guide, information leaflet and fee simulator
+Communication of activities
+Those persons who start their self-employed activity and register as self-employed from 1 January 2023 must report all the activities they carry out as self-employed Workers to the Social Security General Treasury.
+Persons who were already registered on 1 January 2023 and who carry out more than one self-employed activity will also have to report all their activities to the Social Security General Treasury.
+Both registration in the Special Regime for Self-Employed Workers and notification of these activities can be made through
 Importass
-, Portal de la Tesorería General de la Seguridad Social.
-Cotización basada en los rendimientos obtenidos
-Todas las personas que trabajen por cuenta propia cotizarán a la Seguridad Social en función de sus rendimientos netos anuales
-, obtenidos en el ejercicio de todas sus actividades económicas, empresariales o profesionales.
-No cotizarán por rendimientos las personas que formen parte de una institución religiosa perteneciente a la Iglesia Católica, así como, durante el año 2025, los socios/as de cooperativas incluidos/as en el Régimen Especial de la Seguridad Social de los Trabajadores por Cuenta Propia o Autónomos que dispongan de un sistema intercooperativo de prestaciones sociales complementario al sistema público.
-A efectos de determinar la base de cotización, se tendrán en cuenta la totalidad de los rendimientos netos obtenidos en el año natural, en el ejercicio de sus distintas actividades profesionales o económicas, con independencia de que las realicen de forma individual o como socios/as o integrantes de cualquier entidad, con o sin personalidad jurídica, siempre y cuando no deban figurar por ellas en alta como personas trabajadoras por cuenta ajena o asimiladas a estas. El rendimiento neto computable de cada una de las actividades ejercidas se calculará de acuerdo con lo previsto a las normas del IRPF y con algunas particularidades en función del colectivo al que pertenezcan. Para más información, consulta
-¿Cómo calculo mis rendimientos?
-.
-Del importe resultante se deducirá un 7 por ciento en concepto de gastos generales, excepto en los casos en que la persona trabajadora autónoma reúna las siguientes características, donde el porcentaje será del 3 por ciento:
-Administrador/a de sociedades mercantiles capitalistas cuya participación sea mayor o igual al 25 por ciento.
-Socio/a en una sociedad mercantil capitalista con una participación mayor o igual al 33 por ciento.
-Para la aplicación del porcentaje indicado del 3 por ciento bastará con haber figurado noventa días en alta en este régimen especial, durante el periodo a regularizar, en cualquiera de los supuestos citados anteriormente.
-Partiendo del promedio mensual de estos rendimientos netos anuales, se seleccionará la base de cotización que determinará la cuota a pagar.
-Anualmente,
-la
-Ley de Presupuestos Generales del Estado establecerá una tabla general y una reducida de bases de cotización que se dividirán en tramos consecutivos de importes de rendimientos netos mensuales a los que se asignarán, por cada tramo, unas bases de cotización máxima y mínima mensual
-. En la siguiente tabla se puede consultar estos nuevos tramos de rendimientos y sus correspondientes bases de cotización para los próximos tres años:
-Tabla de rendimientos y bases de cotización.
-Tabla reducida
-Tramos de rendimientos netos
+, Portal of the Social Security General Treasury.
+Contribution based on the returns obtained
+All self-employed workers will pay Social Security contributions on the basis of their net annual returns
+obtained in the exercise of all their economic, business or professional activities.
+Persons who are members of a religious institution belonging to the Catholic Church, as well as, during 2025, members of cooperatives included in the Social Security Special Scheme for Self-Employed People who have an inter-cooperative system of social benefits complementary to the public system, will not pay contributions for income.
+For the purposes of determining the contribution basis, all the net returns obtained in the calendar year in the exercise of their different professional or economic activities shall be taken into account, regardless of whether they carry them out individually or as partners or members of any entity, with or without legal personality, provided that they do not have to be registered as a worker employed by another person or those treated as such. The net computable income of each of the activities carried out will be calculated in accordance with the provisions of the IRPF regulations and with some special features depending on the group to which they belong. For more information, see
+How do I calculate my returns?
+Of the resulting amount, 7 per cent shall be deducted for general expenses, except in cases where the self-employed worker meets the following characteristics, where the percentage shall be 3 per cent:
+Director of capitalist trading companies whose shareholding is greater than or equal to 25 per cent.
+Partner in a capitalist commercial company with a shareholding of 33 per cent or more.
+For the application of the indicated percentage of 3%, it will be sufficient to have been registered in this special regime for ninety days, during the period to be regularised, in any of the cases mentioned above.
+On the basis of the monthly average of these annual net returns, the contribution basis is selected to determine payment to be made.
+Each year,
+the
+General State Budget Act shall establish a general table and a reduced table of contribution bases which shall be divided into consecutive brackets of net monthly income returns to which, for each bracket, maximum and minimum monthly contribution bases shall be assigned
+. The following table shows these new income brackets and their corresponding contribution bases for the next three years:
+Table of returns and contribution bases.
+Reduced table
+Net returns brackets
 2024
-Tramos base de cotización
-Base mínima
+Contribution basis brackets
+Minimum base
 —
-Base máxima
-Euros/mes
+Maximum base
+Euros/month
 2025
-Tramos base de cotización
-Base mínima
+Contribution basis brackets
+Minimum base
 —
-Base máxima
-Euros/mes
+Maximum base
+Euros/month
 2026
-Tramos base de cotización
-Base mínima
+Contribution basis brackets
+Minimum base
 —
-Base máxima
-Euros/mes
+Maximum base
+Euros/month
 1
 <= 670 €
-735,29
+735.29
 —
-816,98
-653,59
+816.98.
+653.59
 —
-718,94
-653,59
+718.94.
+653.59
 —
-718,94
+718.94.
 2
-> 670 y <= 900 €
+> 670 and <= 900 €
 816,99
 —
 900
 718.95
 —
-900
+900.
 718.95
 —
-900
+900.
 3
-> 900 y <1.166,70 €
-872,55
+> 900 and <1,166.70 €
+872.55
 —
-1.166,70
-849,67 — 1.166,70
-Tabla de rendimientos y bases de cotización.
-Tabla general
-Tramos de rendimientos netos
+1,166.70.
+849.67 — 1,166.70
+Table of returns and contribution bases.
+General table
+Net returns brackets
 2024
-Tramos base de cotización
-Base mínima
+Contribution basis brackets
+Minimum base
 —
-Base máxima
-Euros/mes
+Maximum base
+Euros/month
 2025
-Tramos base de cotización
-Base mínima
+Contribution basis brackets
+Minimum base
 —
-Base máxima
-Euros/mes
+Maximum base
+Euros/month
 2026
-Tramos base de cotización
-Base mínima
+Contribution basis brackets
+Minimum base
 —
-Base máxima
-Euros/mes
+Maximum base
+Euros/month
 1
->= 1.166,7 y <= 1.300 €
-950,98
+>= 1,166,7 and <= 1,300 €
+950.98
 —
-1.300
-950,98
+1,300.
+950.98
 —
-1.300
-950,98
+1,300.
+950.98
 —
-1.300
+1,300.
 2
-> 1.300 y <= 1.500 €
-960,78
+> 1,300 and <= 1,500 €
+960.78
 —
-1.500
-960,78
+1,500.
+960.78
 —
-1.500
-960,78
+1,500.
+960.78
 —
-1.500
+1,500.
 3
-> 1.500 y <= 1.700 €
-960,78
+> 1,500 and <= 1,700 €
+960.78
 —
-1.700
-960,78
+1,700.
+960.78
 —
-1.700
-960,78
+1,700.
+960.78
 —
-1.700
+1,700.
 4
-> 1.700 y <= 1.850 €
-1.045,75
+> 1,700 and <= 1,850 €
+1,045.75
 —
-1.850
-1.143,79
+1,850.
+1,143.79
 —
-1.850
-1.143,79
+1,850.
+1,143.79
 —
-1.850
+1,850.
 5
-> 1.850 y <= 2.030 €
-1.062,09
+> 1,850 and <= 2,030 €
+1,062.09
 —
-2.030
-1.209,15
+2,030.
+1,209.15
 —
-2.030
-1.209,15
+2,030.
+1,209.15
 —
-2.030
+2,030.
 6
-> 2.030 y <= 2.330 €
-1.078,43
+> 2,030 and <= 2,330 €
+1,078.43
 —
-2.330
-1.274,51
+2,330.
+1,274.51
 —
-2.330
-1.274,51
+2,330.
+1,274.51
 —
-2.330
+2,330.
 7
-> 2.330 y <= 2.760 €
-1.111,11
+> 2,330 and <= 2,760 €
+1,111.11
 —
-2.760
-1.356,21 — 2.760
+2,760.
+1,356.21 — 2,760
 8
-> 2.760 y <= 3.190 €
-1.176,47
+> 2,760 and <= 3,190 €
+1,176.47
 —
-3.190
-1.437,91
+3,190.
+1,437.91
 —
-3.190
-1.437,91
+3,190.
+1,437.91
 —
-3.190
+3,190.
 9
-> 3.190 y <= 3.620 €
-1.241,83
+> 3,190 and <= 3,620 €
+1,241.83
 —
-3.620
-1.519,61
+3,620.
+1,519.61
 —
-3.620
-1.519,61
+3,620.
+1,519.61
 —
-3.620
+3,620.
 10
-> 3.620 y <= 4.050 €
-1.307,19
+> 3,620 and <= 4,050 €
+1,307.19
 —
-4.050
-1.601,31
+4,050
+1,601.31
 —
-4.050
-1.601,31
+4,050
+1,601.31
 —
-4.050
+4,050
 11
-> 4.050 y <= 6.000 €
-1.454,25
+> 4,050 and <= 6,000 €
+1,454.25
 —
-4.720,50
-1.732,03
+4,720.50
+1,732.03
 —
-4.909,50
-1.732,03
+4,909.50
+1,732.03
 —
-5.101,20
+5,101.20
 12
-> 6.000 €
-1.732,03
+> 6,000 €
+1,732.03
 —
-4.720,50
-1.928,10
+4,720.50
+1,928.10
 —
-4.909,50
-1.928,10
+4,909.50
+1,928.10
 —
-5.101,20
-A partir del 1 de enero de 2023 los trabajadores autónomos podrán declarar sus rendimientos previstos a través de los servicios que se encontrarán disponibles en
+5,101.20
+From 1 January 2023, self-employed workers will be able to declare their expected income through the services that will be available on
 Importass
-, el portal de la Tesorería General de la Seguridad Social para servicios y trámites online.
-Para las personas trabajadoras autónomas que se den de alta a partir de esta fecha, se solicitarán esa información en el proceso de alta que se realice a través de Importass.
-En el caso de que la persona trabajadora autónoma ya estuviera dada de alta, podrá modificar su base de cotización para ajustarla a la previsión sobre el promedio mensual de sus rendimientos netos anuales a través del servicio
-Base de cotización y rendimientos
+, the Social Security General Treasury's portal for online services and procedures.
+For self-employed workers who register after this date, this information will be requested in the registration process carried out through Importass.
+If the self-employed worker is already registered, they can modify their contribution basis to adjust it to the forecast on the monthly average of their annual net returns through the service
+Contribution basis and returns
 .
-Las personas trabajadoras por cuenta propia que a 31/12/2022 vinieran cotizando por una base de cotización superior a la que les correspondería en razón de sus rendimientos estimados podrán mantener en 2026 dicha base de cotización, aunque sus rendimientos determinen la aplicación de una base de cotización inferior.
-La base de cotización de las personas trabajadoras incluidas en el Régimen Especial de los Trabajadores por Cuenta Propia o Autónomos y/o en el Régimen Especial de los Trabajadores del Mar que, a 1 de enero de 2026, viniesen cotizando por la base máxima del tramo 11 y 12 de la tabla general para el año 2025 equivalente a 4.909,50 euros, la posibilidad de elegir, con efectos 1 de enero 2026 , cualquier base de cotización que se encuentre comprendida entre la base por la que vienen cotizando (4.909,50 euros) y la base máxima del tramo 11 y 12 de la tabla general que, para el año 2026 , establece Real Decreto-ley 3/2026, de 3 de febrero, para la revalorización de las pensiones públicas y otras medidas urgentes en materia de Seguridad Social (5.101,20 euros).
-En Importass se encuentra disponible un
+Self-employed workers who on 31/12/2022 were paying contributions on a higher contribution basis than that which would correspond to them in view of their estimated income, may maintain this contribution base in 2026, even if their returns determine the application of a lower contribution basis.
+The contribution basis for workers included in the Special Scheme for Self-Employed or Self-Employed Workers and/or in the Special Scheme for Seafarers who, on 1 January 2026, were paying contributions at the maximum basis of the 11th and 12th sections of the general table for 2025, equivalent to 4,909.50 euros, the possibility of choosing, with effect from 1 January 2026, any contribution basis between the basis at which they are paying contributions (4,909.50 euros) and the maximum base of the 11th and 12th sections of the general table which, for 2026, establishes Royal Decree-Law 3/2026 of 3 February on the revaluation of public pensions and other urgent measures in the field of Social Security (5,101.20 euros).
+A
 simulador
-para realizar el cálculo de la cuota en función de los rendimientos previstos.
-Las cantidades a ingresar a la Seguridad Social, llamadas cuotas, se calculan aplicando el tipo a la base de cotización.
-Posibilidad de cambiar la base de cotización si varían los rendimientos
-Si a lo largo del año 2026 se prevé una variación de los rendimientos netos, será posible seleccionar cada dos meses una nueva base de cotización y, por tanto, una nueva cuota adaptada a los mismos con un
-máximo de seis cambios al año
-. Esta modificación será efectiva en las siguientes fechas:
-1 de marzo de 2026, si la solicitud se formula entre el 1 de enero y el último día natural del mes de febrero.
-1 de mayo de 2026, si la solicitud se formula entre el 1 de marzo y el 30 de abril.
-1 de julio de 2026, si la solicitud se formula entre el 1 de mayo y el 30 de junio.
-1 de septiembre de 2026, si la solicitud se formula entre el 1 de julio y el 31 de agosto.
-1 de noviembre de 2026, si la solicitud se formula entre el 1 de septiembre y el 31 de octubre.
-1 de enero del año 2027, si la solicitud se formula entre el 1 de noviembre y el 31 de diciembre.
-Tarifa plana para nuevos autónomos
-Durante el periodo 2023-2025, las personas que causen alta inicial en el Régimen de autónomos
-podrán solicitar la aplicación de una cuota reducida (tarifa plana) de 80 euros mensuales durante los primeros 12 meses de actividad. La solicitud se realizará en el momento de tramitar el alta.
-Podrán beneficiarse de estas condiciones las personas autónomas que no hayan estado dadas de alta en los dos años inmediatamente anteriores a la fecha de efecto de la nueva alta, o bien tres años, en caso de haber disfrutado previamente de esta deducción.
-Transcurrido esos doce primeros meses, podrá también aplicarse una cuota reducida durante los siguientes doce meses, a aquellos trabajadores por cuenta propia que prevean que sus rendimientos económicos netos anuales, vayan a ser inferiores al salario mínimo interprofesional anual que corresponda a ese período y así lo soliciten en el servicio que se habilitará en Importass.
-Además, las personas autónomas con una discapacidad igual o superior al 33 por ciento, víctima de violencia de género o víctima de terrorismo, podrán solicitar la aplicación, en el momento del alta, de una cuota reducida de 80 euros durante los primeros 24 meses.
-Asimismo, finalizado este período, si su
-rendimiento neto previsto
-fuese
-inferior
-al Salario Mínimo Interprofesional, podrán solicitar, a través del servicio que se habilitará en Importass, la aplicación de esta cuota reducida durante los siguientes 36 meses, por importe de 160 euros.
-Todas las solicitudes de ampliación deberán acompañarse de una declaración relativa a que los rendimientos netos que se prevén obtener van a ser inferiores al salario mínimo profesional vigente.
-Las reducciones en la cotización previstas en los párrafos anteriores no resultarán aplicables a los familiares de trabajadores autónomos por consanguinidad o afinidad hasta el segundo grado inclusive y, en su caso, por adopción, que se incorporen al Régimen Especial de la Seguridad Social de los Trabajadores por Cuenta Propia o Autónomos.
-Los trabajadores por cuenta propia que disfruten de estos beneficios podrán renunciar en cualquier momento expresamente a su aplicación con efectos a partir del día primero del mes siguiente al de la comunicación de la renuncia correspondiente. Esta solicitud también se podrá realizar a través del servicio que se habilitará en Importass.
-Los trabajadores autónomos que a 31 de diciembre de 2022 fueran beneficiarios de la antigua tarifa plana, continuarán disfrutando de la misma, hasta que se agote el periodo máximo establecido, en las mismas condiciones.
-Prórroga Tarifa Plana
-Para aquellas personas trabajadoras autónomas que, en el año objeto de regularización, hubieran solicitado la prórroga del segundo periodo de tarifa plana y se constate, según la información remitida por las Administraciones Tributarias, que han obtenido unos rendimientos económicos netos iguales o superiores al salario mínimo interprofesional, se les reclamarán las cuotas que durante dicho año no se ingresaron por aplicación del beneficio. Asimismo, el periodo de prórroga tendrá la consideración de periodo regularizable, procediendo, en su caso, el recálculo de la base de cotización provisional, así como de la cuota. La pérdida de la tarifa plana solo afecta al periodo del año objeto de regularización, de modo que, si el segundo periodo abarca parte del año siguiente, la comprobación del cumplimiento del requisito del salario mínimo interprofesional (SMI) se llevará a cabo en ese ejercicio posterior.
-Novedades en los beneficios aplicables a la cotización para autónomos
-Bonificación en la cotización para autónomos por cuidado de menor afectado por una enfermedad grave
-Las personas autónomas beneficiarias de la prestación para el cuidado de menores afectados cáncer u otra enfermedad grave tendrán derecho, durante el periodo en el que perciban dicha prestación, a una bonificación del 75 por ciento de la cuota por contingencias comunes, resultante de aplicar a la base media de los doce meses anteriores a la fecha en que se inicie esta bonificación, el tipo de cotización para contingencias comunes, excluido el correspondiente a IT derivada de contingencias comunes.
-Si el trabajador lleva menos de doce meses dado de alta continuada en el Régimen de autónomos, para el cálculo de la base media de cotización se tendrá en cuenta la última fecha de alta, cuyo resultado se obtiene dividiendo la suma de las bases de cotización entre el número de días en los que ha estado dado de alta de manera continuada, y la cuantía obtenida se multiplica por treinta.
-Bonificación a trabajadoras autónomas por reincorporación a su actividad
-Las trabajadoras autónomas que cesen su actividad por nacimiento de hijo/a, adopción, guarda con fines de adopción, acogimiento y tutela y quieran volver a realizar una actividad por cuenta propia dentro de los dos años siguientes a la fecha del cese, tendrán derecho a una bonificación, durante los 24 meses inmediatamente siguientes a la fecha de su reincorporación al trabajo, del 80 por ciento de la cuota por contingencias comunes, resultante de aplicar a la base media de los doce meses anteriores a la fecha en que cesaron su actividad, el tipo de cotización para contingencias comunes, excluido el correspondiente a IT derivada de contingencias comunes.
-Más información: Guía de trabajo autónomo, folleto informativo y simulador de cuotas
-Para obtener más información
-sobre el sistema de cotización consulte la
-Guía práctica de trabajo autónomo
+is available on Importass to calculate the payment according to the expected returns.
+The amounts to be paid to Social Security, called payments, are calculated applying the rate to the contribution basis.
+Possibility to change the contribution basis if income changes
+If a change in net income is expected in the course of 2026, it will be possible to select a new contribution basis every two months and thus a new payment rate adapted to it, with a
+maximum of six changes per year
+. This modification will be effective on the following dates:
+1 March 2026, if the application is made between 1 January and the last calendar day of February.
+1 May 2026, if the application is made between 1 March and 30 April.
+1 July 2026, if the application is made between 1 May and 30 June.
+1 September 2026, if the application is made between 1 July and 31 August.
+1 November 2026, if the application is made between 1 September and 31 October.
+1 January 2027, if the application is made between 1 November and 31 December.
+Flat rate for new self-employed workers
+During the period 2023-2025, persons who initially register in the self-employed workers regime
+may request the application of a reduced quota (flat rate) of 80 euros per month for the first 12 months of activity. The application shall be made at the time of registration.
+Self-employed workers who have not been registered in the two years immediately prior to the effective date of the new registration, or three years if they have previously benefited from this deduction, may benefit from this deduction.
+Once these first twelve months have elapsed, a reduced payment may also be applied for the following twelve months to those self-employed workers who foresee that their net annual returns will be less than the annual minimum professional wage corresponding to that period and who so request at the service to be set up at Importass.
+In addition, self-employed persons with a disability equal to or greater than 33 per cent, victims of sex-based violence or victims of terrorism, may request the application, at the time of registration, of a reduced quota of 80 euros for the first 24 months.
+Likewise, at the end of this period, if their expected
+net profit
+is
+less
+than the Minimum Professional Wage, they may request, through the service that will be set up in Importass, the application of this reduced tax for the following 36 months, for an amount of 160 euros.
+All applications for extension must be accompanied by a declaration that the expected net returns will be less than the current minimum wage.
+The reductions in contributions provided for in the preceding paragraphs shall not be applicable to family members of self-employed workers by blood or marriage up to the second degree inclusive and, where applicable, by adoption, who join the Special Social Security Scheme for Self-Employed Workers or Freelancers.
+Self-employed workers enjoying these benefits may at any time expressly renounce their application with effect from the first day of the month following the month in which the corresponding renunciation is communicated. This application can also be made through the service that will be enabled in Importass.
+Self-employed workers who, on 31 December 2022, were beneficiaries of the former flat rate, will continue to enjoy it until the maximum period established has expired, under the same conditions.
+Flat Rate Extension
+For those self-employed workers who, in the year subject to regularisation, have applied for the extension of the second flat rate period and it is established, according to the information sent by the Tax Authorities, that they have obtained net income equal to or higher than the minimum professional wage, the contributions that were not paid during that year due to the application of the benefit will be reclaimed from them. Likewise, the extension period shall be considered as a regularisable period, and the provisional contribution basis and the contribution shall be recalculated where appropriate. The loss of the flat rate only affects the period of the year subject to regularisation, so that if the second period covers part of the following year, the verification of compliance with the minimum professional wage (SMI) requirement will be carried out in that subsequent year.
+New benefits applicable to self-employed workers' contributions
+Contribution Bonuses for self-employed workers caring for a minor affected by a serious illness
+Self-employed beneficiaries of the benefit for the care of minors affected by cancer or another serious illness will be entitled, during the period in which they receive this benefit, to a rebate of 75% of the payment for common contingencies, resulting from applying to the average base of the twelve months prior to the date on which this bonus begins, the type of contribution for common contingencies, excluding that corresponding to TI derived from common contingencies.
+If the worker has been continuously registered in the self-employed workers regime for less than twelve months, the average contribution basis will be calculated taking into account the last date of registration, the result of which is obtained by dividing the sum of the contribution bases by the number of days in which the worker has been continuously registered, and the amount obtained is multiplied by thirty.
+Allowance for female self-employed workers for returning to their activity
+Female self-employed workers who cease their activity due to the birth of a child, adoption, guardianship for the purpose of adoption, foster care and guardianship and wish to return to self-employment within two years of the date of cessation, will be entitled to a rebate, during the 24 months immediately following the date of their return to work, of 80% of the payment for common contingencies, resulting from applying to the average base of the twelve months prior to the date on which they ceased their activity, the type of contribution for common contingencies, excluding that corresponding to TI derived from common contingencies.
+Further information: Self-employment guide, information leaflet and fee simulator
+For more information
+on the contribution system, see the
+Practical Guide to Self-Employment
 .
-Puede acceder a este
-simulador para calcular la cuota correspondiente
-en base a los rendimientos netos previstos. Se trata de un simulador disponible en el área pública, en el que se podrá simular la cuota que corresponde abonar con los rendimientos netos que la persona autónoma estime obtener a lo largo del año.
-En este
-folleto informativo
-se recogen brevemente las principales claves del nuevo sistema de cotización para autónomos.
+You can use this
+simulator to calculate the corresponding contribution
+on the basis of the expected net income. This is a simulator available in the public area, in which it is possible to simulate the payment to be paid with the net returns that the self-employed worker estimates to obtain during the year.
+This brochure
+information leaflet
+briefly outlines the main features of the new contribution system for self-employed workers.
