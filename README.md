@@ -13,7 +13,7 @@ Run locally: `pip install mkdocs-material && mkdocs serve`
 
 A GitHub Action checks every link daily and opens an issue if one breaks.
 
-Five official sites block automated checkers, so they are excluded from the daily check. Open them by hand once a month:
+These sites block automated checkers, so they are excluded from the daily check. Open them by hand once a month. All www.inclusion.gob.es links (Ministry of Inclusion information sheets, used on the Visas and Renewals guides) are excluded too: spot-check those pages monthly as well.
 
 - https://bcnroc.ajuntament.barcelona.cat/items/7cd43263-9d0c-4c16-8400-e36201cbb86d (regularisation guide, applicants)
 - https://bcnroc.ajuntament.barcelona.cat/items/10db147c-e0aa-4f78-a28f-77baffe90751 (regularisation guide, employers)
