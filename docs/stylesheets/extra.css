@@ -95,3 +95,13 @@
 /* Home quick tools line */
 .md-typeset .abcn-quick{font-size:.8rem;margin:.9rem 0 0;color:var(--md-default-fg-color--light)}
 .md-typeset .abcn-quick a{font-weight:600}
+
+/* Compare permits table and founder-permit table: readable columns; scroll sideways on phones */
+#compare-permits ~ .md-typeset__scrollwrap table,
+#compara-las-autorizaciones ~ .md-typeset__scrollwrap table{min-width:36rem}
+#compare-permits ~ .md-typeset__scrollwrap td:first-child,
+#compara-las-autorizaciones ~ .md-typeset__scrollwrap td:first-child{font-weight:600;min-width:8.5rem}
+[id="4-arriving-from-outside-the-eu-to-start-a-business"] ~ .md-typeset__scrollwrap table,
+[id="4-si-vienes-de-fuera-de-la-ue-para-montar-un-negocio"] ~ .md-typeset__scrollwrap table{min-width:34rem}
+.md-typeset .abcn-swipe{display:none;font-size:.7rem;color:var(--md-default-fg-color--light)}
+@media (max-width:44em){.md-typeset .abcn-swipe{display:inline}}

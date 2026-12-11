@@ -26,22 +26,33 @@ La lista oficial de Barcelona explica cada tipo: [trámites para ciudadanos de f
 
 ## Compara las autorizaciones
 
-Las principales opciones, una al lado de otra. Pulsa el nombre de cada autorización para ver su hoja informativa oficial.
+Las principales opciones, una al lado de otra. Pulsa el nombre de cada autorización para ver su hoja informativa oficial. <span class="abcn-swipe">En el móvil, desliza la tabla hacia los lados para ver todas las columnas.</span>
 
-| Autorización | Primera autorización | Dónde se pide | Renovación | ¿Puedes trabajar? | ¿Puede venir tu familia? |
+| Autorización | Primera | Se pide desde | Renovación | ¿Trabajar? | ¿Familia? |
 |---|---|---|---|---|---|
-| [No lucrativa (medios propios)](https://www.inclusion.gob.es/web/migraciones/w/autorizacion-inicial-de-residencia-temporal-no-lucrativa) | 1 año | Consulado de España en el extranjero | 2 años | No | Sí |
-| [Estudiante (estudios superiores)](https://www.inclusion.gob.es/es/web/migraciones/w/estancia-por-estudios) | La duración de tus estudios | Consulado, o desde España si estás aquí de forma regular | Prórroga curso a curso | Sí, hasta 30 horas semanales | Sí (no pueden trabajar) |
-| [Búsqueda de empleo tras los estudios](https://www.inclusion.gob.es/web/migraciones/w/20.-autorizacion-de-residencia-para-busqueda-de-empleo-o-inicio-de-proyecto-empresarial) | 24 meses, sin prórroga | Desde España, en los 60 días antes de que acabe tu autorización de estudios | No: pasas a una autorización de trabajo | No | Sí, si ya estaban contigo |
-| [Cuenta ajena (oferta de trabajo)](https://www.inclusion.gob.es/web/migraciones/w/autorizacion-inicial-de-residencia-temporal-y-trabajo-por-cuenta-ajena-hi-16-) | 1 año | Tu empleador la pide en España y luego recoges el visado en el consulado | 4 años | Sí | Más adelante, por reagrupación familiar |
-| [Cuenta propia](https://www.inclusion.gob.es/web/migraciones/w/autorizacion-inicial-de-residencia-temporal-y-trabajo-por-cuenta-propia) | 1 año, en una comunidad autónoma y un sector | Consulado de España en el extranjero | 4 años | Sí | Más adelante, por reagrupación familiar |
-| [Nómada digital](https://barcelona.cat/internationalwelcome/en/residency-digital-nomads-visa-and-permit) | Visado: 1 año (consulado). Autorización: hasta 3 años (en línea, desde España) | Consulado, o en línea en la UGE si estás aquí de forma regular | 2 años | Sí, en remoto para empresas de fuera de España (autónomos: hasta un 20 % de clientes españoles) | Sí |
-| [Profesional altamente cualificado](https://www.inclusion.gob.es/web/migraciones/w/67.-renovacion-de-la-autorizacion-de-residencia-temporal-y-trabajo-de-profesionales-altamente-cualificados) | La duración del contrato, hasta 3 años | En línea en la UGE desde España, o visado en el consulado | Sí | Sí | Sí |
-| [Investigación](https://www.inclusion.gob.es/web/migraciones/w/68.-autorizacion-de-residencia-temporal-y-trabajo-para-investigacion) | La duración del contrato, hasta 3 años | El centro de investigación la pide en la UGE; visado en el consulado si estás fuera | 2 años | Sí, en investigación | Sí |
-| [Emprendedor](https://www.inclusion.gob.es/web/unidadgrandesempresas/emprendedores) | 3 años | Informe favorable de ENISA y después la UGE; desde España o en el consulado | Sí | Sí | Sí |
-| [Familiar de una persona española](https://www.inclusion.gob.es/web/migraciones/w/18.-autorizacion-de-residencia-temporal-de-familiares-de-personas-con-nacionalidad-espanola) | 5 años | Extranjería en España, o el consulado si estás fuera | Sí | Sí, cualquier trabajo | No aplica |
-| [Reagrupación familiar (familiar de un residente de fuera de la UE)](https://inclusion.gob.es/web/migraciones/w/autorizacion-de-residencia-temporal-por-reagrupacion-familiar) | Ligada a la autorización de tu familiar | Tu familiar la pide en España tras 1 año aquí; tú recoges el visado en el consulado | Sigue la autorización de tu familiar | Consulta la hoja informativa | No aplica |
-| [Familiar de un ciudadano de la UE](https://www.barcelona.cat/internationalwelcome/en/residence-card-family-members-eu-nationals) | 5 años | Extranjería en España | Tarjeta permanente a los 5 años | Sí | No aplica |
+| [No lucrativa (medios propios)](https://www.inclusion.gob.es/web/migraciones/w/autorizacion-inicial-de-residencia-temporal-no-lucrativa) | 1 año | Consulado | 2 años | No | Sí |
+| [Estudiante (estudios superiores)](https://www.inclusion.gob.es/es/web/migraciones/w/estancia-por-estudios) | Duración de los estudios | Consulado o España¹ | Anual | Hasta 30 h/sem. | Sí |
+| [Búsqueda de empleo tras los estudios](https://www.inclusion.gob.es/web/migraciones/w/20.-autorizacion-de-residencia-para-busqueda-de-empleo-o-inicio-de-proyecto-empresarial) | 24 meses | España | No² | No | Sí |
+| [Cuenta ajena (oferta de trabajo)](https://www.inclusion.gob.es/web/migraciones/w/autorizacion-inicial-de-residencia-temporal-y-trabajo-por-cuenta-ajena-hi-16-) | 1 año | Empleador, en España³ | 4 años | Sí | Después⁴ |
+| [Cuenta propia](https://www.inclusion.gob.es/web/migraciones/w/autorizacion-inicial-de-residencia-temporal-y-trabajo-por-cuenta-propia) | 1 año⁵ | Consulado | 4 años | Sí | Después⁴ |
+| [Nómada digital](https://barcelona.cat/internationalwelcome/en/residency-digital-nomads-visa-and-permit) | 1–3 años⁶ | Consulado o UGE¹ | 2 años | Sí⁷ | Sí |
+| [Profesional altamente cualificado](https://www.inclusion.gob.es/web/migraciones/w/67.-renovacion-de-la-autorizacion-de-residencia-temporal-y-trabajo-de-profesionales-altamente-cualificados) | Hasta 3 años | UGE o consulado | Sí | Sí | Sí |
+| [Investigación](https://www.inclusion.gob.es/web/migraciones/w/68.-autorizacion-de-residencia-temporal-y-trabajo-para-investigacion) | Hasta 3 años | UGE (el centro) | 2 años | Sí | Sí |
+| [Emprendedor](https://www.inclusion.gob.es/web/unidadgrandesempresas/emprendedores) | 3 años | ENISA + UGE | Sí | Sí | Sí |
+| [Familiar de una persona española](https://www.inclusion.gob.es/web/migraciones/w/18.-autorizacion-de-residencia-temporal-de-familiares-de-personas-con-nacionalidad-espanola) | 5 años | España o consulado | Sí | Sí | – |
+| [Reagrupación familiar](https://inclusion.gob.es/web/migraciones/w/autorizacion-de-residencia-temporal-por-reagrupacion-familiar) | Ligada al familiar⁸ | Familiar, en España³ | Con el familiar | Ver hoja | – |
+| [Familiar de un ciudadano de la UE](https://www.barcelona.cat/internationalwelcome/en/residence-card-family-members-eu-nationals) | 5 años | España | Permanente a los 5 años | Sí | – |
+
+<small>
+¹ Desde España solo si ya estás aquí de forma regular. **UGE** = Unidad de Grandes Empresas, la unidad que tramita estas autorizaciones en línea, normalmente en unos 20 días hábiles.<br>
+² No se renueva: pasas a una autorización de trabajo. Pídela en los 60 días antes de que acabe tu autorización de estudios.<br>
+³ La solicitud se presenta en España y después recoges el visado en el consulado.<br>
+⁴ Por reagrupación familiar, cuando lleves un año aquí.<br>
+⁵ Al principio, limitada a una comunidad autónoma y un sector.<br>
+⁶ Visado del consulado: 1 año. Autorización pedida desde España: hasta 3 años.<br>
+⁷ En remoto para empresas de fuera de España. Los autónomos pueden tener hasta un 20 % de clientes españoles.<br>
+⁸ Tu familiar debe llevar 1 año aquí; tu autorización sigue la suya.
+</small>
 
 !!! info "Qué cambió en 2025"
     El nuevo Reglamento de Extranjería entró en vigor el **20 de mayo de 2025**. La mayoría de autorizaciones iniciales duran ahora **1 año** y las renovaciones **4 años**, y la mayoría permiten trabajar desde el principio. Las que tramita la UGE (Unidad de Grandes Empresas, para profesionales altamente cualificados, investigadores, emprendedores y nómadas digitales) siguen sus propias reglas y suelen resolverse en unos 20 días hábiles. Las guías escritas antes de mediados de 2025 pueden estar desactualizadas.

@@ -26,22 +26,33 @@ Barcelona's official list explains each type: [non-EU procedures](https://www.ba
 
 ## Compare permits
 
-The main options side by side. Click a permit's name for its official information sheet.
+The main options side by side. Click a permit's name for its official information sheet. <span class="abcn-swipe">On a phone, swipe the table sideways to see all columns.</span>
 
-| Permit | First permit lasts | Where you apply | Renewal | Can you work? | Can family come? |
+| Permit | First permit | Apply from | Renewal | Work? | Family? |
 |---|---|---|---|---|---|
-| [Non-lucrative (own means)](https://www.inclusion.gob.es/web/migraciones/w/autorizacion-inicial-de-residencia-temporal-no-lucrativa) | 1 year | Spanish consulate abroad | 2 years | No | Yes |
-| [Student (higher education)](https://www.inclusion.gob.es/es/web/migraciones/w/estancia-por-estudios) | Length of your studies | Consulate, or from Spain if you are here legally | Extended course by course | Yes, up to 30 hours a week | Yes (they can't work) |
-| [Job search after your studies](https://www.inclusion.gob.es/web/migraciones/w/20.-autorizacion-de-residencia-para-busqueda-de-empleo-o-inicio-de-proyecto-empresarial) | 24 months, can't be extended | From Spain, in the 60 days before your student permit ends | No: move to a work permit | No | Yes, if they were already with you |
-| [Employee (job offer)](https://www.inclusion.gob.es/web/migraciones/w/autorizacion-inicial-de-residencia-temporal-y-trabajo-por-cuenta-ajena-hi-16-) | 1 year | Your employer applies in Spain, then you get a visa at the consulate | 4 years | Yes | Later, through family reunification |
-| [Self-employed](https://www.inclusion.gob.es/web/migraciones/w/autorizacion-inicial-de-residencia-temporal-y-trabajo-por-cuenta-propia) | 1 year, in one region and one sector | Spanish consulate abroad | 4 years | Yes | Later, through family reunification |
-| [Digital nomad](https://barcelona.cat/internationalwelcome/en/residency-digital-nomads-visa-and-permit) | Visa: 1 year (consulate). Permit: up to 3 years (online, from Spain) | Consulate, or online through the UGE if you are here legally | 2 years | Yes, remotely for companies outside Spain (freelancers: up to 20% Spanish clients) | Yes |
-| [Highly qualified professional](https://www.inclusion.gob.es/web/migraciones/w/67.-renovacion-de-la-autorizacion-de-residencia-temporal-y-trabajo-de-profesionales-altamente-cualificados) | Length of the contract, up to 3 years | Online through the UGE from Spain, or a visa at the consulate | Yes | Yes | Yes |
-| [Researcher](https://www.inclusion.gob.es/web/migraciones/w/68.-autorizacion-de-residencia-temporal-y-trabajo-para-investigacion) | Length of the contract, up to 3 years | The research centre applies through the UGE; visa at the consulate if you are abroad | 2 years | Yes, in research | Yes |
-| [Entrepreneur](https://www.inclusion.gob.es/web/unidadgrandesempresas/emprendedores) | 3 years | Favourable report from ENISA, then the UGE; from Spain or the consulate | Yes | Yes | Yes |
-| [Family of a Spanish citizen](https://www.inclusion.gob.es/web/migraciones/w/18.-autorizacion-de-residencia-temporal-de-familiares-de-personas-con-nacionalidad-espanola) | 5 years | Extranjería in Spain, or the consulate if you are abroad | Yes | Yes, any job | n/a |
-| [Family reunification (family of a non-EU resident)](https://inclusion.gob.es/web/migraciones/w/autorizacion-de-residencia-temporal-por-reagrupacion-familiar) | Linked to your family member's permit | Your family member applies in Spain after 1 year here; you get a visa at the consulate | Follows your family member's permit | See the information sheet | n/a |
-| [Family of an EU citizen](https://www.barcelona.cat/internationalwelcome/en/residence-card-family-members-eu-nationals) | 5 years | Extranjería in Spain | Permanent card after 5 years | Yes | n/a |
+| [Non-lucrative (own means)](https://www.inclusion.gob.es/web/migraciones/w/autorizacion-inicial-de-residencia-temporal-no-lucrativa) | 1 year | Consulate | 2 years | No | Yes |
+| [Student (higher education)](https://www.inclusion.gob.es/es/web/migraciones/w/estancia-por-estudios) | Length of studies | Consulate or Spain¹ | Yearly | Up to 30 h/week | Yes |
+| [Job search after studies](https://www.inclusion.gob.es/web/migraciones/w/20.-autorizacion-de-residencia-para-busqueda-de-empleo-o-inicio-de-proyecto-empresarial) | 24 months | Spain | No² | No | Yes |
+| [Employee (job offer)](https://www.inclusion.gob.es/web/migraciones/w/autorizacion-inicial-de-residencia-temporal-y-trabajo-por-cuenta-ajena-hi-16-) | 1 year | Employer, in Spain³ | 4 years | Yes | Later⁴ |
+| [Self-employed](https://www.inclusion.gob.es/web/migraciones/w/autorizacion-inicial-de-residencia-temporal-y-trabajo-por-cuenta-propia) | 1 year⁵ | Consulate | 4 years | Yes | Later⁴ |
+| [Digital nomad](https://barcelona.cat/internationalwelcome/en/residency-digital-nomads-visa-and-permit) | 1–3 years⁶ | Consulate or UGE¹ | 2 years | Yes⁷ | Yes |
+| [Highly qualified professional](https://www.inclusion.gob.es/web/migraciones/w/67.-renovacion-de-la-autorizacion-de-residencia-temporal-y-trabajo-de-profesionales-altamente-cualificados) | Up to 3 years | UGE or consulate | Yes | Yes | Yes |
+| [Researcher](https://www.inclusion.gob.es/web/migraciones/w/68.-autorizacion-de-residencia-temporal-y-trabajo-para-investigacion) | Up to 3 years | UGE (by employer) | 2 years | Yes | Yes |
+| [Entrepreneur](https://www.inclusion.gob.es/web/unidadgrandesempresas/emprendedores) | 3 years | ENISA + UGE | Yes | Yes | Yes |
+| [Family of a Spanish citizen](https://www.inclusion.gob.es/web/migraciones/w/18.-autorizacion-de-residencia-temporal-de-familiares-de-personas-con-nacionalidad-espanola) | 5 years | Spain or consulate | Yes | Yes | – |
+| [Family reunification](https://inclusion.gob.es/web/migraciones/w/autorizacion-de-residencia-temporal-por-reagrupacion-familiar) | Linked to sponsor⁸ | Sponsor, in Spain³ | With sponsor | See sheet | – |
+| [Family of an EU citizen](https://www.barcelona.cat/internationalwelcome/en/residence-card-family-members-eu-nationals) | 5 years | Spain | Permanent at 5 yrs | Yes | – |
+
+<small>
+¹ From Spain only if you are already here legally. **UGE** = Unidad de Grandes Empresas, the government unit that handles these permits online, usually in about 20 working days.<br>
+² Not renewable: you move to a work permit. Apply in the 60 days before your student permit ends.<br>
+³ The application is made in Spain; you then collect a visa at the Spanish consulate.<br>
+⁴ Through family reunification, once you have lived here a year.<br>
+⁵ Limited to one region and one sector at first.<br>
+⁶ Visa from a consulate: 1 year. Permit applied for from Spain: up to 3 years.<br>
+⁷ Working remotely for companies outside Spain. Freelancers can have up to 20% Spanish clients.<br>
+⁸ Your family member must have lived here 1 year; your permit follows theirs.
+</small>
 
 !!! info "What changed in 2025"
     Spain's new immigration regulation came into force on **20 May 2025**. Most first permits now last **1 year** and renewals **4 years**, and most let you work from the start. Permits handled by the UGE (Unidad de Grandes Empresas, for highly qualified professionals, researchers, entrepreneurs and digital nomads) follow their own rules and are usually decided in about 20 working days. Guides written before mid-2025 may be out of date.
