@@ -1,0 +1,11 @@
+Información sobre el estado de expediente / solicitud de extranjería
+Volver
+Entrada con Cl@ve
+Si dispone de algún mecanismo de identificación de Cl@ve puede consultar el estado del expediente / solicitud mediante este metodo de autenticación
+Entrada con Formulario
+Rellene un formulario para verificar la identidad y localizar el expediente / solicitud para poder consultar el estado.
+ENTRAR CL@VE
+ENTRAR FORMULARIO
+De acuerdo con la normativa en vigor
+los Certificados electrónicos de Persona Jurídica no son aptos
+para su utilización cuando se actúa en representación de terceras personas, por lo que no serán admisibles para su utilización en este trámite. (Ley 59/2003, de 19 de diciembre y Ley 39/2015, de 1 de octubre).
