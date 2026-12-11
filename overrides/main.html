@@ -20,6 +20,37 @@
   <meta name="twitter:title" content="{{ og_title | striptags }}">
   <meta name="twitter:description" content="{{ og_desc }}">
   <meta name="twitter:image" content="{{ og_img }}">
+  {% if home %}
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://arrivebcn.com/#organization",
+        "name": "ArriveBCN",
+        "url": "https://arrivebcn.com/",
+        "logo": "https://arrivebcn.com/assets/logo-512.png",
+        "description": "Free, independent guides to Barcelona paperwork for newcomers, checked against official sources.",
+        "email": "hello@arrivebcn.com",
+        "areaServed": "Barcelona, Spain",
+        "sameAs": [
+          "https://www.instagram.com/arrivebcn/",
+          "https://www.linkedin.com/company/arrivebcn/"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://arrivebcn.com/#website",
+        "name": "ArriveBCN",
+        "url": "https://arrivebcn.com/",
+        "inLanguage": ["en", "es"],
+        "publisher": { "@id": "https://arrivebcn.com/#organization" }
+      }
+    ]
+  }
+  </script>
+  {% endif %}
   {% endif %}
   <script data-goatcounter="https://arrivebcn.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
   <link rel="icon" type="image/svg+xml" href="{{ 'assets/favicon.svg' | url }}">
