@@ -77,3 +77,17 @@
 [data-md-color-scheme="slate"] .abcn-footer__social a{color:#8DB8E8!important;border-color:rgba(141,184,232,.35)}
 .abcn-footer__social a:hover{color:#E8743B!important;border-color:#E8743B}
 .abcn-footer__social svg{width:1rem;height:1rem;fill:currentColor}
+
+/* 90/180-day calculator */
+.abcn-stay{border:1px solid var(--md-default-fg-color--lightest);border-left:4px solid #0B4F8A;border-radius:8px;padding:1rem 1.2rem;margin:1.2rem 0;background:var(--md-code-bg-color)}
+.abcn-stay__label{margin:.4rem 0 .5rem}
+.abcn-stay__row{display:flex;flex-wrap:wrap;gap:.6rem;align-items:flex-end;margin-bottom:.5rem}
+.abcn-stay__row label{display:flex;flex-direction:column;font-size:.75rem;color:var(--md-default-fg-color--light);gap:.2rem}
+.abcn-stay input[type=date]{font:inherit;font-size:.8rem;padding:.35rem .5rem;border:1px solid var(--md-default-fg-color--lighter);border-radius:6px;background:var(--md-default-bg-color);color:var(--md-default-fg-color)}
+.abcn-stay__rm{border:0;background:none;font-size:1.3rem;line-height:1;cursor:pointer;color:var(--md-default-fg-color--light);padding:.3rem .5rem}
+.abcn-stay__rm:hover{color:#C4561E}
+.abcn-stay__add.md-button{font-size:.7rem;padding:.3em 1em;margin:.2rem 0 .6rem}
+.abcn-stay__result{margin-top:1rem;padding:.6rem .9rem;border-radius:6px;background:rgba(31,122,77,.1);border-left:4px solid #1f7a4d}
+.abcn-stay__result.warn{background:rgba(196,86,30,.1);border-left-color:#C4561E}
+.abcn-stay__result p{margin:.3rem 0}
+.abcn-stay__privacy{font-size:.7rem;color:var(--md-default-fg-color--light);margin:.6rem 0 0}

@@ -50,6 +50,8 @@ La TIE es la tarjeta física de los residentes de fuera de la UE. Muestra tu NIE
 | Plazo | En el mes siguiente a tu llegada o a la concesión de la autorización |
 | Tiempo | Unos 45 días |
 
+**Después:** para renovar la tarjeta, sustituir una perdida o consultar tu expediente, consulta [Renovaciones y pérdida de tarjeta](renewals.md).
+
 **Fuente oficial:** [Barcelona International Welcome: TIE](https://www.barcelona.cat/internationalwelcome/en/identity-card-foreign-nationals-tie) (en inglés)
 
 !!! info "Contenido revisado: 7 de diciembre de 2026"

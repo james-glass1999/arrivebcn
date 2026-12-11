@@ -6,6 +6,9 @@ description: "Visados y autorizaciones de residencia para ciudadanos de fuera de
 
 Los ciudadanos de fuera de la UE necesitan un visado nacional para quedarse en España más de 90 días a trabajar, estudiar o vivir. Los documentos exactos dependen del tipo de visado y del consulado, así que esta página explica la ruta general y dónde encontrar la tuya.
 
+!!! tip "¿Aún no eres residente?"
+    Hasta tener autorización de residencia o visado de larga duración, los visitantes de fuera de la UE pueden estar hasta 90 días de cada 180. Comprueba tus días con la [calculadora de 90/180 días](stay-calculator.md).
+
 ## ¿Qué tipo?
 
 - **Estudios:** estudios, formación o investigación

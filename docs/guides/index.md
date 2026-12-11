@@ -13,6 +13,8 @@ These procedures work the same way everywhere in Spain. For Barcelona-specific s
 | [Green NIE](green-nie.md) | EU/EEA/Swiss citizens staying more than 3 months |
 | [TIE](tie.md) | Non-EU residents |
 | [Visas](visas.md) | Non-EU citizens staying more than 90 days |
+| [90/180-day calculator](stay-calculator.md) | Non-EU visitors, including UK citizens, before they have residence |
+| [Renewals and lost cards](renewals.md) | Residents renewing a permit or card, after 5 years, or waiting for a decision |
 | [Social Security number](social-security.md) | Anyone who will work |
 | [Autónomo](autonomo.md) | Freelancers |
 | [Starting a business](starting-a-business.md) | Anyone setting up as autónomo or a company, including people on unemployment benefit |

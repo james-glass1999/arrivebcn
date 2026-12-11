@@ -50,6 +50,8 @@ The TIE is the physical card for non-EU residents. It shows your NIE and proves 
 | Deadline | Within 1 month of arriving, or of your permit being granted |
 | Time | About 45 days |
 
+**Next:** to renew your card, replace a lost one or check your file, see [Renewals and lost cards](renewals.md).
+
 **Official source:** [Barcelona International Welcome: TIE](https://www.barcelona.cat/internationalwelcome/en/identity-card-foreign-nationals-tie)
 
 !!! info "Content reviewed: 7 December 2026"

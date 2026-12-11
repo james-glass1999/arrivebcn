@@ -6,6 +6,9 @@ description: "Visas and residence permits for non-EU citizens moving to Barcelon
 
 Non-EU citizens need a national visa to stay in Spain more than 90 days to work, study or live. The exact documents depend on the type of visa and on the consulate, so this page gives the general route and where to find your version.
 
+!!! tip "Not resident yet?"
+    Until you have a residence permit or long-stay visa, non-EU visitors can stay up to 90 days in any 180. Check your days with the [90/180-day calculator](stay-calculator.md).
+
 ## Which type?
 
 - **Study:** studies, training or research

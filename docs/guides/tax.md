@@ -31,13 +31,43 @@ Residence is decided for the **whole calendar year**. There is no split year: if
 
 **Resident in two countries?** Spain has tax treaties with most countries, including the UK and every EU country. The treaty decides where you are resident, looking in turn at where you have a permanent home, where your personal and economic ties are closest, where you usually live, and your nationality.
 
-## 2. File your yearly income tax return (Renta)
+## 2. File your yearly income tax return (la Renta)
 
-- **Form:** Modelo 100.
-- **When:** usually **April to June** of the following year. Your 2026 income is declared in spring 2027. Check the exact dates each year.
-- **How:** online on the Tax Agency's website. Some people can also confirm the draft return (borrador) by phone, or at a tax office, by appointment.
+"La Renta" is the yearly income tax return (IRPF). Each spring you declare what you earned from January to December of the year before.
 
-Not everyone has to file. Employees with a single employer and a salary under the threshold often don't, but filing can still get you a refund. The thresholds change, so check them each year.
+### When
+
+| | 2026 campaign (income from 2025) |
+|---|---|
+| Online | 8 April to 30 June |
+| If you pay by direct debit | File by 25 June |
+| By phone, with the Tax Agency's help | 6 May to 30 June (book from 29 April) |
+| In person at a tax office | 1 to 30 June (book from 29 May) |
+
+The 2027 campaign, for income earned in 2026, is announced each spring and usually follows the same pattern. Book phone or office help early: slots go fast.
+
+### Do you have to file?
+
+For income earned in 2025, an employee generally has to file if their gross salary was:
+
+- **more than €22,000** from one employer, or
+- **more than €15,876** from two or more employers, when the second and later ones paid more than €1,500 in total. This includes a year with both a salary and unemployment benefit.
+
+Other income has its own limits, for example savings interest, dividends and rent. **Freelancers (autónomos) almost always have to file.** The limits are reviewed each year, so check the Tax Agency's leaflet for your year.
+
+!!! tip "Not obliged? File anyway if you are owed money"
+    If too much tax was taken from your salary, the only way to get it back is to file. This is common in your first year, when you arrive mid-year or change jobs.
+
+### How to file
+
+1. **Get access.** You need [Cl@ve or a digital certificate](digital-certificate.md), or a reference number that the Tax Agency gives you online.
+2. **Open your draft (borrador)** in Renta WEB or the Tax Agency app. It is pre-filled with the data the Tax Agency already holds, such as your salary and Spanish bank interest.
+3. **Check it carefully.** The draft does not know about income from abroad, rent you received, or many Catalan deductions. You are responsible for what you file, not the Tax Agency.
+4. **Choose individual or joint filing** if you are married or have children. Renta WEB shows you both results.
+5. **File it and keep the receipt.** If you owe money, you can pay it all at once or in two parts: 60% when you file and 40% in the autumn, with no interest. Refunds often arrive within weeks; the legal limit is six months after the end of the campaign.
+
+!!! warning "Watch out for fake messages"
+    During the Renta campaign, fraudsters send emails and text messages pretending to be the Tax Agency. Never click links in them. Go to the Tax Agency's website yourself.
 
 !!! tip "Tip"
     In your first year, declare foreign income too: savings interest, rent from a property back home, a pension. The treaty usually stops you paying twice, but only if you declare it and claim the deduction.
@@ -104,6 +134,8 @@ It is an **information return**: filing does not, by itself, mean you pay more t
 ## Official sources
 
 - [Tax residence: when you are resident in Spain](https://sede.agenciatributaria.gob.es/Sede/en_gb/no-residentes/residencia-personas-fisicas-juridicas/persona-fisica-residente-espana.html) (Tax Agency, English)
+- [Renta 2025: dates, draft and filing](https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025/guia-principales-novedades/gestion-impuesto.html) (Tax Agency manual)
+- [Who has to file the Renta 2025 (PDF leaflet)](https://sede.agenciatributaria.gob.es/static_files/Sede/Biblioteca/Folleto/Renta_2025/Obligacion_declarar_Renta_2025.pdf) (Tax Agency)
 - [Income tax for residents and non-residents](https://administracion.gob.es/pag_Home/Tu-espacio-europeo/derechos-obligaciones/ciudadanos/trabajo-jubilacion/fiscalidad/impuesto-renta.html) (Government of Spain)
 - [Special regime for people moving to Spain](https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/manual-tributacion-no-residentes/regimenes-opcionales/regimen-especial-impatriados.html) (Tax Agency manual, July 2026)
 - [Modelo 149: opting into the special regime](https://sede.agenciatributaria.gob.es/Sede/en_gb/irpf/tengo-que-presentar-declaracion/regimen-fiscal-aplicable-trabajadores-desplazados/modelo-149.html) (Tax Agency, English)
@@ -116,5 +148,5 @@ It is an **information return**: filing does not, by itself, mean you pay more t
 
     [Lirafin tax guides](https://www.lirafin.com/tax/){ .md-button }
 
-!!! info "Content reviewed: 8 December 2026"
+!!! info "Content reviewed: 11 December 2026"
     We check the official sources automatically every day and update this page when they change.

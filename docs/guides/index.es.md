@@ -13,6 +13,8 @@ Estos trámites funcionan igual en toda España. Para los pasos propios de Barce
 | [NIE verde](green-nie.md) | Ciudadanos de la UE, el EEE o Suiza que se quedan más de 3 meses |
 | [TIE](tie.md) | Residentes de fuera de la UE |
 | [Visados](visas.md) | Ciudadanos de fuera de la UE que se quedan más de 90 días |
+| [Calculadora de 90/180 días](stay-calculator.md) | Visitantes de fuera de la UE, incluido el Reino Unido, antes de tener la residencia |
+| [Renovaciones y pérdida de tarjeta](renewals.md) | Residentes que renuevan su autorización o tarjeta, a los 5 años o mientras esperan una resolución |
 | [Número de la Seguridad Social](social-security.md) | Cualquier persona que vaya a trabajar |
 | [Autónomo](autonomo.md) | Trabajadores por cuenta propia |
 | [Montar un negocio](starting-a-business.md) | Quien vaya a trabajar como autónomo o crear una sociedad, incluso cobrando el paro |

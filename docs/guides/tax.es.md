@@ -33,11 +33,41 @@ La residencia se determina para **todo el año natural**. No se divide el año: 
 
 ## 2. Presenta la declaración anual de la renta
 
-- **Modelo:** 100.
-- **Cuándo:** normalmente de **abril a junio** del año siguiente. La renta de 2026 se declara en la primavera de 2027. Comprueba las fechas exactas cada año.
-- **Cómo:** en línea, en la sede de la Agencia Tributaria. Algunas personas también pueden confirmar el borrador por teléfono o en una oficina, con cita.
+«La Renta» es la declaración anual del impuesto sobre la renta (IRPF). Cada primavera declaras lo que ganaste entre enero y diciembre del año anterior.
 
-No todo el mundo está obligado. Los asalariados con un solo pagador y un sueldo por debajo del límite a menudo no lo están, pero presentarla puede darte una devolución. Los límites cambian, así que compruébalos cada año.
+### Cuándo
+
+| | Campaña 2026 (rentas de 2025) |
+|---|---|
+| Por internet | Del 8 de abril al 30 de junio |
+| Si pagas con domiciliación bancaria | Presenta antes del 25 de junio |
+| Por teléfono, con ayuda de la Agencia Tributaria | Del 6 de mayo al 30 de junio (cita desde el 29 de abril) |
+| En persona en una oficina | Del 1 al 30 de junio (cita desde el 29 de mayo) |
+
+La campaña de 2027, para las rentas de 2026, se anuncia cada primavera y suele seguir el mismo calendario. Pide pronto la cita por teléfono o en oficina: se agotan rápido.
+
+### ¿Estás obligado a presentarla?
+
+Para las rentas de 2025, un asalariado en general tiene que declarar si su sueldo bruto fue:
+
+- **más de 22.000 €** de un solo pagador, o
+- **más de 15.876 €** de dos o más pagadores, cuando el segundo y los siguientes pagaron en total más de 1.500 €. Esto incluye un año con sueldo y prestación por desempleo.
+
+Otros ingresos tienen sus propios límites, por ejemplo intereses, dividendos y alquileres. **Los autónomos casi siempre tienen que declarar.** Los límites se revisan cada año, así que consulta el folleto de la Agencia Tributaria de tu año.
+
+!!! tip "¿No estás obligado? Preséntala igualmente si te tienen que devolver"
+    Si te retuvieron demasiado en la nómina, la única forma de recuperarlo es presentar la declaración. Es habitual el primer año, si llegas a mitad de año o cambias de trabajo.
+
+### Cómo presentarla
+
+1. **Consigue acceso.** Necesitas [Cl@ve o un certificado digital](digital-certificate.md), o un número de referencia que la Agencia Tributaria te da en línea.
+2. **Abre tu borrador** en Renta WEB o en la app de la Agencia Tributaria. Viene relleno con los datos que ya tiene Hacienda, como tu sueldo y los intereses de bancos españoles.
+3. **Revísalo con cuidado.** El borrador no conoce tus ingresos del extranjero, los alquileres que cobras ni muchas deducciones catalanas. El responsable de lo que presentas eres tú, no Hacienda.
+4. **Elige declaración individual o conjunta** si estás casado o tienes hijos. Renta WEB te muestra los dos resultados.
+5. **Preséntala y guarda el justificante.** Si te sale a pagar, puedes pagar todo de una vez o en dos partes: el 60 % al presentarla y el 40 % en otoño, sin intereses. Las devoluciones suelen llegar en semanas; el límite legal es de seis meses desde el final de la campaña.
+
+!!! warning "Cuidado con los mensajes falsos"
+    Durante la campaña de la Renta, los estafadores envían correos y SMS haciéndose pasar por la Agencia Tributaria. No pulses nunca sus enlaces. Entra tú mismo en la web de la Agencia Tributaria.
 
 !!! tip "Consejo"
     El primer año, declara también los ingresos del extranjero: intereses de ahorros, el alquiler de una vivienda en tu país, una pensión. El convenio suele evitar que pagues dos veces, pero solo si lo declaras y aplicas la deducción.
@@ -104,6 +134,8 @@ Las **criptomonedas** custodiadas en plataformas de fuera de España van en otro
 ## Fuentes oficiales
 
 - [Residencia fiscal: cuándo eres residente en España](https://sede.agenciatributaria.gob.es/Sede/no-residentes/residencia-personas-fisicas-juridicas/persona-fisica-residente-espana.html) (Agencia Tributaria)
+- [Renta 2025: plazos, borrador y presentación](https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025/guia-principales-novedades/gestion-impuesto.html) (Manual de la Agencia Tributaria)
+- [Quién está obligado a declarar en la Renta 2025 (folleto PDF)](https://sede.agenciatributaria.gob.es/static_files/Sede/Biblioteca/Folleto/Renta_2025/Obligacion_declarar_Renta_2025.pdf) (Agencia Tributaria)
 - [Impuesto sobre la renta para residentes y no residentes](https://administracion.gob.es/pag_Home/Tu-espacio-europeo/derechos-obligaciones/ciudadanos/trabajo-jubilacion/fiscalidad/impuesto-renta.html) (Gobierno de España)
 - [Régimen especial para desplazados a España](https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/manual-tributacion-no-residentes/regimenes-opcionales/regimen-especial-impatriados.html) (Manual de la Agencia Tributaria, julio de 2026)
 - [Modelo 149: opción por el régimen especial](https://sede.agenciatributaria.gob.es/Sede/procedimientos/G606.shtml) (Agencia Tributaria)
@@ -116,5 +148,5 @@ Las **criptomonedas** custodiadas en plataformas de fuera de España van en otro
 
     [Guías de impuestos de Lirafin](https://www.lirafin.com/tax/){ .md-button }
 
-!!! info "Contenido revisado: 8 de diciembre de 2026"
+!!! info "Contenido revisado: 11 de diciembre de 2026"
     Comprobamos las fuentes oficiales automáticamente cada día y actualizamos esta página cuando cambian.

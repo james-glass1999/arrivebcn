@@ -79,3 +79,18 @@
 - name: entrepreneur-permit
   url: https://barcelona.cat/internationalwelcome/en/residence-for-entrepreneurs-and-business-activity
   guide: docs/guides/starting-a-business.md
+- name: renta-dates
+  url: https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025/guia-principales-novedades/gestion-impuesto.html
+  guide: docs/guides/tax.md
+- name: schengen-short-stay
+  url: https://home-affairs.ec.europa.eu/policies/schengen/border-crossing/short-stay-calculator_en
+  guide: docs/guides/stay-calculator.md
+- name: renewal-non-lucrative
+  url: https://www.inclusion.gob.es/web/migraciones/w/renovacion-de-la-autorizacion-de-residencia-temporal-no-lucrativa
+  guide: docs/guides/renewals.md
+- name: long-term-residence
+  url: https://www.inclusion.gob.es/es/web/migraciones/w/49.-autorizacion-de-residencia-de-larga-duracion-nacional
+  guide: docs/guides/renewals.md
+- name: file-status
+  url: https://sede.administracionespublicas.gob.es/pagina/index/directorio/infoext2
+  guide: docs/guides/renewals.md

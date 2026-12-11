@@ -52,6 +52,8 @@ plugins:
             Green NIE (EU citizens): NIE verde (ciudadanos de la UE)
             TIE (non-EU citizens): TIE (fuera de la UE)
             Visas: Visados
+            90/180-day calculator: Calculadora de 90/180 días
+            Renewals and lost cards: Renovaciones y pérdida de tarjeta
             Social Security number: Número de la Seguridad Social
             Register as autónomo: Alta como autónomo
             Digital certificate: Certificado digital
@@ -62,6 +64,7 @@ plugins:
             Free help and advice: Ayuda y asesoramiento gratuitos
 extra_javascript:
   - javascripts/contact.js
+  - javascripts/stay-calculator.js
 extra_css:
   - stylesheets/extra.css
 markdown_extensions:
@@ -79,6 +82,8 @@ nav:
       - Green NIE (EU citizens): guides/green-nie.md
       - TIE (non-EU citizens): guides/tie.md
       - Visas: guides/visas.md
+      - 90/180-day calculator: guides/stay-calculator.md
+      - Renewals and lost cards: guides/renewals.md
       - Social Security number: guides/social-security.md
       - Register as autónomo: guides/autonomo.md
       - Starting a business: guides/starting-a-business.md
