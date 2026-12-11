@@ -20,8 +20,8 @@ También conocido como: renovación, renovar TIE, larga duración, duplicado TIE
 
 **Por qué importa:** si la pides a tiempo, tu autorización actual sigue siendo válida hasta que Extranjería resuelva, aunque la tarjeta caduque mientras esperas.
 
-1. **Mira los requisitos de tu tipo de autorización.** Cada una tiene su hoja informativa: no lucrativa, cuenta ajena, cuenta propia, reagrupación familiar y otras.
-2. **Preséntala en línea en Mercurio** con tu certificado digital, adjuntando los documentos de tu hoja.
+1. **Mira los requisitos de tu tipo de autorización.** Cada una tiene su [hoja informativa](https://www.inclusion.gob.es/web/migraciones/renovacion): no lucrativa, cuenta ajena, cuenta propia, reagrupación familiar y otras.
+2. **Preséntala en línea en [Mercurio](https://sede.administracionespublicas.gob.es/procedimientos/index/categoria/34)** con tu certificado digital, adjuntando los documentos de tu hoja.
 3. **Paga la tasa** con el modelo 790, código 052, en un plazo de 10 días hábiles.
 4. **Espera la resolución.** Extranjería tiene 3 meses. En las renovaciones, si no te contestan en 3 meses, se entiende concedida, y puedes pedir un certificado que lo acredite.
 5. **Renueva la tarjeta en el mes siguiente a la concesión.** Pide cita de huellas y sigue la [guía de la TIE](tie.md), marcando «renovación de tarjeta» en el formulario EX-17.
@@ -37,19 +37,20 @@ Tras **5 años de residencia legal y continuada**, puedes pedir la residencia de
 
 - **Tiempo fuera:** se permiten ausencias de hasta 6 meses seguidos, sin pasar de **10 meses en total** en los 5 años (18 meses si fueron por trabajo).
 - **Los años de estudios** cuentan la mitad.
-- **Formulario:** EX-11. **Tasa:** modelo 790, código 052.
+- **Formulario:** [EX-11](https://www.inclusion.gob.es/web/migraciones/modelos-generales). **Tasa:** modelo 790, código 052.
+- **Todos los requisitos:** [hoja informativa 49](https://www.inclusion.gob.es/es/web/migraciones/w/49.-autorizacion-de-residencia-de-larga-duracion-nacional) (Ministerio de Inclusión).
 - **Resolución:** en 3 meses. Si no te contestan, se entiende concedida.
 - **Después:** pide la nueva TIE en el plazo de 1 mes. La tarjeta se renueva cada 5 años (cada 10 a partir de los 30 años) como una simple renovación de tarjeta.
 
 ### Ciudadanos de la UE
 
-Tras **5 años de residencia continuada**, tienes derecho a la residencia permanente de forma automática. Puedes pedir un certificado de residencia permanente para acreditarlo, con el formulario **EX-18** y una cita de certificados UE, como para tu [NIE verde](green-nie.md). Puedes perder este derecho si vives fuera de España más de 2 años seguidos.
+Tras **5 años de residencia continuada**, tienes derecho a la residencia permanente de forma automática. Puedes pedir un certificado de residencia permanente para acreditarlo, con el formulario **EX-18** y una cita de certificados UE ([Policía Nacional](https://sede.policia.gob.es/portalCiudadano/_es/tramites_extranjeria_tramite_certificadoregistro_ciudadanoue.php)), como para tu [NIE verde](green-nie.md). Puedes perder este derecho si vives fuera de España más de 2 años seguidos.
 
 ## 3. Si pierdes la tarjeta o te la roban
 
 Perder la tarjeta no anula tu autorización de residencia: la tarjeta es solo el documento que la acredita.
 
-1. **Denúncialo a la Policía Nacional** lo antes posible y guarda la copia.
+1. **Denúncialo a la Policía Nacional** lo antes posible y guarda la copia. Puedes empezar la denuncia [por internet](https://denuncias.policia.es/) y firmarla después en una comisaría.
 2. **Pide cita de huellas** en la [web de cita previa](https://icp.administracionelectronica.gob.es/icpplus/index.html) (el mismo tipo que pediste para tu tarjeta).
 3. **Rellena el formulario EX-17** y marca «duplicado por pérdida, sustracción, deterioro o cambio de datos».
 4. **Paga la tasa de la tarjeta** con el modelo 790, código 012.
@@ -58,7 +59,7 @@ Perder la tarjeta no anula tu autorización de residencia: la tarjeta es solo el
 Hasta que recojas la nueva tarjeta, lleva la denuncia y el justificante de la cita junto con el pasaporte.
 
 !!! tip "¿La perdiste en el extranjero?"
-    Si pierdes la tarjeta o te la roban fuera de España, contacta con el consulado español. Puede que necesites un visado especial para volver, y después pides el duplicado en España.
+    Si pierdes la tarjeta o te la roban fuera de España, contacta con la [embajada o el consulado de España](https://www.exteriores.gob.es/es/EmbajadasConsulados/Paginas/index.aspx) en ese país. Puede que necesites un visado especial para volver, y después pides el duplicado en España.
 
 **Los ciudadanos de la UE** que pierden el certificado del NIE verde siguen un camino parecido: denuncia y después cita de certificados UE con el formulario EX-18.
 
@@ -95,11 +96,12 @@ Un requerimiento **no es una denegación**. Es una oportunidad para corregir alg
 - **Si no respondes a tiempo,** pueden archivar tu solicitud por desistimiento.
 
 !!! warning "Revisa tus notificaciones cada pocos días"
-    Mientras tengas una solicitud abierta, entra a menudo en la [Dirección Electrónica Habilitada única (DEHú)](https://dehu.redsara.es/) o en la Carpeta Ciudadana. La mayoría de plazos perdidos son notificaciones que nadie abrió.
+    Mientras tengas una solicitud abierta, entra a menudo en la [Dirección Electrónica Habilitada única (DEHú)](https://dehu.redsara.es/) o en la [Carpeta Ciudadana](https://carpetaciudadana.gob.es/). La mayoría de plazos perdidos son notificaciones que nadie abrió.
 
 !!! tip "Solicítalo en línea aquí"
     - **Renovaciones y larga duración (Mercurio):** [procedimientos de Extranjería en línea](https://sede.administracionespublicas.gob.es/procedimientos/index/categoria/34)
     - **Tasas (modelo 790, código 052):** [pago de tasas de Extranjería](https://sede.administracionespublicas.gob.es/procedimientos/index/categoria/33)
+    - **Denunciar la pérdida o el robo:** [denuncia por internet de la Policía Nacional](https://denuncias.policia.es/)
     - **Tasa de la tarjeta (modelo 790, código 012):** [rellénala en línea](https://sede.policia.gob.es/Tasa790_012/ImpresoRellenar)
     - **Formularios EX-11, EX-17 y EX-18:** [formularios oficiales, Ministerio de Inclusión](https://www.inclusion.gob.es/web/migraciones/modelos-generales)
     - **Consulta tu expediente:** [estado de expedientes](https://sede.administracionespublicas.gob.es/infoext2/)

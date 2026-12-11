@@ -20,8 +20,8 @@ Also known as: renovación, renovar TIE, larga duración, duplicado TIE, requeri
 
 **Why it matters:** if you apply on time, your current permit stays valid until Extranjería decides, even if your card expires while you wait.
 
-1. **Check the requirements for your permit type.** Each one has its own information sheet (hoja informativa): non-lucrative, employee, self-employed, family reunification and others.
-2. **Apply online through Mercurio** with your digital certificate, attaching the documents listed on your sheet.
+1. **Check the requirements for your permit type.** Each one has its own [information sheet (hoja informativa)](https://www.inclusion.gob.es/web/migraciones/renovacion): non-lucrative, employee, self-employed, family reunification and others.
+2. **Apply online through [Mercurio](https://sede.administracionespublicas.gob.es/procedimientos/index/categoria/34)** with your digital certificate, attaching the documents listed on your sheet.
 3. **Pay the fee** with form 790, code 052, within 10 working days.
 4. **Wait for the decision.** Extranjería has 3 months. For renewals, if you hear nothing in 3 months, the application is treated as approved, and you can ask for a certificate that says so.
 5. **Renew your card within 1 month of approval.** Book a fingerprint appointment and follow the [TIE guide](tie.md), ticking "renovación de tarjeta" on form EX-17.
@@ -37,19 +37,20 @@ After **5 years of legal, continuous residence**, you can apply for long-term re
 
 - **Time abroad:** absences of up to 6 months at a time are allowed, but no more than **10 months in total** over the 5 years (18 months if the absences were for work).
 - **Study years** count at half.
-- **Form:** EX-11. **Fee:** form 790, code 052.
+- **Form:** [EX-11](https://www.inclusion.gob.es/web/migraciones/modelos-generales). **Fee:** form 790, code 052.
+- **Full requirements:** [information sheet 49](https://www.inclusion.gob.es/es/web/migraciones/w/49.-autorizacion-de-residencia-de-larga-duracion-nacional) (Ministry of Inclusion).
 - **Decision:** within 3 months. If you hear nothing, it is treated as approved.
 - **Then:** apply for your new TIE within 1 month. The card is renewed every 5 years (every 10 after age 30) as a simple card renewal.
 
 ### EU citizens
 
-After **5 years of continuous residence**, you have the right to permanent residence automatically. You can ask for a certificate of permanent residence to prove it, using form **EX-18** and an appointment for EU certificates, like your [green NIE](green-nie.md). You can lose this right if you live outside Spain for more than 2 years in a row.
+After **5 years of continuous residence**, you have the right to permanent residence automatically. You can ask for a certificate of permanent residence to prove it, using form **EX-18** and an appointment for EU certificates ([Policía Nacional](https://sede.policia.gob.es/portalCiudadano/_es/tramites_extranjeria_tramite_certificadoregistro_ciudadanoue.php)), like your [green NIE](green-nie.md). You can lose this right if you live outside Spain for more than 2 years in a row.
 
 ## 3. If your card is lost or stolen
 
 Losing your card doesn't cancel your residence permit: the card is only the document that proves it.
 
-1. **Report it to the Policía Nacional** (denuncia) as soon as you can, and keep the copy.
+1. **Report it to the Policía Nacional** (denuncia) as soon as you can, and keep the copy. You can start it [online](https://denuncias.policia.es/), then sign it at a police station.
 2. **Book a fingerprint appointment** on the [cita previa website](https://icp.administracionelectronica.gob.es/icpplus/index.html) (the same type you booked for your card).
 3. **Fill in form EX-17** and tick "duplicado por pérdida, sustracción, deterioro o cambio de datos".
 4. **Pay the card fee** with form 790, code 012.
@@ -58,7 +59,7 @@ Losing your card doesn't cancel your residence permit: the card is only the docu
 Until you collect the new card, carry the police report and your appointment proof with your passport.
 
 !!! tip "Lost it abroad?"
-    If your card is lost or stolen outside Spain, contact the Spanish consulate. You may need a special visa to travel back, then you apply for the duplicate in Spain.
+    If your card is lost or stolen outside Spain, contact the [Spanish embassy or consulate](https://www.exteriores.gob.es/en/EmbajadasConsulados/Paginas/index.aspx) in that country. You may need a special visa to travel back, then you apply for the duplicate in Spain.
 
 **EU citizens** with a lost green NIE certificate follow a similar route: police report, then an appointment for EU certificates with form EX-18.
 
@@ -95,11 +96,12 @@ A request for documents is **not a refusal**. It is a chance to fix something, s
 - **If you miss it,** your application can be closed as withdrawn.
 
 !!! warning "Check your notifications every few days"
-    While your application is open, log in to the [Dirección Electrónica Habilitada única (DEHú)](https://dehu.redsara.es/) or Carpeta Ciudadana regularly. Most missed deadlines happen because nobody opened a notification.
+    While your application is open, log in to the [Dirección Electrónica Habilitada única (DEHú)](https://dehu.redsara.es/) or [Carpeta Ciudadana](https://carpetaciudadana.gob.es/) regularly. Most missed deadlines happen because nobody opened a notification.
 
 !!! tip "Apply online here"
     - **Renewals and long-term residence (Mercurio):** [Extranjería online procedures](https://sede.administracionespublicas.gob.es/procedimientos/index/categoria/34)
     - **Fees (form 790, code 052):** [pay Extranjería fees](https://sede.administracionespublicas.gob.es/procedimientos/index/categoria/33)
+    - **Report a lost or stolen card:** [Policía Nacional online report](https://denuncias.policia.es/)
     - **Card fee (form 790, code 012):** [fill it in online](https://sede.policia.gob.es/Tasa790_012/ImpresoRellenar)
     - **Forms EX-11, EX-17 and EX-18:** [official forms, Ministry of Inclusion](https://www.inclusion.gob.es/web/migraciones/modelos-generales)
     - **Check your file:** [file status service](https://sede.administracionespublicas.gob.es/infoext2/)
