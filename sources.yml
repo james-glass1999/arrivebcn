@@ -92,5 +92,5 @@
   url: https://www.inclusion.gob.es/es/web/migraciones/w/49.-autorizacion-de-residencia-de-larga-duracion-nacional
   guide: docs/guides/renewals.md
 - name: file-status
-  url: https://sede.administracionespublicas.gob.es/pagina/index/directorio/infoext2
+  url: https://sede.administracionespublicas.gob.es/infoext2/
   guide: docs/guides/renewals.md

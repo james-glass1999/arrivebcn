@@ -66,7 +66,7 @@ Until you collect the new card, carry the police report and your appointment pro
 
 ### Check your file
 
-- **Online:** the government's [file status service](https://sede.administracionespublicas.gob.es/pagina/index/directorio/infoext2) shows where your application is. You need your file number.
+- **Online:** the government's [file status service](https://sede.administracionespublicas.gob.es/infoext2/) shows where your application is. You need your file number.
 - **By text message:** the same page explains how to check by SMS to **651 714 610**.
 
 "En trámite" (in progress) is normal and can last months. It doesn't mean anything is wrong.
@@ -102,7 +102,7 @@ A request for documents is **not a refusal**. It is a chance to fix something, s
     - **Fees (form 790, code 052):** [pay Extranjería fees](https://sede.administracionespublicas.gob.es/procedimientos/index/categoria/33)
     - **Card fee (form 790, code 012):** [fill it in online](https://sede.policia.gob.es/Tasa790_012/ImpresoRellenar)
     - **Forms EX-11, EX-17 and EX-18:** [official forms, Ministry of Inclusion](https://www.inclusion.gob.es/web/migraciones/modelos-generales)
-    - **Check your file:** [file status service](https://sede.administracionespublicas.gob.es/pagina/index/directorio/infoext2)
+    - **Check your file:** [file status service](https://sede.administracionespublicas.gob.es/infoext2/)
 
 ## Where to get help
 
@@ -111,7 +111,7 @@ A request for documents is **not a refusal**. It is a chance to fix something, s
 
 ## Official sources
 
-- [Renewals: information sheets by permit type](https://inclusion.gob.es/web/migraciones/renovacion) (Ministry of Inclusion)
+- [Renewals: information sheets by permit type](https://www.inclusion.gob.es/web/migraciones/renovacion) (Ministry of Inclusion)
 - [Renewing a non-lucrative residence permit (Hoja 7)](https://www.inclusion.gob.es/web/migraciones/w/renovacion-de-la-autorizacion-de-residencia-temporal-no-lucrativa) (Ministry of Inclusion, May 2025)
 - [Long-term residence (Hoja 49)](https://www.inclusion.gob.es/es/web/migraciones/w/49.-autorizacion-de-residencia-de-larga-duracion-nacional) (Ministry of Inclusion, May 2025)
 - [Foreigner identity card (TIE)](https://www.interior.gob.es/opencms/es/servicios-al-ciudadano/tramites-y-gestiones/extranjeria/regimen-general/tarjeta-de-identidad-de-extranjero/index.html) (Ministry of the Interior)

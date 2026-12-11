@@ -66,7 +66,7 @@ Hasta que recojas la nueva tarjeta, lleva la denuncia y el justificante de la ci
 
 ### Consulta tu expediente
 
-- **En línea:** el [servicio de estado de expedientes](https://sede.administracionespublicas.gob.es/pagina/index/directorio/infoext2) del Gobierno muestra en qué punto está tu solicitud. Necesitas el número de expediente.
+- **En línea:** el [servicio de estado de expedientes](https://sede.administracionespublicas.gob.es/infoext2/) del Gobierno muestra en qué punto está tu solicitud. Necesitas el número de expediente.
 - **Por SMS:** la misma página explica cómo consultarlo enviando un SMS al **651 714 610**.
 
 «En trámite» es normal y puede durar meses. No significa que haya ningún problema.
@@ -102,7 +102,7 @@ Un requerimiento **no es una denegación**. Es una oportunidad para corregir alg
     - **Tasas (modelo 790, código 052):** [pago de tasas de Extranjería](https://sede.administracionespublicas.gob.es/procedimientos/index/categoria/33)
     - **Tasa de la tarjeta (modelo 790, código 012):** [rellénala en línea](https://sede.policia.gob.es/Tasa790_012/ImpresoRellenar)
     - **Formularios EX-11, EX-17 y EX-18:** [formularios oficiales, Ministerio de Inclusión](https://www.inclusion.gob.es/web/migraciones/modelos-generales)
-    - **Consulta tu expediente:** [estado de expedientes](https://sede.administracionespublicas.gob.es/pagina/index/directorio/infoext2)
+    - **Consulta tu expediente:** [estado de expedientes](https://sede.administracionespublicas.gob.es/infoext2/)
 
 ## Dónde pedir ayuda
 
@@ -111,7 +111,7 @@ Un requerimiento **no es una denegación**. Es una oportunidad para corregir alg
 
 ## Fuentes oficiales
 
-- [Renovaciones: hojas informativas por tipo de autorización](https://inclusion.gob.es/web/migraciones/renovacion) (Ministerio de Inclusión)
+- [Renovaciones: hojas informativas por tipo de autorización](https://www.inclusion.gob.es/web/migraciones/renovacion) (Ministerio de Inclusión)
 - [Renovación de la residencia no lucrativa (Hoja 7)](https://www.inclusion.gob.es/web/migraciones/w/renovacion-de-la-autorizacion-de-residencia-temporal-no-lucrativa) (Ministerio de Inclusión, mayo de 2025)
 - [Residencia de larga duración (Hoja 49)](https://www.inclusion.gob.es/es/web/migraciones/w/49.-autorizacion-de-residencia-de-larga-duracion-nacional) (Ministerio de Inclusión, mayo de 2025)
 - [Tarjeta de identidad de extranjero (TIE)](https://www.interior.gob.es/opencms/es/servicios-al-ciudadano/tramites-y-gestiones/extranjeria/regimen-general/tarjeta-de-identidad-de-extranjero/index.html) (Ministerio del Interior)
