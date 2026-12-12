@@ -33,6 +33,13 @@ If you are not an EU citizen and you don't yet have a Spanish residence permit o
 !!! warning "Use this as a guide, not a guarantee"
     Border officers decide at the border, using their own records. If your result is close to the limit, keep proof of your travel dates and check with the [European Commission's official calculator](https://home-affairs.ec.europa.eu/policies/schengen/border-crossing/short-stay-calculator_en).
 
+## Border checks: EES and ETIAS
+
+- **EES:** since **10 April 2026**, the EU's Entry/Exit System records your entries and exits digitally instead of stamping your passport. It takes your fingerprints and photo the first time. Border officers can see your days used, so overstays are detected automatically.
+- **ETIAS:** a travel authorisation (€20) that visa-free visitors, including UK citizens, will need before travelling. As of December 2026 **it isn't in operation** and has no start date: you don't need it yet. The EU will announce the date several months in advance.
+
+[EU: Travel to Europe (EES and ETIAS)](https://travel-europe.europa.eu/index_en)
+
 ## Planning to stay longer?
 
 Staying beyond 90 days needs a visa or residence permit. Start with [Visas](visas.md) or the [planner](../planner.md).
@@ -42,5 +49,5 @@ Staying beyond 90 days needs a visa or residence permit. Start with [Visas](visa
 - [Short-stay calculator and the 90/180-day rule](https://home-affairs.ec.europa.eu/policies/schengen/border-crossing/short-stay-calculator_en) (European Commission)
 - [Schengen Borders Code, article 6](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016R0399) (EUR-Lex)
 
-!!! info "Content reviewed: 11 December 2026"
+!!! info "Content reviewed: 12 December 2026"
     We check the official sources automatically every day and update this page when they change. Tested against worked examples of the 90/180-day rule. This is not legal advice.

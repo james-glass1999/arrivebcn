@@ -121,5 +121,5 @@ Un requerimiento **no es una denegación**. Es una oportunidad para corregir alg
 - [Ley 39/2015 del procedimiento administrativo](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565) (artículos 32, 43 y 68: ampliación, notificaciones electrónicas y subsanación)
 - [Ley Orgánica 4/2000 de extranjería](https://www.boe.es/buscar/act.php?id=BOE-A-2000-544) (disposición adicional primera: plazos para resolver)
 
-!!! info "Contenido revisado: 11 de diciembre de 2026"
+!!! info "Contenido revisado: 12 de diciembre de 2026"
     Comprobamos las fuentes oficiales automáticamente cada día y actualizamos esta página cuando cambian. Las normas cambian: consulta la hoja informativa de tu autorización antes de presentar nada. Esto no es asesoramiento jurídico.

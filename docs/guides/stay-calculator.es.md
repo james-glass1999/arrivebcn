@@ -33,6 +33,13 @@ Si no eres ciudadano de la UE y aún no tienes autorización de residencia ni vi
 !!! warning "Úsala como orientación, no como garantía"
     En la frontera deciden los agentes, con sus propios registros. Si te sale un resultado cerca del límite, guarda pruebas de las fechas de tus viajes y compruébalo con la [calculadora oficial de la Comisión Europea](https://home-affairs.ec.europa.eu/policies/schengen/border-crossing/short-stay-calculator_es).
 
+## Controles en la frontera: EES y ETIAS
+
+- **EES:** desde el **10 de abril de 2026**, el Sistema de Entradas y Salidas de la UE registra tus entradas y salidas de forma digital en lugar de sellar el pasaporte. La primera vez toma tus huellas y una foto. Los agentes ven los días que has usado, así que las estancias excesivas se detectan automáticamente.
+- **ETIAS:** una autorización de viaje (20 €) que necesitarán antes de viajar quienes no necesitan visado, incluidos los británicos. A diciembre de 2026 **no está en funcionamiento** y no tiene fecha de inicio: todavía no la necesitas. La UE anunciará la fecha con varios meses de antelación.
+
+[UE: Travel to Europe (EES y ETIAS, en inglés)](https://travel-europe.europa.eu/index_en)
+
 ## ¿Quieres quedarte más tiempo?
 
 Para quedarte más de 90 días necesitas un visado o una autorización de residencia. Empieza por [Visados](visas.md) o el [planificador](../planner.md).
@@ -42,5 +49,5 @@ Para quedarte más de 90 días necesitas un visado o una autorización de reside
 - [Calculadora de estancias cortas y regla de 90/180 días](https://home-affairs.ec.europa.eu/policies/schengen/border-crossing/short-stay-calculator_es) (Comisión Europea)
 - [Código de fronteras Schengen, artículo 6](https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:32016R0399) (EUR-Lex)
 
-!!! info "Contenido revisado: 11 de diciembre de 2026"
+!!! info "Contenido revisado: 12 de diciembre de 2026"
     Comprobamos las fuentes oficiales automáticamente cada día y actualizamos esta página cuando cambian. Probada con ejemplos resueltos de la regla de 90/180 días. Esto no es asesoramiento jurídico.

@@ -8,8 +8,8 @@ Lo que necesitas depende del país que expidió tu permiso.
 
 | Permiso de | Norma |
 |---|---|
-| UE/EEE | Válido mientras esté vigente; el canje es voluntario. Si no tiene fecha de caducidad, debes renovarlo a los 2 años de fijar tu residencia. |
-| País con convenio (p. ej., Argentina, Brasil, Chile, Colombia, Marruecos, Perú, Turquía, Ucrania) | Válido 6 meses desde que obtienes la residencia; después debes canjearlo. |
+| UE/EEE | Válido mientras esté vigente; el canje es voluntario. Si no tiene fecha de caducidad, o es válido más de 15 años (coche y moto), debes renovarlo a los 2 años de fijar tu residencia. |
+| País con convenio (33 países, p. ej., Argentina, Brasil, Chile, Colombia, Georgia, Moldavia, Marruecos, Nueva Zelanda, Perú, Turquía, Ucrania) | Válido 6 meses desde que obtienes la residencia; después debes canjearlo. Consulta la [lista completa de la DGT](https://www.dgt.es/nuestros-servicios/permisos-de-conducir/permisos-extranjeros-y-de-fuerzas-y-cuerpos-de-seguridad/canjes-de-permisos/paises-con-convenio-de-canjes/). |
 | Reino Unido | Válido 6 meses desde la fecha más reciente de estas: el 16 de marzo de 2023, tu entrada en España o la obtención de la residencia. Después, canjéalo. |
 | Andorra, Corea, Japón, Suiza, Mónaco | Se pueden canjear, con requisitos administrativos adicionales. |
 | Sin convenio | No se puede canjear: necesitas sacar el permiso español (examen teórico y práctico). |
@@ -32,7 +32,7 @@ Solo se canjean permisos en formato tarjeta, y solo si los obtuviste **antes** d
     - *Rechazado:* tu país no tiene constancia de ti
 3. **Termina el canje** con tus documentos: en tu cita o en línea. Si lo iniciaste en línea y la DGT te pide terminarlo en persona, puedes ir a la oficina sin cita.
 4. **Te dan un permiso provisional** ese mismo día (válido solo en España, hasta 6 meses). Los permisos de camión y autobús necesitan examen antes.
-5. **Recibes el permiso español** por correo en unas 6 semanas.
+5. **Recibes el permiso español** por correo en unas 6 semanas. Es válido 10 años.
 
 ## Qué llevar
 
@@ -62,5 +62,5 @@ Paga en línea, en la app miDGT, con tarjeta en la Jefatura de Tráfico (no en e
 !!! warning "Atención"
     Algunos blogs dicen que el permiso británico vale 2 años. La página oficial dice 6 meses.
 
-!!! info "Contenido revisado: 7 de diciembre de 2026"
+!!! info "Contenido revisado: 12 de diciembre de 2026"
     Comprobamos las fuentes oficiales automáticamente cada día y actualizamos esta página cuando cambian. Pasos resumidos a partir de las fuentes oficiales enlazadas en esta página. Las normas cambian: consúltalas antes de pedir cita. No es asesoramiento legal.

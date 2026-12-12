@@ -74,5 +74,5 @@ After 5 years of legal residence, most people can move to long-term residence. S
 
 **More official sources:** [all information sheets by permit type](https://www.inclusion.gob.es/web/migraciones/tipos-de-autorizacion) (Ministry of Inclusion) · [permit lengths for UGE permits](https://www.inclusion.gob.es/documents/d/unidadgrandesempresas/criterio-de-gestion-dggm-2-2025_ley-14-2013_duracion-autorizaciones-de-residencia) (Ministry of Inclusion, July 2025)
 
-!!! info "Content reviewed: 11 December 2026"
+!!! info "Content reviewed: 12 December 2026"
     We check the official sources automatically every day and update this page when they change. Steps summarised from the official sources linked on this page. Rules change: check them before you book anything. This is not legal advice.

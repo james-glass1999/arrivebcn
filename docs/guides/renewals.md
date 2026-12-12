@@ -121,5 +121,5 @@ A request for documents is **not a refusal**. It is a chance to fix something, s
 - [Law 39/2015 on administrative procedure](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565) (articles 32, 43 and 68: extensions, electronic notifications and requests to fix an application)
 - [Organic Law 4/2000 on foreigners](https://www.boe.es/buscar/act.php?id=BOE-A-2000-544) (first additional provision: decision deadlines)
 
-!!! info "Content reviewed: 11 December 2026"
+!!! info "Content reviewed: 12 December 2026"
     We check the official sources automatically every day and update this page when they change. Rules change: check the information sheet for your permit before you apply. This is not legal advice.

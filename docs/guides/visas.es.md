@@ -74,5 +74,5 @@ Tras 5 años de residencia legal, la mayoría de personas puede pasar a la resid
 
 **Más fuentes oficiales:** [todas las hojas informativas por tipo de autorización](https://www.inclusion.gob.es/web/migraciones/tipos-de-autorizacion) (Ministerio de Inclusión) · [duración de las autorizaciones de la UGE](https://www.inclusion.gob.es/documents/d/unidadgrandesempresas/criterio-de-gestion-dggm-2-2025_ley-14-2013_duracion-autorizaciones-de-residencia) (Ministerio de Inclusión, julio de 2025)
 
-!!! info "Contenido revisado: 11 de diciembre de 2026"
+!!! info "Contenido revisado: 12 de diciembre de 2026"
     Comprobamos las fuentes oficiales automáticamente cada día y actualizamos esta página cuando cambian. Pasos resumidos a partir de las fuentes oficiales enlazadas en esta página. Las normas cambian: consúltalas antes de pedir cita. No es asesoramiento legal.

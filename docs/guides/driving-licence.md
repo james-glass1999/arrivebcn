@@ -8,8 +8,8 @@ What you need depends on where your licence was issued.
 
 | Licence from | Rule |
 |---|---|
-| EU/EEA | Valid while it is valid; exchange is optional. A licence with no expiry date must be renewed 2 years after you become resident. |
-| Country with an agreement (e.g. Argentina, Brazil, Chile, Colombia, Morocco, Peru, Turkey, Ukraine) | Valid for 6 months from residence, then you must exchange it. |
+| EU/EEA | Valid while it is valid; exchange is optional. A licence with no expiry date, or valid for more than 15 years (cars and motorbikes), must be renewed 2 years after you become resident. |
+| Country with an agreement (33 countries, e.g. Argentina, Brazil, Chile, Colombia, Georgia, Moldova, Morocco, New Zealand, Peru, Turkey, Ukraine) | Valid for 6 months from residence, then you must exchange it. Check the [DGT's full list](https://www.dgt.es/nuestros-servicios/permisos-de-conducir/permisos-extranjeros-y-de-fuerzas-y-cuerpos-de-seguridad/canjes-de-permisos/paises-con-convenio-de-canjes/). |
 | United Kingdom | Valid for 6 months from the latest of: 16 March 2023, your entry into Spain, or getting residence. Then exchange it. |
 | Andorra, Korea, Japan, Switzerland, Monaco | Can be exchanged, with extra administrative requirements. |
 | No agreement | Cannot be exchanged: you need a Spanish licence (theory and practical tests). |
@@ -32,7 +32,7 @@ Only plastic-card licences can be exchanged, and only if you got them **before**
     - *Rejected:* your country has no record of you
 3. **Finish the exchange** with your documents: at your appointment, or online. If the DGT asks you to finish in person after starting online, you can go to the office without an appointment.
 4. **Get a temporary licence** on the day (valid in Spain only, for up to 6 months). Lorry and bus licences need tests first.
-5. **Receive your Spanish licence** by post in about 6 weeks.
+5. **Receive your Spanish licence** by post in about 6 weeks. It is valid for 10 years.
 
 ## What to bring
 
@@ -62,5 +62,5 @@ Pay online, in the miDGT app, by card at the traffic office (no cash) or at a ba
 !!! warning "Watch out"
     Some blogs say UK licences can be used for 2 years. The official page says 6 months.
 
-!!! info "Content reviewed: 7 December 2026"
+!!! info "Content reviewed: 12 December 2026"
     We check the official sources automatically every day and update this page when they change. Steps summarised from the official sources linked on this page. Rules change: check them before you book anything. This is not legal advice.
