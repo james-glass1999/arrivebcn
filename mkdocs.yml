@@ -65,6 +65,7 @@ plugins:
             Health card (TSI): Tarjeta sanitaria (TSI)
             Renting a flat or room: Alquilar un piso o una habitación
             Schools and childcare: Colegios y guarderías
+            Getting around: Transporte y movilidad
             Free help and advice: Ayuda y asesoramiento gratuitos
 extra_javascript:
   - javascripts/contact.js
@@ -104,6 +105,7 @@ nav:
       - Health card (TSI): barcelona/health-card.md
       - Renting a flat or room: barcelona/renting.md
       - Schools and childcare: barcelona/schools.md
+      - Getting around: barcelona/transport.md
       - Free help and advice: barcelona/help.md
   - Other situations: other-situations.md
   - About: about.md

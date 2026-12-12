@@ -106,3 +106,18 @@
 - name: permit-researcher
   url: https://www.inclusion.gob.es/web/migraciones/w/68.-autorizacion-de-residencia-temporal-y-trabajo-para-investigacion
   guide: docs/guides/visas.md
+- name: tmb-fares
+  url: https://www.tmb.cat/en/barcelona-fares-metro-bus
+  guide: docs/barcelona/transport.md
+- name: t-usual-unemployed
+  url: https://t-mobilitat.cat/en/web/t-mobilitat/employment
+  guide: docs/barcelona/transport.md
+- name: t-16
+  url: https://www.barcelona.cat/internationalwelcome/en/t-16
+  guide: docs/barcelona/transport.md
+- name: bicing
+  url: https://www.barcelona.cat/internationalwelcome/en/bicing-barcelona-public-bicycle-service
+  guide: docs/barcelona/transport.md
+- name: aerobus-fares
+  url: https://aerobusbarcelona.es/fares/?lang=en
+  guide: docs/barcelona/transport.md
