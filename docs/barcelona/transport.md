@@ -168,7 +168,7 @@ Electric motorbikes you rent by the minute through an app, then leave in a parki
 |---|---|
 | [TMB App](https://www.tmb.cat/en/tmb-app-and-other-apps) | Journey planner, live bus and metro times, buy tickets and travel with your phone (T-mobilitat) |
 | [T-mobilitat](https://t-mobilitat.atm.cat/en/web/t-mobilitat/personalised-card) | Manage your T-mobilitat account, profiles and top-ups |
-| [Smou](https://www.barcelona.cat/internationalwelcome/en/need/get-about-city/smou-app) | Bicing, on-street parking and electric car charging (Barcelona City Council's app) |
+| [Smou](https://www.smou.cat/en) | Bicing, on-street parking and electric car charging (Barcelona City Council's app) |
 | [Aerobús](https://aerobusbarcelona.es/fares/?lang=en) | Airport bus tickets |
 | [FreeNow](https://www.free-now.com/) · [Cabify](https://cabify.com/) · [Uber](https://www.uber.com/) · [Bolt](https://bolt.eu/) | Book a taxi or a private-hire car |
 | [Acciona](https://movilidad.acciona.com/) · [Cooltra](https://www.cooltra.com/) · [Yego](https://www.rideyego.com/) | Motorbike sharing |

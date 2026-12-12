@@ -168,7 +168,7 @@ Son motos eléctricas que alquilas por minutos desde una app y después dejas en
 |---|---|
 | [TMB App](https://www.tmb.cat/en/tmb-app-and-other-apps) | Planificar trayectos, ver en tiempo real cuándo llega el bus o el metro, comprar títulos y viajar con el móvil (T-mobilitat) |
 | [T-mobilitat](https://t-mobilitat.atm.cat/en/web/t-mobilitat/personalised-card) | Gestionar tu cuenta T-mobilitat, tus perfiles y las recargas |
-| [Smou](https://www.barcelona.cat/internationalwelcome/en/need/get-about-city/smou-app) | Bicing, aparcamiento en la calle y recarga de coches eléctricos (app del Ayuntamiento de Barcelona) |
+| [Smou](https://www.smou.cat/en) | Bicing, aparcamiento en la calle y recarga de coches eléctricos (app del Ayuntamiento de Barcelona) |
 | [Aerobús](https://aerobusbarcelona.es/fares/?lang=en) | Billetes del bus del aeropuerto |
 | [FreeNow](https://www.free-now.com/) · [Cabify](https://cabify.com/) · [Uber](https://www.uber.com/) · [Bolt](https://bolt.eu/) | Pedir un taxi o un VTC |
 | [Acciona](https://movilidad.acciona.com/) · [Cooltra](https://www.cooltra.com/) · [Yego](https://www.rideyego.com/) | Motosharing |
