@@ -9,8 +9,8 @@ Tu tarjeta sanitaria individual del sistema público de salud de Cataluña (CatS
 ## Antes de empezar
 
 - Empadrónate en el [padrón](padron.md).
-- **Si cotizas a la Seguridad Social** (por cuenta ajena o como autónomo), tienes derecho a la asistencia sanitaria automáticamente desde el día siguiente.
-- **Si no cotizas:** primero necesitas el reconocimiento del derecho a la asistencia sanitaria. Los extranjeros no asegurados necesitan 3 meses empadronados e ingresos por debajo de un límite.
+- **Si cotizas a la Seguridad Social** (por cuenta ajena o como autónomo), tienes derecho a la sanidad pública gracias a tu alta.
+- **Si no cotizas:** primero necesitas el reconocimiento del derecho a la asistencia sanitaria. Los extranjeros residentes que no están asegurados necesitan **3 meses seguidos empadronados** en Cataluña, justo antes de pedirlo, e ingresos inferiores a la **renta mínima de inserción**. Las embarazadas, los menores y quienes solicitan protección internacional no tienen que acreditar ingresos. Su tarjeta («acceso de segundo nivel») se **renueva cada año**.
 
 !!! tip "Solicítalo en línea aquí"
     - **Pide tu tarjeta en línea:** [Tarjeta sanitaria (TSI), trámites de la Generalitat](https://tramits.gencat.cat/es/tramits/tramits-temes/8144_-_Targeta_sanitaria_individual_TSI)
@@ -37,8 +37,9 @@ Tu tarjeta sanitaria individual del sistema público de salud de Cataluña (CatS
 
 - Solicitud firmada
 - DNI, NIE o pasaporte
-- Volante de empadronamiento de los últimos 3 meses
-- Copia del documento de afiliación a la Seguridad Social
+- Volante de empadronamiento de los últimos 3 meses, o autoriza a CatSalut a consultarlo en línea
+- **Si cotizas:** copia del documento de afiliación a la Seguridad Social
+- **Si no estás asegurado:** un documento de la Seguridad Social (INSS) que acredite que no lo estás, y una acreditación de que tus ingresos están por debajo del límite (certificado o declaración firmada)
 
 ## Coste y plazos
 
@@ -48,5 +49,5 @@ Gratis (los duplicados cuestan 10 €). Unas 2–3 semanas por correo. Atención
 
 *También se busca como: TSI, tarjeta sanitaria, targeta sanitaria, CAP, médico de cabecera.*
 
-!!! info "Contenido revisado: 7 de diciembre de 2026"
+!!! info "Contenido revisado: 12 de diciembre de 2026"
     Comprobamos las fuentes oficiales automáticamente cada día y actualizamos esta página cuando cambian. Pasos resumidos a partir de la fuente oficial enlazada en esta página. Las normas cambian: consúltala antes de pedir cita. No es asesoramiento legal.

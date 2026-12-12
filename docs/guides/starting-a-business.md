@@ -61,7 +61,7 @@ If you receive the **contributory unemployment benefit** (the paro you earned by
 SEPE pays the benefit you have left in advance, to invest in your business and/or to pay your monthly autónomo fees.
 
 - **You need:** at least **3 months of benefit left** on the day you apply, and no lump sum taken in the last 4 years.
-- **Order:** apply to SEPE **first**, then register as autónomo or join the company. Once you've applied, you can register without waiting for SEPE's decision.
+- **Order:** apply to SEPE **first**, then register as autónomo or join the company. Once you've applied, you can register without waiting for SEPE's decision. Your start date must be after your application, and you must start within a month of SEPE's decision.
 - **Up to 15%** can be spent on advice, training and information for your business.
 - **Not available** if, in the 24 months before, you combined self-employment with your benefit (option B).
 
@@ -88,7 +88,7 @@ If you're not an EU, EEA or Swiss citizen, you need a **residence permit that al
 | Apply from abroad | At the Spanish consulate where you live | Online with the UGE, then a visa at the consulate | At the Spanish consulate where you live |
 | Apply from Spain | Only after at least 1 year living here legally as a resident or student | Online with the UGE, if you're here legally | Online with the UGE, if you're here legally |
 | Decision | Within 3 months | Within 20 days | Within 20 days |
-| First permit lasts | Generally 1 year | 3 years, then 2-year renewals | 3 years, then 2-year renewals |
+| First permit lasts | Generally 1 year | 3 years, then 2-year renewals | Visa from a consulate: 1 year. Permit applied for from Spain: up to 3 years. Renewals: 2 years |
 | Fees | Residence €10.94; work fee up to €203.84 (exempt below €30,000 income last year) | €73.26 for the permit; visa usually €60 | €73.26 for the permit; visa usually €60 |
 
 !!! tip "Apply online here"
@@ -136,5 +136,5 @@ If you're not an EU, EEA or Swiss citizen, you need a **residence permit that al
 
 *Also known as: capitalizacion, pago unico, paro, unemployment benefit, company, sociedad limitada, SL.*
 
-!!! info "Content reviewed: 10 December 2026"
+!!! info "Content reviewed: 12 December 2026"
     We check the official sources automatically every day and update this page when they change. Steps summarised from the official sources linked on this page. Rules on benefits and companies change: confirm your case with SEPE or Barcelona Activa. This is not legal or financial advice.

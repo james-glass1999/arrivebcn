@@ -56,9 +56,9 @@ Freelancers register twice, **before** they start working: first with the tax ag
     Barcelona's English guide and many blogs still tell you to use Form 037. It was [abolished in February 2025](https://sede.agenciatributaria.gob.es/Sede/ayuda/calendario-contribuyente/calendario-contribuyente-2026/informacion-sobre-presentacion-modelos-no-periodicos/modelo-036.html): use Modelo 036.
 
 !!! warning "Low income does not mean no registration"
-    Earning less than the minimum wage does not automatically exempt you. What matters is whether the activity is regular. Receiving unemployment benefit? Check with SEPE before you register: you may be able to keep it, but only if you apply within 15 working days.
+    Earning less than the minimum wage does not automatically exempt you. What matters is whether the activity is regular. Receiving unemployment benefit? Check with SEPE before you register: you may be able to keep it, but only if you apply within 15 days of starting your activity (see [Starting a business](starting-a-business.md#3-using-your-unemployment-benefit-paro)).
 
 *Also known as: autonomo, self-employed, freelancer, freelance, sole trader, RETA.*
 
-!!! info "Content reviewed: 7 December 2026"
+!!! info "Content reviewed: 12 December 2026"
     We check the official sources automatically every day and update this page when they change. Steps summarised from the official sources linked on this page. Rules change: check them before you book anything. This is not legal advice.

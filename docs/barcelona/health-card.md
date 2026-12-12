@@ -9,8 +9,8 @@ Your individual health card for Catalonia's public health service (CatSalut). Yo
 ## Before you start
 
 - Register on the [padrón](padron.md).
-- **If you pay into Social Security** (employee or autónomo), your right to healthcare is automatic from the next day.
-- **If you don't:** you first need recognition of your right to healthcare. Non-insured foreigners need 3 months on the padrón and income below a set threshold.
+- **If you pay into Social Security** (employee or autónomo), you're entitled to public healthcare through your registration.
+- **If you don't:** you first need your right to healthcare recognised. Foreign residents who aren't insured need **3 months in a row on the padrón** in Catalonia, right before applying, and income below the **minimum insertion income** (renda mínima d'inserció). Pregnant women, children and people applying for international protection don't need to prove income. Their card ("second-level access") must be **renewed every year**.
 
 !!! tip "Apply online here"
     - **Request your card online:** [CatSalut health card (TSI), Generalitat procedures](https://tramits.gencat.cat/en/tramits/tramits-temes/8144_-_Targeta_sanitaria_individual_TSI)
@@ -37,8 +37,9 @@ Your individual health card for Catalonia's public health service (CatSalut). Yo
 
 - Signed application form
 - DNI, NIE or passport
-- Padrón certificate issued in the last 3 months
-- Copy of your Social Security membership document
+- Padrón certificate issued in the last 3 months, or authorise CatSalut to check it online
+- **If you pay into Social Security:** a copy of your Social Security membership document
+- **If you're not insured:** a document from Social Security (INSS) showing you aren't insured, and proof that your income is below the limit (a certificate or signed declaration)
 
 ## Cost and time
 
@@ -48,5 +49,5 @@ Free (replacement cards: €10). About 2–3 weeks by post. Help in English: 061
 
 *Also known as: TSI, tarjeta sanitaria, targeta sanitaria, health insurance card, CAP, doctor.*
 
-!!! info "Content reviewed: 7 December 2026"
+!!! info "Content reviewed: 12 December 2026"
     We check the official sources automatically every day and update this page when they change. Steps summarised from the official source linked on this page. Rules change: check it before you book anything. This is not legal advice.

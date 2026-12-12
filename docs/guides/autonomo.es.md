@@ -56,9 +56,9 @@ Los autónomos se dan de alta dos veces, **antes** de empezar a trabajar: primer
     La guía en inglés de Barcelona y muchos blogs siguen diciendo que se use el modelo 037. Se [suprimió en febrero de 2025](https://sede.agenciatributaria.gob.es/Sede/ayuda/calendario-contribuyente/calendario-contribuyente-2026/informacion-sobre-presentacion-modelos-no-periodicos/modelo-036.html): usa el modelo 036.
 
 !!! warning "Ingresar poco no te exime del alta"
-    Ganar menos del salario mínimo no te exime automáticamente. Lo que cuenta es si la actividad es habitual. ¿Cobras el paro? Consulta al SEPE antes de darte de alta: puede que puedas mantenerlo, pero solo si lo solicitas en los 15 días hábiles siguientes.
+    Ganar menos del salario mínimo no te exime automáticamente. Lo que cuenta es si la actividad es habitual. ¿Cobras el paro? Consulta al SEPE antes de darte de alta: puede que puedas mantenerlo, pero solo si lo solicitas en los 15 días siguientes al inicio de la actividad (consulta [Montar un negocio](starting-a-business.md)).
 
 *También se busca como: autonomo, trabajador por cuenta propia, freelance, RETA.*
 
-!!! info "Contenido revisado: 7 de diciembre de 2026"
+!!! info "Contenido revisado: 12 de diciembre de 2026"
     Comprobamos las fuentes oficiales automáticamente cada día y actualizamos esta página cuando cambian. Pasos resumidos a partir de las fuentes oficiales enlazadas en esta página. Las normas cambian: consúltalas antes de pedir cita. No es asesoramiento legal.

@@ -61,7 +61,7 @@ Si cobras la **prestación contributiva** (el paro que generaste trabajando, no 
 El SEPE te adelanta la prestación que te queda, para invertirla en tu negocio y/o pagar tus cuotas mensuales de autónomo.
 
 - **Necesitas:** que te queden **al menos 3 meses de prestación** el día de la solicitud, y no haber cobrado un pago único en los últimos 4 años.
-- **Orden:** pide primero el pago único al **SEPE** y después date de alta como autónomo o incorpórate a la sociedad. Una vez presentada la solicitud, puedes darte de alta sin esperar a la resolución.
+- **Orden:** pide primero el pago único al **SEPE** y después date de alta como autónomo o incorpórate a la sociedad. Una vez presentada la solicitud, puedes darte de alta sin esperar a la resolución. La fecha de alta debe ser posterior a la solicitud, y tienes que empezar la actividad en el mes siguiente a la resolución del SEPE.
 - **Hasta el 15 %** puede destinarse a asesoramiento, formación e información sobre tu actividad.
 - **No disponible** si en los 24 meses anteriores compatibilizaste el trabajo por cuenta propia con la prestación (opción B).
 
@@ -88,7 +88,7 @@ Si no eres ciudadano de la UE, el EEE o Suiza, necesitas una **autorización de 
 | Solicitud desde fuera | En el consulado de España donde vives | En línea ante la UGE y después el visado en el consulado | En el consulado de España donde vives |
 | Solicitud desde España | Solo tras al menos 1 año viviendo aquí de forma regular como residente o estudiante | En línea ante la UGE, si estás aquí de forma regular | En línea ante la UGE, si estás aquí de forma regular |
 | Resolución | En 3 meses | En 20 días | En 20 días |
-| Duración inicial | En general, 1 año | 3 años, y renovaciones de 2 | 3 años, y renovaciones de 2 |
+| Duración inicial | En general, 1 año | 3 años, y renovaciones de 2 | Visado del consulado: 1 año. Autorización pedida desde España: hasta 3 años. Renovaciones de 2 años |
 | Tasas | Residencia 10,94 €; trabajo hasta 203,84 € (exento con ingresos inferiores a 30.000 € el último año) | 73,26 € la autorización; el visado suele costar 60 € | 73,26 € la autorización; el visado suele costar 60 € |
 
 !!! tip "Solicítalo en línea aquí"
@@ -136,5 +136,5 @@ Si no eres ciudadano de la UE, el EEE o Suiza, necesitas una **autorización de 
 
 *También se busca como: capitalizacion, pago unico, paro, sociedad limitada, SL, emprender.*
 
-!!! info "Contenido revisado: 10 de diciembre de 2026"
+!!! info "Contenido revisado: 12 de diciembre de 2026"
     Comprobamos las fuentes oficiales automáticamente cada día y actualizamos esta página cuando cambian. Pasos resumidos a partir de las fuentes oficiales enlazadas en esta página. Las normas sobre prestaciones y sociedades cambian: confirma tu caso con el SEPE o con Barcelona Activa. No es asesoramiento legal ni financiero.
