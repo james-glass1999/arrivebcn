@@ -21,6 +21,7 @@ These sites block automated checkers, so they are excluded from the daily check.
 - https://revista.seg-social.es/-/guia-para-darte-de-alta-en-la-seguridad-social-como-trabajador-autonomo (autónomo guide)
 - https://www.interior.gob.es/opencms/gl/detalle/articulo/La-Policia-Nacional-desarticula-un-grupo-criminal-dedicado-a-estafar-con-la-venta-de-citas-falsas-para-tramites-de-extranjeria/ (appointment guide)
 - https://www.linkedin.com/company/arrivebcn/ (footer and About page; LinkedIn blocks automated checkers)
+- https://www.amb.cat/en/web/mobilitat/mitjans-transport/moto-compartida (Getting around guide, motorbike sharing; AMB returns 403 to automated checkers)
 
 ## Official-page change check
 
