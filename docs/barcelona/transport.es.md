@@ -1,10 +1,10 @@
 ---
-description: "Moverse por Barcelona: qué tarjeta comprar (T-casual, T-usual, T-jove, T-16), la T-mobilitat, descuentos, cómo llegar desde el aeropuerto, Bicing, motosharing y normas del patinete eléctrico."
+description: "Moverse por Barcelona: qué tarjeta comprar (T-casual, T-usual, T-jove, T-16), la T-mobilitat, descuentos, el aeropuerto, taxis y apps, Bicing, motosharing y patinetes."
 ---
 
 # Transporte y movilidad
 
-En Barcelona, el metro, el autobús, el tranvía, FGC y los trenes de Rodalies comparten un mismo sistema de tarifas: compras un título y puedes hacer transbordo entre ellos. Esta página explica qué título comprar, cómo funciona la tarjeta T-mobilitat, qué descuentos puedes conseguir al llegar, cómo ir desde el aeropuerto y qué opciones hay en bici, moto y patinete.
+En Barcelona, el metro, el autobús, el tranvía, FGC y los trenes de Rodalies comparten un mismo sistema de tarifas: compras un título y puedes hacer transbordo entre ellos. Esta página explica qué título comprar, cómo funciona la tarjeta T-mobilitat, qué descuentos puedes conseguir al llegar, cómo ir desde el aeropuerto, cómo funcionan los taxis y las apps de transporte, y qué opciones hay en bici, moto y patinete.
 
 !!! tip "Respuesta rápida"
     - **Primeros días, o si viajas unas cuantas veces por semana:** una **T-casual** (10 viajes, 13 €).
@@ -93,12 +93,43 @@ El aeropuerto de Barcelona-El Prat tiene dos terminales, la **T1** y la **T2**, 
 | **Tren R2 Nord** (Rodalies) | Solo T2 | 2,90 €, o 1 viaje de la T-casual | Unos 20 min hasta Sants | La opción más barata, cada 30 minutos. Desde la T1, coge la lanzadera gratuita a la T2. |
 | **Bus 46** | T1 y T2 | 2,90 €, o 1 viaje de la T-casual | Más de 40 min hasta plaza Espanya | Barato pero lento, con paradas. |
 | **Bus nocturno N17 / N18** | N17 desde la T1; N18 desde la T1 y la T2 | 2,90 €, o 1 viaje de la T-casual | Varía | Para cuando ya no circulan el metro ni el tren. |
-| **Taxi** | T1 y T2 | Taxímetro; mínimo 21 € | 20–35 min | Suplemento de aeropuerto de 4,60 €. En las paradas solo esperan los taxis oficiales negros y amarillos. |
+| **Taxi** | T1 y T2 | Taxímetro; mínimo 21 € | 20–35 min | Suplemento de aeropuerto de 4,60 €. En las paradas solo esperan los taxis oficiales negros y amarillos. Consulta [Taxis](#taxis-y-apps-de-transporte). |
 
 !!! tip "Consejo"
     **¿Llegas a la T2 con una T-casual?** Coge el tren R2 Nord: el viaje te sale por unos 1,30 €. La **T-dia** incluye una ida y vuelta desde las estaciones de metro del aeropuerto, y la **T-usual** también sirve allí.
 
 [TMB: metro al aeropuerto](https://www.tmb.cat/en/visit-barcelona/public-transport/metro-airport) · [Tarifas del Aerobús](https://aerobusbarcelona.es/fares/?lang=en) · [AMB: tarifas oficiales del taxi](https://taxi.amb.cat/en/usuaris/tarifes-del-taxi)
+
+## Taxis y apps de transporte
+
+### Taxis oficiales
+
+Los taxis oficiales de Barcelona son **negros y amarillos**. Una **luz verde** en el techo indica que el taxi está libre. Puedes pararlo en la calle (mejor en un chaflán), cogerlo en una parada o pedirlo por app o por teléfono. En una parada puedes elegir el taxi que quieras.
+
+**Tarifas 2026** (con taxímetro, área metropolitana de Barcelona):
+
+| Tarifa | Cuándo | Precio |
+|---|---|---|
+| **T-1** | Días laborables, de 8 a 20 h | Bajada de bandera de 2,80 € + 1,35 € por km |
+| **T-2** | Días laborables de 20 a 8 h, sábados, domingos y festivos | Bajada de bandera de 2,80 € + 1,66 € por km |
+| **T-3** (pedido por app) | Precio cerrado, acordado antes del viaje | Desde 8 € |
+| Tiempo de espera | Siempre | 27,75 € la hora |
+
+**Suplementos:** aeropuerto o puerto de cruceros 4,60 € · estación de Sants (solo salida) 2,55 € · Fira Gran Via (solo salida) 3,30 € · de 5 a 8 pasajeros 4,60 € · noches del 23 de junio, 24 de diciembre y 31 de diciembre 4,60 €. Desde el aeropuerto, la **tarifa mínima es de 21 €**, suplementos incluidos.
+
+**Consejos:**
+
+- Puedes **pagar con tarjeta**. Si no llevas efectivo, avísalo antes de empezar el trayecto.
+- **Pide el recibo**: lo necesitarás si quieres reclamar o si te dejas algo en el taxi.
+- **Reclamaciones:** dirígete al Instituto Metropolitano del Taxi (IMET) por internet, con la fecha, la hora y el número de licencia del taxi. [Quejas y denuncias](https://infotaxi.amb.cat/queixes-o-denuncies) · [Objetos perdidos](https://taxi.amb.cat/en/usuaris/objectes-perduts)
+
+### Apps de VTC (Uber, Cabify, Bolt)
+
+Puedes **pedir un taxi oficial** con apps como **FreeNow**, **Cabify** y **Uber**. Pagas la tarifa oficial del taxímetro, o el precio cerrado T-3 cuando la app lo ofrece.
+
+Uber, Cabify y Bolt también ofrecen **coches VTC** (vehículos con conductor). En el área de Barcelona **hay que reservarlos con antelación**: no pueden recogerte en la calle ni en una parada, así que cuenta con una pequeña espera. Una nueva ley catalana del taxi que se tramita en el Parlament en 2026 reduciría las licencias de VTC con el tiempo, así que la oferta puede cambiar.
+
+[AMB: tarifas oficiales del taxi](https://taxi.amb.cat/en/usuaris/tarifes-del-taxi)
 
 ## Bici, moto y patinete
 
@@ -131,7 +162,20 @@ Son motos eléctricas que alquilas por minutos desde una app y después dejas en
 
 [Ayuntamiento de Barcelona: seguro obligatorio del patinete (en catalán)](https://ajuntament.barcelona.cat/seguretatiprevencio/ca/noticies/en-marxa-el-tramit-obligatori-per-assegurar-els-patinets-electrics-1597442)
 
+## Apps útiles
+
+| App | Para qué |
+|---|---|
+| [TMB App](https://www.tmb.cat/en/tmb-app-and-other-apps) | Planificar trayectos, ver en tiempo real cuándo llega el bus o el metro, comprar títulos y viajar con el móvil (T-mobilitat) |
+| [T-mobilitat](https://t-mobilitat.atm.cat/en/web/t-mobilitat/personalised-card) | Gestionar tu cuenta T-mobilitat, tus perfiles y las recargas |
+| [Smou](https://www.barcelona.cat/internationalwelcome/en/need/get-about-city/smou-app) | Bicing, aparcamiento en la calle y recarga de coches eléctricos (app del Ayuntamiento de Barcelona) |
+| [Aerobús](https://aerobusbarcelona.es/fares/?lang=en) | Billetes del bus del aeropuerto |
+| [FreeNow](https://www.free-now.com/) · [Cabify](https://cabify.com/) · [Uber](https://www.uber.com/) · [Bolt](https://bolt.eu/) | Pedir un taxi o un VTC |
+| [Acciona](https://movilidad.acciona.com/) · [Cooltra](https://www.cooltra.com/) · [Yego](https://www.rideyego.com/) | Motosharing |
+
+Todas se descargan gratis en iPhone y Android. Los enlaces llevan a la web oficial de cada app.
+
 **Fuentes oficiales:** [TMB: billetes y tarifas](https://www.tmb.cat/en/barcelona-fares-metro-bus) · [TMB: cómo usar la T-mobilitat](https://tmb.cat/en/customer-services/user-guide/how-to-use-t-mobilitat) · [T-mobilitat: tarjeta personalizada](https://t-mobilitat.atm.cat/en/web/t-mobilitat/personalised-card) · [T-mobilitat: T-usual bonificada](https://t-mobilitat.cat/en/web/t-mobilitat/employment) · [Barcelona International Welcome: T-16](https://www.barcelona.cat/internationalwelcome/en/t-16) · [Barcelona International Welcome: Bicing](https://www.barcelona.cat/internationalwelcome/en/bicing-barcelona-public-bicycle-service) · [AMB: tarifas del taxi](https://taxi.amb.cat/en/usuaris/tarifes-del-taxi)
 
 !!! info "Contenido revisado: 12 de diciembre de 2026"
-    Revisamos las fuentes oficiales automáticamente cada día y actualizamos esta página cuando cambian. Los precios cambian cada enero: consulta las tarifas oficiales antes de comprar. Los precios del motosharing son aproximados y los fija cada empresa. Esto no es asesoramiento legal.
+    Revisamos las fuentes oficiales automáticamente cada día y actualizamos esta página cuando cambian. Los precios cambian cada enero: consulta las tarifas oficiales antes de comprar. Los precios del motosharing y de las apps son aproximados y los fija cada empresa. Esto no es asesoramiento legal.

@@ -1,10 +1,10 @@
 ---
-description: "Getting around Barcelona: which travel card to buy (T-casual, T-usual, T-jove, T-16), T-mobilitat, discounts, getting from the airport, Bicing, motorbike sharing and e-scooter rules."
+description: "Getting around Barcelona: which travel card to buy (T-casual, T-usual, T-jove, T-16), T-mobilitat, discounts, the airport, taxis and apps, Bicing, motorbike sharing and e-scooters."
 ---
 
 # Getting around
 
-Barcelona's metro, buses, trams, FGC and Rodalies trains all use one fare system. You buy one ticket and can change between them. This page explains which ticket to buy, the T-mobilitat card, the discounts newcomers can get, how to get from the airport, and bikes, motorbikes and e-scooters.
+Barcelona's metro, buses, trams, FGC and Rodalies trains all use one fare system. You buy one ticket and can change between them. This page explains which ticket to buy, the T-mobilitat card, the discounts newcomers can get, how to get from the airport, taxis and ride-hailing apps, and bikes, motorbikes and e-scooters.
 
 !!! tip "Quick answer"
     - **First days, or travelling a few times a week:** a **T-casual** (10 trips, €13).
@@ -93,12 +93,43 @@ Barcelona–El Prat has two terminals, **T1** and **T2**. A free shuttle bus lin
 | **Train R2 Nord** (Rodalies) | T2 only | €2.90, or 1 T-casual trip | About 20 min to Sants | Cheapest option, every 30 minutes. From T1, take the free shuttle to T2. |
 | **Bus 46** | T1 and T2 | €2.90, or 1 T-casual trip | 40+ min to Plaça Espanya | Cheap but slow, with stops. |
 | **Night bus N17 / N18** | N17 from T1; N18 from T1 and T2 | €2.90, or 1 T-casual trip | Varies | For when the metro and trains have stopped. |
-| **Taxi** | T1 and T2 | Metered; €21 minimum | 20–35 min | €4.60 airport supplement. Only official black-and-yellow taxis wait at the ranks. |
+| **Taxi** | T1 and T2 | Metered; €21 minimum | 20–35 min | €4.60 airport supplement. Only official black-and-yellow taxis wait at the ranks. See [Taxis](#taxis-and-ride-hailing-apps). |
 
 !!! tip "Tip"
     **Arriving at T2 with a T-casual?** Take the R2 Nord train: one trip costs you about €1.30. The **T-dia** includes one return trip from the airport metro stations, and the **T-usual** works there too.
 
 [TMB: metro to the airport](https://www.tmb.cat/en/visit-barcelona/public-transport/metro-airport) · [Aerobús fares](https://aerobusbarcelona.es/fares/?lang=en) · [AMB: official taxi fares](https://taxi.amb.cat/en/usuaris/tarifes-del-taxi)
+
+## Taxis and ride-hailing apps
+
+### Official taxis
+
+Barcelona's official taxis are **black and yellow**. A **green light** on the roof means the taxi is free. You can hail one in the street (corners are best), take one from a taxi rank, or book through an app or by phone. At a rank you can choose which taxi to take.
+
+**2026 fares** (metered, Barcelona metropolitan area):
+
+| Fare | When | Price |
+|---|---|---|
+| **T-1** | Weekdays, 8 am to 8 pm | €2.80 flag fall + €1.35 per km |
+| **T-2** | Weekdays 8 pm to 8 am, Saturdays, Sundays and public holidays | €2.80 flag fall + €1.66 per km |
+| **T-3** (booked in an app) | Fixed price, agreed before you travel | From €8 |
+| Waiting time | Any time | €27.75 an hour |
+
+**Extra charges:** airport or cruise port €4.60 · Sants station (pick-up only) €2.55 · Fira Gran Via (pick-up only) €3.30 · 5 to 8 passengers €4.60 · the nights of 23 June, 24 December and 31 December €4.60. From the airport the **minimum fare is €21**, with extras included.
+
+**Tips:**
+
+- You can **pay by card**. Say so before you set off if you have no cash.
+- **Ask for a receipt** (*rebut* / *recibo*). You'll need it if you want to complain or if you leave something behind.
+- **Complaints:** contact the Metropolitan Taxi Institute (IMET) online, with the date, time and the taxi's licence number. [Complaints](https://infotaxi.amb.cat/queixes-o-denuncies) · [Lost property](https://taxi.amb.cat/en/usuaris/objectes-perduts)
+
+### Ride-hailing apps (Uber, Cabify, Bolt)
+
+You can **book an official taxi** through apps such as **FreeNow**, **Cabify** and **Uber**. The fare is the official metered fare, or the fixed T-3 price when the app offers it.
+
+Uber, Cabify and Bolt also offer **private-hire cars** (VTC). In the Barcelona area these **must be booked in advance**: they can't pick you up from the street or a rank, so expect a short wait. A new Catalan taxi law going through Parliament in 2026 would reduce VTC licences over time, so availability may change.
+
+[AMB: official taxi fares](https://taxi.amb.cat/en/usuaris/tarifes-del-taxi)
 
 ## Bikes, motorbikes and e-scooters
 
@@ -131,7 +162,20 @@ Electric motorbikes you rent by the minute through an app, then leave in a parki
 
 [Barcelona City Council: compulsory e-scooter insurance (Catalan)](https://ajuntament.barcelona.cat/seguretatiprevencio/ca/noticies/en-marxa-el-tramit-obligatori-per-assegurar-els-patinets-electrics-1597442)
 
+## Useful apps
+
+| App | What for |
+|---|---|
+| [TMB App](https://www.tmb.cat/en/tmb-app-and-other-apps) | Journey planner, live bus and metro times, buy tickets and travel with your phone (T-mobilitat) |
+| [T-mobilitat](https://t-mobilitat.atm.cat/en/web/t-mobilitat/personalised-card) | Manage your T-mobilitat account, profiles and top-ups |
+| [Smou](https://www.barcelona.cat/internationalwelcome/en/need/get-about-city/smou-app) | Bicing, on-street parking and electric car charging (Barcelona City Council's app) |
+| [Aerobús](https://aerobusbarcelona.es/fares/?lang=en) | Airport bus tickets |
+| [FreeNow](https://www.free-now.com/) · [Cabify](https://cabify.com/) · [Uber](https://www.uber.com/) · [Bolt](https://bolt.eu/) | Book a taxi or a private-hire car |
+| [Acciona](https://movilidad.acciona.com/) · [Cooltra](https://www.cooltra.com/) · [Yego](https://www.rideyego.com/) | Motorbike sharing |
+
+All of these are free to download on iPhone and Android. The links go to each app's official website.
+
 **Official sources:** [TMB: tickets and fares](https://www.tmb.cat/en/barcelona-fares-metro-bus) · [TMB: how to use T-mobilitat](https://tmb.cat/en/customer-services/user-guide/how-to-use-t-mobilitat) · [T-mobilitat: personalised card](https://t-mobilitat.atm.cat/en/web/t-mobilitat/personalised-card) · [T-mobilitat: discounted T-usual](https://t-mobilitat.cat/en/web/t-mobilitat/employment) · [Barcelona International Welcome: T-16](https://www.barcelona.cat/internationalwelcome/en/t-16) · [Barcelona International Welcome: Bicing](https://www.barcelona.cat/internationalwelcome/en/bicing-barcelona-public-bicycle-service) · [AMB: taxi fares](https://taxi.amb.cat/en/usuaris/tarifes-del-taxi)
 
 !!! info "Content reviewed: 12 December 2026"
-    We check the official sources automatically every day and update this page when they change. Prices change every January: check the official fares before you buy. Motosharing prices are approximate and set by each company. This is not legal advice.
+    We check the official sources automatically every day and update this page when they change. Prices change every January: check the official fares before you buy. Motosharing and app prices are approximate and set by each company. This is not legal advice.
