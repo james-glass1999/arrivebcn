@@ -38,7 +38,7 @@ If you are not an EU citizen and you don't yet have a Spanish residence permit o
 - **EES:** since **10 April 2026**, the EU's Entry/Exit System records your entries and exits digitally instead of stamping your passport. It takes your fingerprints and photo the first time. Border officers can see your days used, so overstays are detected automatically.
 - **ETIAS:** a travel authorisation (€20) that visa-free visitors, including UK citizens, will need before travelling. As of December 2026 **it isn't in operation** and has no start date: you don't need it yet. The EU will announce the date several months in advance.
 
-[EU: Travel to Europe (EES and ETIAS)](https://travel-europe.europa.eu/index_en)
+[European Commission: Entry/Exit System](https://home-affairs.ec.europa.eu/policies/schengen/smart-borders/entry-exit-system_en)
 
 ## Planning to stay longer?
 

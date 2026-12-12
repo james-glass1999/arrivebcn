@@ -38,7 +38,7 @@ Si no eres ciudadano de la UE y aún no tienes autorización de residencia ni vi
 - **EES:** desde el **10 de abril de 2026**, el Sistema de Entradas y Salidas de la UE registra tus entradas y salidas de forma digital en lugar de sellar el pasaporte. La primera vez toma tus huellas y una foto. Los agentes ven los días que has usado, así que las estancias excesivas se detectan automáticamente.
 - **ETIAS:** una autorización de viaje (20 €) que necesitarán antes de viajar quienes no necesitan visado, incluidos los británicos. A diciembre de 2026 **no está en funcionamiento** y no tiene fecha de inicio: todavía no la necesitas. La UE anunciará la fecha con varios meses de antelación.
 
-[UE: Travel to Europe (EES y ETIAS, en inglés)](https://travel-europe.europa.eu/index_en)
+[Comisión Europea: Sistema de Entradas y Salidas (en inglés)](https://home-affairs.ec.europa.eu/policies/schengen/smart-borders/entry-exit-system_en)
 
 ## ¿Quieres quedarte más tiempo?
 
