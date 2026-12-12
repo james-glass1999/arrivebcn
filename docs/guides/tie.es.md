@@ -38,7 +38,7 @@ La TIE es la tarjeta física de los residentes de fuera de la UE. Muestra tu NIE
 ## Qué llevar
 
 - Formulario de solicitud (dos copias, firmadas)
-- Pasaporte con el sello de entrada
+- Pasaporte. ¿Entraste antes del 10 de abril de 2026? Debe llevar el sello de entrada. Desde entonces, las entradas se registran de forma digital en el Sistema de Entradas y Salidas de la UE en lugar de sellarse, así que guarda la tarjeta de embarque o el billete como prueba de la fecha de entrada.
 - Justificante del pago de la tasa
 - Foto de carné reciente, en color y con fondo blanco
 - Uno de estos: volante de empadronamiento o copia de la resolución que te concede la autorización (los perfiles MI-TIE no necesitan el padrón). Para un duplicado: la denuncia o la tarjeta dañada.
@@ -58,5 +58,5 @@ La TIE es la tarjeta física de los residentes de fuera de la UE. Muestra tu NIE
 
 **Fuente oficial:** [Barcelona International Welcome: TIE](https://www.barcelona.cat/internationalwelcome/en/identity-card-foreign-nationals-tie) (en inglés)
 
-!!! info "Contenido revisado: 11 de diciembre de 2026"
+!!! info "Contenido revisado: 12 de diciembre de 2026"
     Comprobamos las fuentes oficiales automáticamente cada día y actualizamos esta página cuando cambian. Pasos resumidos a partir de la fuente oficial enlazada en esta página. Las normas cambian: consúltala antes de pedir cita. No es asesoramiento legal.

@@ -21,7 +21,8 @@ Barcelona is one of Spain's hardest places to rent, and newcomers are a favourit
 |---|---|
 | Deposit (fianza) | **1 month's rent**, by law |
 | Extra guarantee | **Up to 2 months' rent** more, in cash or as a bank guarantee |
-| Agency fees | **Paid by the landlord**, never by you |
+| Agency and contract costs | **Paid by the landlord**, never by you, directly or indirectly |
+| Rent-default insurance | **Can't be required** of you |
 | First month's rent | Usually paid at signing |
 
 So at signing you should never pay more than **3 months of guarantees plus the first month's rent**.
@@ -34,14 +35,19 @@ The landlord must **lodge your deposit with INCASÒL**, the Catalan housing agen
 ## How long the contract lasts
 
 - **Main home:** at least **5 years** (7 if the landlord is a company). Even if the contract says 1 year, it renews each year until then, unless you choose to leave.
-- **Leaving early:** after the first 6 months, you can leave by giving at least 30 days' notice. Your contract may set a small penalty for leaving early; read it before signing.
-- **Rent increases:** limited by law each year. The landlord can't raise the rent freely during the contract.
+- **Leaving early:** after the first 6 months, you can leave by giving at least 30 days' notice. For contracts signed from **8 October 2026**, there's no penalty for this. Older contracts may still have an agreed penalty; check yours.
+- **Rent increases:** capped each year by the official **IRAV** index. If your contract has no clause for updating the rent, it can't go up at all.
+- **New contracts from 8 October 2026:** the landlord can't pass the property tax (IBI) on to you.
+
+!!! info "New national rules since 8 October 2026"
+    A national decree (Real Decreto-ley 29/2026), confirmed by Congress on 12 November 2026, added the changes above. It also lets tenants whose contract ends before **31 December 2028** ask for up to **2 extra years**, one year at a time, if they are up to date with the rent. The landlord can refuse in some cases, for example if they need the home themselves. If your contract is ending, ask a Housing Office whether you qualify.
 
 ## Seasonal and room rentals (new rules from 2026)
 
 Since **1 January 2026**, Catalonia's housing law also covers seasonal ("temporada") contracts and rooms:
 
 - A **seasonal contract** needs a real reason for a temporary stay, such as work, study or medical treatment. If there isn't one, it counts as a normal long-term contract, with all its protections.
+- The normal rules on the **deposit, extra guarantees, rent updates and bills** now also apply to seasonal and room contracts.
 - The **rent caps** in stressed areas like Barcelona now also apply to seasonal and room rentals. Holiday lets are not covered.
 
 !!! tip "If a landlord offers only an 11-month 'temporada' contract"
@@ -64,7 +70,7 @@ Since **1 January 2026**, Catalonia's housing law also covers seasonal ("tempora
 - **OMIC, the city's consumer office:** for complaints about estate agents. Call 010.
 - **SAIER:** free advice for migrants, including on housing. See [Free help and advice](help.md).
 
-**Official sources:** [Spanish Urban Leases Act (LAU), consolidated text](https://www.boe.es/eli/es/l/1994/11/24/29/con) · [OMIC: renting a home](https://ajuntament.barcelona.cat/omic/en/renting-home) · [Barcelona International Welcome: renting a flat](https://barcelona.cat/internationalwelcome/en/need/housing/renting-flat) · [Barcelona City Council: public housing and Housing Offices](https://www.barcelona.cat/en/living-in-bcn/with-public-housing)
+**Official sources:** [Spanish Urban Leases Act (LAU), consolidated text](https://www.boe.es/eli/es/l/1994/11/24/29/con) · [OCU: the October 2026 rental changes (Spanish)](https://www.ocu.org/fincas-y-casas/gestion/alquiler/analisis/nuevas-reglas-del-alquiler) · [OMIC: renting a home](https://ajuntament.barcelona.cat/omic/en/renting-home) · [Barcelona International Welcome: renting a flat](https://barcelona.cat/internationalwelcome/en/need/housing/renting-flat) · [Barcelona City Council: public housing and Housing Offices](https://www.barcelona.cat/en/living-in-bcn/with-public-housing)
 
-!!! info "Content reviewed: 9 December 2026"
+!!! info "Content reviewed: 12 December 2026"
     We check the official sources automatically every day and update this page when they change. Rental rules in Catalonia have changed several times in recent years. Check with a Housing Office before you sign. This is not legal advice.

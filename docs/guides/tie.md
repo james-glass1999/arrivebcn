@@ -38,7 +38,7 @@ The TIE is the physical card for non-EU residents. It shows your NIE and proves 
 ## What to bring
 
 - Application form (two copies, signed)
-- Passport with the entry stamp
+- Passport. Entered before 10 April 2026? It should have your entry stamp. Since then, entries are recorded digitally in the EU's Entry/Exit System instead of stamped, so keep your boarding pass or ticket as proof of your entry date.
 - Proof of fee payment
 - Recent colour passport photo, white background
 - One of: a padrón certificate or a copy of the decision granting your residence permit (MI-TIE profiles don't need the padrón). For a replacement card: the police report or the damaged card.
@@ -58,5 +58,5 @@ The TIE is the physical card for non-EU residents. It shows your NIE and proves 
 
 **Official source:** [Barcelona International Welcome: TIE](https://www.barcelona.cat/internationalwelcome/en/identity-card-foreign-nationals-tie)
 
-!!! info "Content reviewed: 11 December 2026"
+!!! info "Content reviewed: 12 December 2026"
     We check the official sources automatically every day and update this page when they change. Steps summarised from the official source linked on this page. Rules change: check it before you book anything. This is not legal advice.

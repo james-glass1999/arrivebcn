@@ -56,7 +56,7 @@ Need help? Book an appointment with the Consortium's **Help and Information Offi
 
 Places for September are given out through a yearly **pre-enrolment** (preinscripció) for public and concertada schools.
 
-- **When:** in spring. For the 2026–2027 school year, applications ran from **4 to 18 March 2026** (infant and primary) and **6 to 18 March 2026** (secondary). Enrolment was **22 to 30 June**, and school started on **8 September 2026**. The 2027 dates are published early in the year.
+- **When:** in spring. For the 2026–2027 school year, applications ran from **4 to 18 March 2026** (infant and primary) and **6 to 18 March 2026** (secondary). Enrolment was **22 to 30 June**, and school started on **8 September 2026**. The dates for 2027–2028 aren't published yet; they usually come out early in the year. The 2027–2028 school year starts on **8 September 2027**.
 - **How:** apply online, listing several schools in order of preference.
 - **How places are given:** if a school has more applicants than places, points decide. They include living close by and having brothers or sisters at the school. Ties are broken by a randomly drawn number.
 
@@ -75,5 +75,5 @@ Barcelona has a large network of municipal nurseries (escoles bressol) for child
 
 **Official sources:** [Barcelona International Welcome: schooling for newly arrived students](https://www.barcelona.cat/internationalwelcome/en/procedure/schooling-newly-arrived-students) · [Barcelona International Welcome: pre-enrolment for publicly funded schools](https://www.barcelona.cat/internationalwelcome/en/pre-primary-primary-and-compulsory-secondary-education-preregistration-and-enrolment) · [Barcelona International Welcome: nursery schools](https://www.barcelona.cat/internationalwelcome/en/kindergarten) · [Barcelona Education Consortium](https://www.edubcn.cat/)
 
-!!! info "Content reviewed: 9 December 2026"
+!!! info "Content reviewed: 12 December 2026"
     We check the official sources automatically every day and update this page when they change. Steps summarised from the official sources linked on this page. Dates change every year: check them before you apply. This is not legal advice.

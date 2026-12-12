@@ -21,7 +21,8 @@ Barcelona es uno de los lugares de España donde más cuesta alquilar, y los rec
 |---|---|
 | Fianza | **1 mes de alquiler**, por ley |
 | Garantía adicional | **Hasta 2 meses más**, en efectivo o como aval bancario |
-| Honorarios de agencia | **Los paga el propietario**, nunca tú |
+| Gastos de agencia y de formalización del contrato | **Los paga el propietario**, nunca tú, ni directa ni indirectamente |
+| Seguro de impago | **No te lo pueden exigir** |
 | Primera mensualidad | Normalmente se paga al firmar |
 
 Así que al firmar nunca deberías pagar más de **3 meses de garantías más la primera mensualidad**.
@@ -34,14 +35,19 @@ El propietario debe **depositar tu fianza en el INCASÒL**, el organismo catalá
 ## Cuánto dura el contrato
 
 - **Vivienda habitual:** al menos **5 años** (7 si el propietario es una empresa). Aunque el contrato diga 1 año, se renueva cada año hasta entonces, salvo que tú decidas irte.
-- **Irte antes:** pasados los primeros 6 meses, puedes irte avisando con al menos 30 días. El contrato puede fijar una pequeña penalización por irte antes; léelo antes de firmar.
-- **Subidas del alquiler:** limitadas por ley cada año. El propietario no puede subir el alquiler libremente durante el contrato.
+- **Irte antes:** pasados los primeros 6 meses, puedes irte avisando con al menos 30 días. En los contratos firmados desde el **8 de octubre de 2026**, sin penalización. Los anteriores pueden mantener una penalización pactada; revisa el tuyo.
+- **Subidas del alquiler:** limitadas cada año por el índice oficial **IRAV**. Si tu contrato no tiene cláusula de actualización, el alquiler no puede subir.
+- **Contratos nuevos desde el 8 de octubre de 2026:** el propietario no puede repercutirte el IBI.
+
+!!! info "Nuevas normas estatales desde el 8 de octubre de 2026"
+    Un real decreto-ley estatal (Real Decreto-ley 29/2026), convalidado por el Congreso el 12 de noviembre de 2026, introdujo los cambios anteriores. Además, permite a los inquilinos cuyo contrato termine antes del **31 de diciembre de 2028** pedir hasta **2 años más**, año a año, si están al corriente del pago. El propietario puede negarse en algunos casos, por ejemplo si necesita la vivienda. Si tu contrato está a punto de terminar, pregunta en una Oficina de Vivienda si puedes acogerte.
 
 ## Alquileres de temporada y de habitaciones (nuevas normas desde 2026)
 
 Desde el **1 de enero de 2026**, la ley catalana de vivienda también regula los contratos de temporada y las habitaciones:
 
 - Un **contrato de temporada** necesita un motivo real para una estancia temporal, como trabajo, estudios o un tratamiento médico. Si no lo hay, cuenta como un contrato normal de larga duración, con todas sus protecciones.
+- Las normas habituales sobre **fianza, garantías adicionales, actualización de la renta y gastos** también se aplican ahora a los contratos de temporada y de habitaciones.
 - Los **topes de precio** de las zonas tensionadas como Barcelona ahora también se aplican a los alquileres de temporada y de habitaciones. Los alquileres vacacionales no están incluidos.
 
 !!! tip "Si el propietario solo ofrece un contrato «de temporada» de 11 meses"
@@ -64,7 +70,7 @@ Desde el **1 de enero de 2026**, la ley catalana de vivienda también regula los
 - **OMIC, la oficina municipal de consumo:** para reclamaciones contra inmobiliarias. Llama al 010.
 - **SAIER:** asesoramiento gratuito para personas migrantes, también sobre vivienda. Consulta [Ayuda y asesoramiento gratuitos](help.md).
 
-**Fuentes oficiales:** [Ley de Arrendamientos Urbanos (LAU), texto consolidado](https://www.boe.es/eli/es/l/1994/11/24/29/con) · [OMIC: alquilar una vivienda](https://ajuntament.barcelona.cat/omic/en/renting-home) (en inglés) · [Barcelona International Welcome: alquilar un piso](https://barcelona.cat/internationalwelcome/en/need/housing/renting-flat) (en inglés) · [Ayuntamiento de Barcelona: vivienda pública y Oficinas de Vivienda](https://www.barcelona.cat/en/living-in-bcn/with-public-housing) (en inglés)
+**Fuentes oficiales:** [Ley de Arrendamientos Urbanos (LAU), texto consolidado](https://www.boe.es/eli/es/l/1994/11/24/29/con) · [OCU: los cambios del alquiler de octubre de 2026](https://www.ocu.org/fincas-y-casas/gestion/alquiler/analisis/nuevas-reglas-del-alquiler) · [OMIC: alquilar una vivienda](https://ajuntament.barcelona.cat/omic/en/renting-home) (en inglés) · [Barcelona International Welcome: alquilar un piso](https://barcelona.cat/internationalwelcome/en/need/housing/renting-flat) (en inglés) · [Ayuntamiento de Barcelona: vivienda pública y Oficinas de Vivienda](https://www.barcelona.cat/en/living-in-bcn/with-public-housing) (en inglés)
 
-!!! info "Contenido revisado: 9 de diciembre de 2026"
+!!! info "Contenido revisado: 12 de diciembre de 2026"
     Comprobamos las fuentes oficiales automáticamente cada día y actualizamos esta página cuando cambian. Las normas de alquiler en Cataluña han cambiado varias veces en los últimos años. Consulta en una Oficina de Vivienda antes de firmar. No es asesoramiento legal.

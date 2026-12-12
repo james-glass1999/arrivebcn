@@ -18,4 +18,5 @@ These need a different route from the planner. Each links to the official page o
 | Driving | [Driving licence](guides/driving-licence.md) |
 | Tax | [Tax](guides/tax.md) |
 | Renting a flat or room | [Renting guide](barcelona/renting.md) |
+| Getting around: travel cards, airport, taxis, bikes | [Getting around](barcelona/transport.md) |
 | Renewing a permit, or not sure | [SAIER](barcelona/help.md) |

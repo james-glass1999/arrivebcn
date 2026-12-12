@@ -56,7 +56,7 @@ Si llegas una vez empezado el curso, o después del periodo de preinscripción, 
 
 Las plazas para septiembre se asignan con una **preinscripción** anual para centros públicos y concertados.
 
-- **Cuándo:** en primavera. Para el curso 2026–2027, las solicitudes fueron del **4 al 18 de marzo de 2026** (infantil y primaria) y del **6 al 18 de marzo de 2026** (secundaria). La matrícula fue del **22 al 30 de junio** y el curso empezó el **8 de septiembre de 2026**. Las fechas de 2027 se publican a principios de año.
+- **Cuándo:** en primavera. Para el curso 2026–2027, las solicitudes fueron del **4 al 18 de marzo de 2026** (infantil y primaria) y del **6 al 18 de marzo de 2026** (secundaria). La matrícula fue del **22 al 30 de junio** y el curso empezó el **8 de septiembre de 2026**. Las fechas para 2027–2028 aún no se han publicado; suelen salir a principios de año. El curso 2027–2028 empieza el **8 de septiembre de 2027**.
 - **Cómo:** en línea, indicando varios centros por orden de preferencia.
 - **Cómo se asignan:** si un centro tiene más solicitudes que plazas, se decide por puntos. Cuentan, por ejemplo, vivir cerca o tener hermanos en el centro. Los empates se deshacen con un número de desempate sorteado.
 
@@ -75,5 +75,5 @@ Barcelona tiene una amplia red de guarderías municipales (escoles bressol) para
 
 **Fuentes oficiales:** [Barcelona International Welcome: escolarización del alumnado recién llegado](https://www.barcelona.cat/internationalwelcome/en/procedure/schooling-newly-arrived-students) (en inglés) · [Barcelona International Welcome: preinscripción en centros con fondos públicos](https://www.barcelona.cat/internationalwelcome/en/pre-primary-primary-and-compulsory-secondary-education-preregistration-and-enrolment) (en inglés) · [Barcelona International Welcome: escoles bressol](https://www.barcelona.cat/internationalwelcome/en/kindergarten) (en inglés) · [Consorci d'Educació de Barcelona](https://www.edubcn.cat/)
 
-!!! info "Contenido revisado: 9 de diciembre de 2026"
+!!! info "Contenido revisado: 12 de diciembre de 2026"
     Comprobamos las fuentes oficiales automáticamente cada día y actualizamos esta página cuando cambian. Pasos resumidos a partir de las fuentes oficiales enlazadas en esta página. Las fechas cambian cada año: compruébalas antes de presentar la solicitud. No es asesoramiento legal.
