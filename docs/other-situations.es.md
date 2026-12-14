@@ -19,4 +19,5 @@ Estas situaciones siguen una ruta distinta a la del planificador. Cada una enlaz
 | Impuestos | [Impuestos](guides/tax.md) |
 | Alquilar un piso o una habitación | [Guía de alquiler](barcelona/renting.md) |
 | Moverse: tarjetas de transporte, aeropuerto, taxis, bici | [Transporte y movilidad](barcelona/transport.md) |
+| Abrir una cuenta bancaria | [Guía de la cuenta bancaria](guides/bank-account.md) |
 | Renovar una autorización o no sabes qué hacer | [SAIER](barcelona/help.md) |

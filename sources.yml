@@ -121,3 +121,9 @@
 - name: aerobus-fares
   url: https://aerobusbarcelona.es/fares/?lang=en
   guide: docs/barcelona/transport.md
+- name: basic-payment-account
+  url: https://clientebancario.bde.es/f/webcb/RCL/ActualidadEducacionFinanciera/Iniciativas/GuiaCuentapagobasicaaccesible.pdf
+  guide: docs/guides/bank-account.md
+- name: non-resident-certificate
+  url: https://sede.policia.gob.es/portalCiudadano/_es/tramites_extranjeria_tramite_certificado_noresidente.php
+  guide: docs/guides/bank-account.md

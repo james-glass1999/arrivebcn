@@ -21,3 +21,4 @@ Estos trámites funcionan igual en toda España. Para los pasos propios de Barce
 | [Certificado digital](digital-certificate.md) | Recomendado para todos |
 | [Permiso de conducir](driving-licence.md) | Cualquier persona que conduzca |
 | [Impuestos](tax.md) | Quien pasa a ser residente fiscal, trabaja o tiene bienes en el extranjero |
+| [Abrir una cuenta bancaria](bank-account.md) | Cualquiera que necesite cobrar, pagar el alquiler o usar Bizum |

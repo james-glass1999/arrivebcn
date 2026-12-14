@@ -55,6 +55,7 @@ plugins:
             Start here: Para empezar
             Visas and residence: Visados y residencia
             Work and money: Trabajo y dinero
+            Opening a bank account: Abrir una cuenta bancaria
             Everyday: Día a día
             90/180-day calculator: Calculadora de 90/180 días
             Renewals and lost cards: Renovaciones y pérdida de tarjeta
@@ -96,6 +97,7 @@ nav:
           - Register as autónomo: guides/autonomo.md
           - Starting a business: guides/starting-a-business.md
           - Tax: guides/tax.md
+          - Opening a bank account: guides/bank-account.md
       - Everyday:
           - Digital certificate: guides/digital-certificate.md
           - Driving licence: guides/driving-licence.md

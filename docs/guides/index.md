@@ -21,3 +21,4 @@ These procedures work the same way everywhere in Spain. For Barcelona-specific s
 | [Digital certificate](digital-certificate.md) | Recommended for everyone |
 | [Driving licence](driving-licence.md) | Anyone who drives |
 | [Tax](tax.md) | Anyone who becomes tax resident, works or has assets abroad |
+| [Opening a bank account](bank-account.md) | Everyone who needs to get paid, pay rent or use Bizum |
