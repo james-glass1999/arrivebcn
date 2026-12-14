@@ -23,6 +23,7 @@ These sites block automated checkers, so they are excluded from the daily check.
 - https://www.linkedin.com/company/arrivebcn/ (footer and About page; LinkedIn blocks automated checkers)
 - https://www.amb.cat/en/web/mobilitat/mitjans-transport/moto-compartida (Getting around guide, motorbike sharing; AMB returns 403 to automated checkers)
 - https://www.uber.com/ (Getting around guide, Useful apps table; Uber returns 406 to automated checkers)
+- https://www.exteriores.gob.es/en/EmbajadasConsulados/Paginas/index.aspx and the /es/ version (Renewals guide, consulate list; returns 403 to automated checkers since 14 Dec 2026)
 
 ## Official-page change check
 
