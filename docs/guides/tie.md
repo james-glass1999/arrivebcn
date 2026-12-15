@@ -18,7 +18,7 @@ The TIE is the physical card for non-EU residents. It shows your NIE and proves 
     - **Book your fingerprint appointment:** [cita previa](https://icp.administracionelectronica.gob.es/icpplus/index.html)
 
 !!! info "New: automatic fingerprint appointments (pilot)"
-    Since October 2026 the police are testing automatic appointments in Barcelona for some approved files (about 1 in 10). If you're included, the appointment arrives by **email and SMS**. If nothing arrives within **20 days** of your approval, book it yourself as below.
+    Since October 2026 the police are testing automatic appointments in Barcelona for some approved files (about 1 in 10). If you're included, the appointment arrives by **email and SMS**. If nothing arrives within **20 days** of your approval, book it yourself as below. It goes to the email and phone number in your application, so if a lawyer or agency applied for you, it goes to them. Check your spam folder too.
 
 ## Step by step
 
@@ -58,5 +58,5 @@ The TIE is the physical card for non-EU residents. It shows your NIE and proves 
 
 **Official source:** [Barcelona International Welcome: TIE](https://www.barcelona.cat/internationalwelcome/en/identity-card-foreign-nationals-tie)
 
-!!! info "Content reviewed: 12 December 2026"
+!!! info "Content reviewed: 15 December 2026"
     We check the official sources automatically every day and update this page when they change. Steps summarised from the official source linked on this page. Rules change: check it before you book anything. This is not legal advice.

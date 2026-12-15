@@ -18,7 +18,7 @@ La TIE es la tarjeta física de los residentes de fuera de la UE. Muestra tu NIE
     - **Pide cita para las huellas:** [cita previa](https://icp.administracionelectronica.gob.es/icpplus/index.html)
 
 !!! info "Novedad: cita de huellas automática (prueba piloto)"
-    Desde octubre de 2026 la policía está probando citas automáticas en Barcelona para algunos expedientes aprobados (alrededor de 1 de cada 10). Si estás incluido, la cita te llega por **correo electrónico y SMS**. Si no recibes nada en los **20 días** siguientes a la aprobación, pídela tú como se explica abajo.
+    Desde octubre de 2026 la policía está probando citas automáticas en Barcelona para algunos expedientes aprobados (alrededor de 1 de cada 10). Si estás incluido, la cita te llega por **correo electrónico y SMS**. Si no recibes nada en los **20 días** siguientes a la aprobación, pídela tú como se explica abajo. Se envía al correo y al teléfono que constan en tu solicitud: si la presentó un abogado o una gestoría, le llegará a ellos. Revisa también la carpeta de spam.
 
 ## Paso a paso
 
@@ -58,5 +58,5 @@ La TIE es la tarjeta física de los residentes de fuera de la UE. Muestra tu NIE
 
 **Fuente oficial:** [Barcelona International Welcome: TIE](https://www.barcelona.cat/internationalwelcome/en/identity-card-foreign-nationals-tie) (en inglés)
 
-!!! info "Contenido revisado: 12 de diciembre de 2026"
+!!! info "Contenido revisado: 15 de diciembre de 2026"
     Comprobamos las fuentes oficiales automáticamente cada día y actualizamos esta página cuando cambian. Pasos resumidos a partir de la fuente oficial enlazada en esta página. Las normas cambian: consúltala antes de pedir cita. No es asesoramiento legal.
