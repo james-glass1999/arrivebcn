@@ -24,7 +24,7 @@ Also known as: renovación, renovar TIE, larga duración, duplicado TIE, requeri
 2. **Apply online through [Mercurio](https://sede.administracionespublicas.gob.es/procedimientos/index/categoria/34)** with your digital certificate, attaching the documents listed on your sheet.
 3. **Pay the fee** with form 790, code 052, within 10 working days.
 4. **Wait for the decision.** Extranjería has 3 months. For renewals, if you hear nothing in 3 months, the application is treated as approved, and you can ask for a certificate that says so.
-5. **Renew your card within 1 month of approval.** Book a fingerprint appointment and follow the [TIE guide](tie.md), ticking "renovación de tarjeta" on form EX-17.
+5. **Renew your card within 1 month of approval.** Book a fingerprint appointment and follow the [TIE guide](tie.md), ticking "renovación de tarjeta" on form EX-17. In Barcelona the police are testing automatic fingerprint appointments for some approved files (see the [TIE guide](tie.md)). It isn't confirmed whether renewals are included, so if nothing arrives within 20 days of approval, book it yourself: don't let the 1-month window run out.
 
 !!! warning "Watch out"
     Don't wait for the last week. A renewal filed late can lead to a fine, and one filed more than 90 days after expiry is no longer a renewal: you may lose your legal status.
@@ -121,5 +121,5 @@ A request for documents is **not a refusal**. It is a chance to fix something, s
 - [Law 39/2015 on administrative procedure](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565) (articles 32, 43 and 68: extensions, electronic notifications and requests to fix an application)
 - [Organic Law 4/2000 on foreigners](https://www.boe.es/buscar/act.php?id=BOE-A-2000-544) (first additional provision: decision deadlines)
 
-!!! info "Content reviewed: 12 December 2026"
+!!! info "Content reviewed: 15 December 2026"
     We check the official sources automatically every day and update this page when they change. Rules change: check the information sheet for your permit before you apply. This is not legal advice.

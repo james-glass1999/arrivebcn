@@ -24,7 +24,7 @@ También conocido como: renovación, renovar TIE, larga duración, duplicado TIE
 2. **Preséntala en línea en [Mercurio](https://sede.administracionespublicas.gob.es/procedimientos/index/categoria/34)** con tu certificado digital, adjuntando los documentos de tu hoja.
 3. **Paga la tasa** con el modelo 790, código 052, en un plazo de 10 días hábiles.
 4. **Espera la resolución.** Extranjería tiene 3 meses. En las renovaciones, si no te contestan en 3 meses, se entiende concedida, y puedes pedir un certificado que lo acredite.
-5. **Renueva la tarjeta en el mes siguiente a la concesión.** Pide cita de huellas y sigue la [guía de la TIE](tie.md), marcando «renovación de tarjeta» en el formulario EX-17.
+5. **Renueva la tarjeta en el mes siguiente a la concesión.** Pide cita de huellas y sigue la [guía de la TIE](tie.md), marcando «renovación de tarjeta» en el formulario EX-17. En Barcelona la policía está probando citas de huellas automáticas para algunos expedientes aprobados (consulta la [guía de la TIE](tie.md)). No está confirmado que incluya las renovaciones, así que si no recibes nada en los 20 días siguientes a la aprobación, pide la cita tú: no dejes pasar el plazo de 1 mes.
 
 !!! warning "Cuidado"
     No esperes a la última semana. Una renovación fuera de plazo puede acarrear una multa, y una presentada más de 90 días después de la caducidad ya no es una renovación: puedes perder la situación legal.
@@ -121,5 +121,5 @@ Un requerimiento **no es una denegación**. Es una oportunidad para corregir alg
 - [Ley 39/2015 del procedimiento administrativo](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565) (artículos 32, 43 y 68: ampliación, notificaciones electrónicas y subsanación)
 - [Ley Orgánica 4/2000 de extranjería](https://www.boe.es/buscar/act.php?id=BOE-A-2000-544) (disposición adicional primera: plazos para resolver)
 
-!!! info "Contenido revisado: 12 de diciembre de 2026"
+!!! info "Contenido revisado: 15 de diciembre de 2026"
     Comprobamos las fuentes oficiales automáticamente cada día y actualizamos esta página cuando cambian. Las normas cambian: consulta la hoja informativa de tu autorización antes de presentar nada. Esto no es asesoramiento jurídico.
