@@ -16,6 +16,7 @@ exclude = [
   "^https://www\\.amb\\.cat/en/web/mobilitat/mitjans-transport/moto-compartida$",
   "^https://www\\.uber\\.com/$",
   "^https://www\\.exteriores\\.gob\\.es/(en|es)/EmbajadasConsulados/Paginas/index\\.aspx$",
+  "^https://www\\.barcelonactiva\\.cat/$",
   # Spanish-site paths only exist in the built site, not in docs/
   "^file://.*/docs/es(/|$)",
 ]
