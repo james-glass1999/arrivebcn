@@ -120,7 +120,7 @@ Si no eres ciudadano de la UE, el EEE o Suiza, necesitas una **autorización de 
 
 ## Dónde pedir ayuda gratuita
 
-- **Barcelona Activa, Oficina de Atención a las Empresas (OAE):** asesoramiento gratuito para autónomos y nuevas empresas, constitución de sociedades con CIRCE, financiación y licencias municipales. Roc Boronat 117, Barcelona. [Barcelona Activa para empresas](https://empreses.barcelonactiva.cat/es/)
+- **Barcelona Activa, Oficina de Atención a las Empresas (OAE):** asesoramiento gratuito para autónomos y nuevas empresas, constitución de sociedades con CIRCE, financiación y licencias municipales. Roc Boronat 117, Barcelona. [Barcelona Activa](https://www.barcelonactiva.cat/)
 - **SEPE:** para cualquier duda sobre tu prestación. Pide cita en línea.
 - **Una gestoría o asesoría:** vale la pena para una SL o cuando ya tienes ingresos regulares.
 

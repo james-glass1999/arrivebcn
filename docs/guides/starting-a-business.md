@@ -120,7 +120,7 @@ If you're not an EU, EEA or Swiss citizen, you need a **residence permit that al
 
 ## Where to get free help
 
-- **Barcelona Activa, Business Office (OAE):** free advice for freelancers and new companies, company set-up through CIRCE, financing advice and municipal licences. Roc Boronat 117, Barcelona. [Barcelona Activa for businesses](https://empreses.barcelonactiva.cat/en/)
+- **Barcelona Activa, Business Office (OAE):** free advice for freelancers and new companies, company set-up through CIRCE, financing advice and municipal licences. Roc Boronat 117, Barcelona. [Barcelona Activa](https://www.barcelonactiva.cat/)
 - **SEPE:** for any question about your unemployment benefit. Book an appointment online.
 - **A gestoría or accountant:** worth it for an SL, or once you have regular income.
 
