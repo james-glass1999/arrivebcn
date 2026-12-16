@@ -1,8 +1,11 @@
 {
-  "long-term-residence": 9,
-  "permit-family-of-spanish-citizen": 7,
-  "permit-job-search-after-studies": 7,
-  "permit-non-lucrative": 7,
-  "permit-researcher": 7,
-  "renewal-non-lucrative": 9
+  "basic-payment-account": 1,
+  "long-term-residence": 10,
+  "permit-family-of-spanish-citizen": 8,
+  "permit-job-search-after-studies": 8,
+  "permit-non-lucrative": 8,
+  "permit-researcher": 8,
+  "renewal-non-lucrative": 10,
+  "sepe-benefit-while-self-employed": 1,
+  "sepe-lump-sum": 1
 }
