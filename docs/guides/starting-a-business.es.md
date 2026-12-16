@@ -84,7 +84,7 @@ Si no eres ciudadano de la UE, el EEE o Suiza, necesitas una **autorización de 
 | | Residencia y trabajo por cuenta propia | Residencia para emprendedores | Nómada digital |
 |---|---|---|---|
 | Para | Cualquier negocio viable: una tienda, un oficio, servicios como freelance | Un proyecto **innovador** o de especial interés económico para España | Teletrabajo para clientes o empresas **de fuera** de España |
-| Requisito clave | Plan de negocio, inversión suficiente y la cualificación o experiencia para la actividad | Informe favorable de **ENISA**, la entidad pública que evalúa el proyecto | Ingresos del 200 % del salario mínimo; hasta el 20 % del trabajo puede ser para clientes españoles |
+| Requisito clave | Plan de negocio, inversión suficiente y la cualificación o experiencia para la actividad | Informe favorable de **ENISA**, la entidad pública que evalúa el proyecto | Ingresos del 200 % del salario mínimo (3.001 € al mes desde 2027); al menos 3 meses trabajando con la empresa o los clientes; hasta el 20 % del trabajo puede ser para clientes españoles |
 | Solicitud desde fuera | En el consulado de España donde vives | En línea ante la UGE y después el visado en el consulado | En el consulado de España donde vives |
 | Solicitud desde España | Solo tras al menos 1 año viviendo aquí de forma regular como residente o estudiante | En línea ante la UGE, si estás aquí de forma regular | En línea ante la UGE, si estás aquí de forma regular |
 | Resolución | En 3 meses | En 20 días | En 20 días |
@@ -136,5 +136,5 @@ Si no eres ciudadano de la UE, el EEE o Suiza, necesitas una **autorización de 
 
 *También se busca como: capitalizacion, pago unico, paro, sociedad limitada, SL, emprender.*
 
-!!! info "Contenido revisado: 12 de diciembre de 2026"
+!!! info "Contenido revisado: 16 de diciembre de 2026"
     Comprobamos las fuentes oficiales automáticamente cada día y actualizamos esta página cuando cambian. Pasos resumidos a partir de las fuentes oficiales enlazadas en esta página. Las normas sobre prestaciones y sociedades cambian: confirma tu caso con el SEPE o con Barcelona Activa. No es asesoramiento legal ni financiero.

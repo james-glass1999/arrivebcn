@@ -84,7 +84,7 @@ If you're not an EU, EEA or Swiss citizen, you need a **residence permit that al
 | | Self-employment permit | Entrepreneur permit | Digital nomad permit |
 |---|---|---|---|
 | For | Any viable business: a shop, a trade, freelance services | An **innovative** project or one of special economic interest to Spain | Remote work for clients or employers **outside** Spain |
-| Key requirement | A business plan, a sufficient investment and the qualifications or experience for the activity | A favourable report from **ENISA**, the state agency that assesses the project | Income of 200% of the minimum wage; up to 20% of your work can be for Spanish clients |
+| Key requirement | A business plan, a sufficient investment and the qualifications or experience for the activity | A favourable report from **ENISA**, the state agency that assesses the project | Income of 200% of the minimum wage (€3,001 a month from 2027); at least 3 months working with the company or clients; up to 20% of your work can be for Spanish clients |
 | Apply from abroad | At the Spanish consulate where you live | Online with the UGE, then a visa at the consulate | At the Spanish consulate where you live |
 | Apply from Spain | Only after at least 1 year living here legally as a resident or student | Online with the UGE, if you're here legally | Online with the UGE, if you're here legally |
 | Decision | Within 3 months | Within 20 days | Within 20 days |
@@ -136,5 +136,5 @@ If you're not an EU, EEA or Swiss citizen, you need a **residence permit that al
 
 *Also known as: capitalizacion, pago unico, paro, unemployment benefit, company, sociedad limitada, SL.*
 
-!!! info "Content reviewed: 12 December 2026"
+!!! info "Content reviewed: 16 December 2026"
     We check the official sources automatically every day and update this page when they change. Steps summarised from the official sources linked on this page. Rules on benefits and companies change: confirm your case with SEPE or Barcelona Activa. This is not legal or financial advice.

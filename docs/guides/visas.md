@@ -49,7 +49,7 @@ The main options side by side. Click a permit's name for its official informatio
 ³ The application is made in Spain; you then collect a visa at the Spanish consulate.<br>
 ⁴ Through family reunification, once you have lived here a year.<br>
 ⁵ Limited to one region and one sector at first.<br>
-⁶ Visa from a consulate: 1 year. Permit applied for from Spain: up to 3 years.<br>
+⁶ Visa from a consulate: 1 year. Permit applied for from Spain: up to 3 years. Visa holders can apply for the permit in the 60 days before the visa expires. Income needed: €3,001 a month from 1 January 2027 (€2,849 in 2026), plus more for each family member.<br>
 ⁷ Working remotely for companies outside Spain. Freelancers can have up to 20% Spanish clients.<br>
 ⁸ Your family member must have lived here 1 year; your permit follows theirs.
 </small>
@@ -74,5 +74,5 @@ After 5 years of legal residence, most people can move to long-term residence. S
 
 **More official sources:** [all information sheets by permit type](https://www.inclusion.gob.es/web/migraciones/tipos-de-autorizacion) (Ministry of Inclusion) · [permit lengths for UGE permits](https://www.inclusion.gob.es/documents/d/unidadgrandesempresas/criterio-de-gestion-dggm-2-2025_ley-14-2013_duracion-autorizaciones-de-residencia) (Ministry of Inclusion, July 2025)
 
-!!! info "Content reviewed: 12 December 2026"
+!!! info "Content reviewed: 16 December 2026"
     We check the official sources automatically every day and update this page when they change. Steps summarised from the official sources linked on this page. Rules change: check them before you book anything. This is not legal advice.

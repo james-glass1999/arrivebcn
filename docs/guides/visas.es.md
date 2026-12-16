@@ -49,7 +49,7 @@ Las principales opciones, una al lado de otra. Pulsa el nombre de cada autorizac
 ³ La solicitud se presenta en España y después recoges el visado en el consulado.<br>
 ⁴ Por reagrupación familiar, cuando lleves un año aquí.<br>
 ⁵ Al principio, limitada a una comunidad autónoma y un sector.<br>
-⁶ Visado del consulado: 1 año. Autorización pedida desde España: hasta 3 años.<br>
+⁶ Visado del consulado: 1 año. Autorización pedida desde España: hasta 3 años. Con el visado, puedes pedir la autorización en los 60 días antes de que caduque. Ingresos necesarios: 3.001 € al mes desde el 1 de enero de 2027 (2.849 € en 2026), más un extra por cada familiar.<br>
 ⁷ En remoto para empresas de fuera de España. Los autónomos pueden tener hasta un 20 % de clientes españoles.<br>
 ⁸ Tu familiar debe llevar 1 año aquí; tu autorización sigue la suya.
 </small>
@@ -74,5 +74,5 @@ Tras 5 años de residencia legal, la mayoría de personas puede pasar a la resid
 
 **Más fuentes oficiales:** [todas las hojas informativas por tipo de autorización](https://www.inclusion.gob.es/web/migraciones/tipos-de-autorizacion) (Ministerio de Inclusión) · [duración de las autorizaciones de la UGE](https://www.inclusion.gob.es/documents/d/unidadgrandesempresas/criterio-de-gestion-dggm-2-2025_ley-14-2013_duracion-autorizaciones-de-residencia) (Ministerio de Inclusión, julio de 2025)
 
-!!! info "Contenido revisado: 12 de diciembre de 2026"
+!!! info "Contenido revisado: 16 de diciembre de 2026"
     Comprobamos las fuentes oficiales automáticamente cada día y actualizamos esta página cuando cambian. Pasos resumidos a partir de las fuentes oficiales enlazadas en esta página. Las normas cambian: consúltalas antes de pedir cita. No es asesoramiento legal.
