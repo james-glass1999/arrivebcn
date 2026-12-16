@@ -1,10 +1,15 @@
 ---
-description: "Responde 4 preguntas y obtén tu lista personal de trámites en Barcelona: qué necesitas, en qué orden y qué llevar."
+description: "Responde 3 o 4 preguntas y obtén tu lista personal de trámites en Barcelona: qué necesitas, en qué orden y qué llevar."
 ---
 
 # ¿Qué necesito?
 
-El planificador te hace unas preguntas y te da tu lista personal de trámites, en el orden correcto.
+Responde 3 o 4 preguntas rápidas (en un minuto) y obtén tu lista personal:
+
+- **Qué trámites necesitas**, en el orden correcto
+- **Qué llevar** a cada uno y adónde ir
+- **Enlaces** a la fuente oficial y a nuestra guía completa de cada paso
+- **Marca** los pasos que vayas haciendo: tu progreso se guarda en tu navegador
 
 [Abrir el planificador](/tool/es/){ .md-button .md-button--primary }
 
