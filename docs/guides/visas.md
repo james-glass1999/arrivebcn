@@ -36,9 +36,9 @@ The main options side by side. Click a permit's name for its official informatio
 | [Employee (job offer)](https://www.inclusion.gob.es/web/migraciones/w/autorizacion-inicial-de-residencia-temporal-y-trabajo-por-cuenta-ajena-hi-16-) | 1 year | Employer, in Spain³ | 4 years | Yes | Later⁴ |
 | [Self-employed](https://www.inclusion.gob.es/web/migraciones/w/autorizacion-inicial-de-residencia-temporal-y-trabajo-por-cuenta-propia) | 1 year⁵ | Consulate | 4 years | Yes | Later⁴ |
 | [Digital nomad](https://barcelona.cat/internationalwelcome/en/residency-digital-nomads-visa-and-permit) | 1–3 years⁶ | Consulate or UGE¹ | 2 years | Yes⁷ | Yes |
-| [Highly qualified professional](https://www.inclusion.gob.es/web/migraciones/w/67.-renovacion-de-la-autorizacion-de-residencia-temporal-y-trabajo-de-profesionales-altamente-cualificados) | Up to 3 years | UGE or consulate | Yes | Yes | Yes |
+| [Highly qualified professional](https://www.inclusion.gob.es/web/migraciones/w/67.-renovacion-de-la-autorizacion-de-residencia-temporal-y-trabajo-de-profesionales-altamente-cualificados) | Up to 3 years | UGE or consulate | 2 years | Yes | Yes |
 | [Researcher](https://www.inclusion.gob.es/web/migraciones/w/68.-autorizacion-de-residencia-temporal-y-trabajo-para-investigacion) | Up to 3 years | UGE (by employer) | 2 years | Yes | Yes |
-| [Entrepreneur](https://www.inclusion.gob.es/web/unidadgrandesempresas/emprendedores) | 3 years | ENISA + UGE | Yes | Yes | Yes |
+| [Entrepreneur](https://www.inclusion.gob.es/web/unidadgrandesempresas/emprendedores) | 3 years | ENISA + UGE | 2 years | Yes | Yes |
 | [Family of a Spanish citizen](https://www.inclusion.gob.es/web/migraciones/w/18.-autorizacion-de-residencia-temporal-de-familiares-de-personas-con-nacionalidad-espanola) | 5 years | Spain or consulate | Yes | Yes | – |
 | [Family reunification](https://www.inclusion.gob.es/web/migraciones/w/autorizacion-de-residencia-temporal-por-reagrupacion-familiar) | Linked to sponsor⁸ | Sponsor, in Spain³ | With sponsor | See sheet | – |
 | [Family of an EU citizen](https://www.barcelona.cat/internationalwelcome/en/residence-card-family-members-eu-nationals) | 5 years | Spain | Permanent at 5 yrs | Yes | – |

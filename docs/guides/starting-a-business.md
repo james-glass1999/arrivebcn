@@ -109,7 +109,7 @@ If you're not an EU, EEA or Swiss citizen, you need a **residence permit that al
 ### Entrepreneur permit: the steps
 
 1. **Request the ENISA report** on its website, choosing "Autorización de residencia para emprendedores". ENISA assesses how innovative and scalable the project is and your role in it.
-2. **Apply online through the UGE** (the government unit for large companies and strategic groups), with a digital certificate or Cl@ve, forms MI-T and, for family members, MI-F. You'll need proof of funds (200% of the minimum wage, plus more for each family member) and health insurance from an insurer authorised in Spain.
+2. **Apply online through the UGE** (the government unit for large companies and strategic groups), with a digital certificate or Cl@ve, forms MI-T and, for family members, MI-F. You'll need proof of funds (200% of the minimum wage, which is €3,001 a month from 1 January 2027, plus 75% more for the first family member and 25% for each extra one) and health insurance from an insurer authorised in Spain.
 3. **If you're outside Spain, collect your visa** at the consulate once the permit is granted.
 4. **Your family** (partner, children, dependent relatives) can apply with you or later.
 

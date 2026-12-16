@@ -109,7 +109,7 @@ Si no eres ciudadano de la UE, el EEE o Suiza, necesitas una **autorización de 
 ### Residencia para emprendedores: los pasos
 
 1. **Pide el informe de ENISA** en su web, eligiendo «Autorización de residencia para emprendedores». ENISA valora la innovación y la escalabilidad del proyecto y tu papel en él.
-2. **Presenta la solicitud en línea ante la UGE** (Unidad de Grandes Empresas y Colectivos Estratégicos), con certificado digital o Cl@ve, y los formularios MI-T y, para tu familia, MI-F. Necesitarás acreditar medios económicos (200 % del salario mínimo, más un porcentaje por cada familiar) y un seguro médico de una aseguradora autorizada en España.
+2. **Presenta la solicitud en línea ante la UGE** (Unidad de Grandes Empresas y Colectivos Estratégicos), con certificado digital o Cl@ve, y los formularios MI-T y, para tu familia, MI-F. Necesitarás acreditar medios económicos (200 % del salario mínimo, que son 3.001 € al mes desde el 1 de enero de 2027, más un 75 % por el primer familiar y un 25 % por cada uno más) y un seguro médico de una aseguradora autorizada en España.
 3. **Si estás fuera de España, recoge el visado** en el consulado una vez concedida la autorización.
 4. **Tu familia** (pareja, hijos, familiares a cargo) puede solicitarlo contigo o más adelante.
 
