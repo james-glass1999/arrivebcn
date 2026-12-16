@@ -71,6 +71,7 @@ ol.route>li.ok .step{opacity:.65}
 details.more{margin-top:12px}details.more>summary{list-style:none;cursor:pointer;font-weight:600;color:var(--red);min-height:44px;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 14px;background:var(--soft);border:1px solid var(--line);border-radius:8px}details.more>summary::-webkit-details-marker{display:none}details.more>summary::after{content:'';flex:none;width:9px;height:9px;border-right:2.5px solid currentColor;border-bottom:2.5px solid currentColor;transform:rotate(45deg);margin-top:-4px;transition:transform .2s}details.more[open]>summary::after{transform:rotate(-135deg);margin-top:4px}details.more>summary:hover{border-color:var(--red)}details.more[open]>summary{margin-bottom:4px}details.more>summary:focus-visible{outline:3px solid var(--red);outline-offset:2px}
 .g{margin-left:14px}.nexttag{display:inline-block;font:700 12px Inter,sans-serif;background:var(--red);color:#fff;padding:3px 8px;border-radius:4px;margin-bottom:6px}.opttag{display:inline-block;font:700 12px Inter,sans-serif;border:1.5px solid var(--muted);color:var(--muted);padding:2px 8px;border-radius:4px;margin-bottom:6px}
 #startover{background:none;border:0;padding:0;min-height:44px;color:var(--red);text-decoration:underline;font-weight:600}
+.lang{display:inline-flex;border:1.5px solid rgba(255,255,255,.6);border-radius:999px;padding:3px;gap:2px}.lang a{color:#fff;text-decoration:none;font-weight:700;font-size:14px;padding:6px 14px;border-radius:999px;min-height:32px;display:flex;align-items:center}.lang a[aria-current]{background:#fff;color:var(--yel)}.lang a:not([aria-current]):hover{background:rgba(255,255,255,.15)}.lang a:focus-visible{outline:3px solid #fff;outline-offset:2px}.topbar{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin:0 0 14px}.wait{background:var(--soft);border:1px solid var(--line);border-left:5px solid var(--red);border-radius:10px;padding:22px 24px}.wait h2{font-size:clamp(22px,2.6vw,28px);line-height:1.15;margin-bottom:6px}.wait .cnt{font-weight:600;margin:0}.wait .meter{width:260px}.wait .nx{margin:4px 0 0;color:var(--muted)}.wait ul{margin:16px 0 0;padding:0;list-style:none}.wait li{position:relative;padding-left:30px;margin:8px 0}.wait li::before{content:'✓';position:absolute;left:0;top:0;width:20px;height:20px;border-radius:50%;background:var(--red);color:#fff;font-size:12px;font-weight:800;display:grid;place-items:center;margin-top:2px}fieldset.nextq{border-left:4px solid var(--red);padding-left:12px;margin-left:-16px}fieldset.nextq legend{color:var(--red)}
 .empty{padding:28px;border:2px dashed var(--line);border-radius:10px;color:var(--muted)}
 .other{max-width:1240px;margin:0 auto}
 .other h2{font-size:clamp(24px,3vw,32px);line-height:1.1;margin-bottom:6px}
@@ -91,7 +92,7 @@ footer p{max-width:80ch;margin:0 auto 8px}
 </head>
 <body>
 <header class="band">
-  <p style="margin:0 0 14px;font-size:15px"><a href="../" style="color:inherit;font-weight:600">← Back to ArriveBCN</a></p>
+  <div class="topbar"><span style="font-size:15px"><a href="../" style="color:inherit;font-weight:600">← Back to ArriveBCN</a></span><nav class="lang" aria-label="Language"><a aria-current="page" lang="en">EN</a><a href="/tool/es/" lang="es" hreflang="es">ES</a></nav></div>
   <h1>Your Barcelona paperwork, in the right order</h1>
   <p>Answer a few questions and get a personal checklist: which procedures you need, in what order, what to bring, and where to book.</p>
   <span class="proto">Checked against official sources on 16 December 2026 · not legal advice</span>
@@ -129,7 +130,7 @@ footer p{max-width:80ch;margin:0 auto 8px}
      <div class="meter"><i id="bar"></i></div><div class="small" id="prog"></div></div>
     <div style="display:flex;gap:8px;flex-wrap:wrap"><button type="button" id="copy">Copy checklist</button><button type="button" id="reset">Clear ticks</button></div>
    </div>
-   <ol class="route" id="route"></ol><p class="empty hide" id="emptyMsg"></p>
+   <ol class="route" id="route"></ol><div class="wait hide" id="emptyMsg"><h2>Your route will appear here</h2><p class="cnt" id="wcnt"></p><div class="meter"><i id="wbar"></i></div><p class="nx" id="wnx"></p><ul><li>Which procedures you need, in the right order</li><li>What to bring, and where to go</li><li>Links to the official source and our full guide</li></ul></div>
   </section>
  </div>
 </main>
@@ -226,10 +227,10 @@ function render(){
  document.getElementById('visaQ').classList.toggle('hide',nat!=='non'||act==='nie');
  document.getElementById('homeQ').classList.toggle('hide',act==='nie');
  document.getElementById('hn').textContent=(nat==='non'&&act!=='nie')?'4':'3';
- const ready=nat&&act&&(act==='nie'||(home&&(nat!=='non'||visa)));
+ const ready=!!(nat&&act&&(act==='nie'||(home&&(nat!=='non'||visa))));
  cur=ready?plan(nat,act,visa):[];
  document.getElementById('rhead').classList.toggle('hide',!ready);
- const em=document.getElementById('emptyMsg');em.classList.toggle('hide',ready);em.textContent=matchMedia('(max-width:860px)').matches?'Answer the questions above to see your personal route.':'Answer the questions on the left to see your personal route.';
+ const em=document.getElementById('emptyMsg');em.classList.toggle('hide',ready);const need=['nat','act'];if(act!=='nie'){if(nat==='non')need.push('visa');need.push('home')}const ans=need.filter(n=>val(n)).length,firstQ=need.find(n=>!val(n));document.getElementById('wcnt').textContent='{a} of {n} questions answered'.replace('{a}',ans).replace('{n}',need.length);document.getElementById('wbar').style.width=(ans/need.length*100)+'%';const fs={nat:f.querySelector('input[name=nat]').closest('fieldset'),act:f.querySelector('input[name=act]').closest('fieldset'),visa:document.getElementById('visaQ'),home:document.getElementById('homeQ')};for(const k in fs)fs[k].classList.toggle('nextq',!ready&&k===firstQ);const lg=firstQ?fs[firstQ].querySelector('legend').textContent.replace(/^\s*\d+\.\s*/,''):'';document.getElementById('wnx').textContent=(matchMedia('(max-width:860px)').matches?'Answer the questions above.':'Answer the questions on the left.')+(lg?' Next: '+lg:'');
  const nextK=cur.find(k=>!done[k]);
  route.innerHTML=cur.map((k,i)=>{const s=S[k];
   const sub={HOME_DOC:home==='room'?'Signed authorisation from the tenant or owner, plus a copy of their ID':'Rental contract of at least 3 months (or recent rent receipt or utility bill)',HOME_EXTRA:home==='room'?'Only the owner, the tenant, or a registered partner/parent can authorise you':'Contract extension, if it has been renewed',ACT_PROOF:actProof[act]||'Proof of work, study or funds',STU_DOC:nat==='eu'?(act==='stu'?'European Health Insurance Card, or private cover':'Health insurance covering Spain'):'Private policy: full cover, no co-payments, repatriation included'};
