@@ -77,6 +77,13 @@ Sigues cobrando tu prestación mensual mientras trabajas por tu cuenta, durante 
 
 **¿No sabes cuál te conviene?** Pregunta al SEPE cuánta prestación te queda y compara. El pago único te da más dinero al principio; la opción B te da un ingreso mensual mientras pruebas tu negocio.
 
+!!! warning "¿Trabajos de consultoría o freelance mientras cobras el paro?"
+    - **Cualquier trabajo pagado cuenta.** Trabajar por tu cuenta o para una empresa es, en general, incompatible con el paro y con el *subsidio*. Incluye una sola factura, aunque sea un trabajo que no te obligue a darte de alta como autónomo.
+    - **Avisa al SEPE antes de empezar.** Si sigues cobrando sin avisar, el SEPE lo considera una infracción grave: puede quitarte la prestación y pedirte que devuelvas lo cobrado.
+    - **Tus opciones:** date de alta como autónomo y usa la opción A o B de arriba. O deja que el SEPE suspenda tu paro mientras trabajas: si trabajas por tu cuenta menos de 60 meses, puedes pedir que se reanude en los 15 días hábiles siguientes al cese.
+    - **¿Cobras el *subsidio*?** El pago único y la opción de 270 días son solo para la prestación contributiva. Pregunta al SEPE antes de aceptar cualquier trabajo.
+    - **Un contrato de trabajo a tiempo parcial** puede ser compatible con tu prestación, con otras reglas. Avisa al SEPE antes de empezar.
+
 ## 4. Si vienes de fuera de la UE para montar un negocio
 
 Si no eres ciudadano de la UE, el EEE o Suiza, necesitas una **autorización de residencia que permita trabajar por cuenta propia** antes de darte de alta como autónomo o dirigir tu propia empresa. Hay tres vías principales:
@@ -136,5 +143,5 @@ Si no eres ciudadano de la UE, el EEE o Suiza, necesitas una **autorización de 
 
 *También se busca como: capitalizacion, pago unico, paro, sociedad limitada, SL, emprender.*
 
-!!! info "Contenido revisado: 16 de diciembre de 2026"
+!!! info "Contenido revisado: 17 de diciembre de 2026"
     Comprobamos las fuentes oficiales automáticamente cada día y actualizamos esta página cuando cambian. Pasos resumidos a partir de las fuentes oficiales enlazadas en esta página. Las normas sobre prestaciones y sociedades cambian: confirma tu caso con el SEPE o con Barcelona Activa. No es asesoramiento legal ni financiero.

@@ -69,6 +69,7 @@ Until you collect the new card, carry the police report and your appointment pro
 
 - **Online:** the government's [file status service](https://sede.administracionespublicas.gob.es/infoext2/) shows where your application is. You need your file number.
 - **By text message:** the same page explains how to check by SMS to **651 714 610**.
+- **Download the decision:** once it's decided, the decision arrives in [DEHú](https://dehu.redsara.es/), the government's notifications inbox (you need a digital certificate or Cl@ve). Open it within 10 days: after that it counts as delivered anyway.
 
 "En trámite" (in progress) is normal and can last months. It doesn't mean anything is wrong.
 
@@ -84,6 +85,17 @@ By law, Extranjería has **3 months** for most decisions. In practice, Barcelona
 
 !!! tip "Don't call to chase it"
     Phoning rarely speeds things up. Your time is better spent making sure every document is correct and you never miss a notification.
+
+### Travelling while you wait: return authorisation
+
+If your card expires while your renewal is in progress, get a **return authorisation** (*autorización de regreso*) from the police before you travel. It lets you leave Spain and come back within **90 days**, as many times as you need.
+
+- **You need:** to have already applied for the renewal.
+- **Bring:** form EX-13, your passport, your TIE, your renewal application receipt and the fee: form 790, code 012, option *Autorización de regreso* (€10.72 in 2026). Bring a copy of your travel ticket too, just in case.
+- **Book:** on the [cita previa website](https://icp.administracionelectronica.gob.es/icpplus/index.html), choose **Barcelona**, then *POLICÍA-AUTORIZACIÓN DE REGRESO*. It's usually issued on the day.
+- **Fly back into Spain directly.** It's only valid for entering through a Spanish border, not through another Schengen country.
+
+Official page: [Police: return authorisation](https://sede.policia.gob.es/portalCiudadano/_es/tramites_extranjeria_tramite_autorizacionregreso.php)
 
 ## 5. If Extranjería asks for more documents (requerimiento)
 
@@ -121,5 +133,5 @@ A request for documents is **not a refusal**. It is a chance to fix something, s
 - [Law 39/2015 on administrative procedure](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565) (articles 32, 43 and 68: extensions, electronic notifications and requests to fix an application)
 - [Organic Law 4/2000 on foreigners](https://www.boe.es/buscar/act.php?id=BOE-A-2000-544) (first additional provision: decision deadlines)
 
-!!! info "Content reviewed: 15 December 2026"
+!!! info "Content reviewed: 17 December 2026"
     We check the official sources automatically every day and update this page when they change. Rules change: check the information sheet for your permit before you apply. This is not legal advice.

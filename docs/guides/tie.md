@@ -32,6 +32,11 @@ The TIE is the physical card for non-EU residents. It shows your NIE and proves 
 4. **Go to the appointment in person.** You hand over your documents and give your fingerprints. You get a receipt saying where to collect the card.
 5. **Collect your TIE** after about 40 days, with your passport and the receipt.
 
+!!! info "Before you book: check and download your decision"
+    - **Check your file** on the government's [file status service](https://sede.administracionespublicas.gob.es/infoext2/) with your NIE and file number. *Resuelto favorable* means approved, but it's the decision document itself that has legal force, so download it.
+    - **Download the decision** from [DEHú](https://dehu.redsara.es/), the government's notifications inbox, with a digital certificate or Cl@ve. Look under pending and completed notifications. If you applied on paper, it may come by post instead.
+    - **Open electronic notifications within 10 days.** After that, it counts as delivered even if you never opened it, and your deadlines start anyway.
+
 !!! tip "Can't find an appointment?"
     See [How to get an appointment](appointments.md). Appointments are always free: never pay for one.
 
@@ -58,5 +63,5 @@ The TIE is the physical card for non-EU residents. It shows your NIE and proves 
 
 **Official source:** [Barcelona International Welcome: TIE](https://www.barcelona.cat/internationalwelcome/en/identity-card-foreign-nationals-tie)
 
-!!! info "Content reviewed: 15 December 2026"
+!!! info "Content reviewed: 17 December 2026"
     We check the official sources automatically every day and update this page when they change. Steps summarised from the official source linked on this page. Rules change: check it before you book anything. This is not legal advice.

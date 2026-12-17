@@ -77,6 +77,13 @@ You keep receiving your monthly benefit while working for yourself, for **up to 
 
 **Not sure which suits you?** Ask SEPE how much benefit you have left, then compare. The lump sum gives you more money up front; option B gives you a monthly income while you test your business.
 
+!!! warning "Doing consulting or freelance work while on paro?"
+    - **Any paid work counts.** Working for yourself or for an employer is generally incompatible with paro and with the *subsidio*. That includes a single invoice, even for work that wouldn't require you to register as autónomo.
+    - **Tell SEPE before you start.** If you keep receiving benefit without telling them, SEPE treats it as a serious offence: it can end your benefit and ask you to pay back what you received.
+    - **Your options:** register as autónomo and use option A or B above. Or let SEPE pause your paro while you work: if you're self-employed for less than 60 months, you can ask to resume it within 15 working days of stopping.
+    - **On the *subsidio*?** The lump sum and the 270-day option are only for contributory paro. Ask SEPE before you take on any work.
+    - **A part-time employment contract** can be compatible with your benefit, under different rules. Tell SEPE before you start.
+
 ## 4. Arriving from outside the EU to start a business
 
 If you're not an EU, EEA or Swiss citizen, you need a **residence permit that allows self-employment** before you can register as autónomo or run your own company. There are three main routes:
@@ -136,5 +143,5 @@ If you're not an EU, EEA or Swiss citizen, you need a **residence permit that al
 
 *Also known as: capitalizacion, pago unico, paro, unemployment benefit, company, sociedad limitada, SL.*
 
-!!! info "Content reviewed: 16 December 2026"
+!!! info "Content reviewed: 17 December 2026"
     We check the official sources automatically every day and update this page when they change. Steps summarised from the official sources linked on this page. Rules on benefits and companies change: confirm your case with SEPE or Barcelona Activa. This is not legal or financial advice.

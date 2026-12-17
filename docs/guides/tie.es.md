@@ -32,6 +32,11 @@ La TIE es la tarjeta física de los residentes de fuera de la UE. Muestra tu NIE
 4. **Acude a la cita en persona.** Entregas los documentos y te toman las huellas. Te dan un resguardo que indica dónde recoger la tarjeta.
 5. **Recoge tu TIE** pasados unos 40 días, con tu pasaporte y el resguardo.
 
+!!! info "Antes de pedir cita: consulta y descarga tu resolución"
+    - **Consulta tu expediente** en el [servicio de estado de expedientes](https://sede.administracionespublicas.gob.es/infoext2/) con tu NIE y el número de expediente. *Resuelto favorable* significa aprobado, pero lo que tiene valor legal es la resolución en sí, así que descárgala.
+    - **Descarga la resolución** en [DEHú](https://dehu.redsara.es/), el buzón de notificaciones del Gobierno, con certificado digital o Cl@ve. Mira en notificaciones pendientes y realizadas. Si presentaste en papel, puede llegarte por correo postal.
+    - **Abre las notificaciones electrónicas en 10 días.** Pasado ese plazo, se da por notificada aunque no la hayas abierto, y los plazos empiezan a contar igualmente.
+
 !!! tip "¿No encuentras cita?"
     Consulta [Cómo conseguir cita previa](appointments.md). La cita siempre es gratuita: no pagues nunca por ella.
 
@@ -58,5 +63,5 @@ La TIE es la tarjeta física de los residentes de fuera de la UE. Muestra tu NIE
 
 **Fuente oficial:** [Barcelona International Welcome: TIE](https://www.barcelona.cat/internationalwelcome/en/identity-card-foreign-nationals-tie) (en inglés)
 
-!!! info "Contenido revisado: 15 de diciembre de 2026"
+!!! info "Contenido revisado: 17 de diciembre de 2026"
     Comprobamos las fuentes oficiales automáticamente cada día y actualizamos esta página cuando cambian. Pasos resumidos a partir de la fuente oficial enlazada en esta página. Las normas cambian: consúltala antes de pedir cita. No es asesoramiento legal.

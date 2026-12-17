@@ -35,7 +35,7 @@ The landlord must **lodge your deposit with INCASÒL**, the Catalan housing agen
 ## How long the contract lasts
 
 - **Main home:** at least **5 years** (7 if the landlord is a company). Even if the contract says 1 year, it renews each year until then, unless you choose to leave.
-- **Leaving early:** after the first 6 months, you can leave by giving at least 30 days' notice. For contracts signed from **8 October 2026**, there's no penalty for this. Older contracts may still have an agreed penalty; check yours.
+- **Leaving early (*desistimiento*):** after the first 6 months, you can leave by giving at least 30 days' notice. For contracts signed from **8 October 2026**, there's no penalty for this. Older contracts may still have an agreed penalty; check yours.
 - **Rent increases:** capped each year by the official **IRAV** index. If your contract has no clause for updating the rent, it can't go up at all.
 - **New contracts from 8 October 2026:** the landlord can't pass the property tax (IBI) on to you.
 
@@ -72,5 +72,5 @@ Since **1 January 2026**, Catalonia's housing law also covers seasonal ("tempora
 
 **Official sources:** [Spanish Urban Leases Act (LAU), consolidated text](https://www.boe.es/eli/es/l/1994/11/24/29/con) · [OCU: the October 2026 rental changes (Spanish)](https://www.ocu.org/fincas-y-casas/gestion/alquiler/analisis/nuevas-reglas-del-alquiler) · [OMIC: renting a home](https://ajuntament.barcelona.cat/omic/en/renting-home) · [Barcelona International Welcome: renting a flat](https://barcelona.cat/internationalwelcome/en/need/housing/renting-flat) · [Barcelona City Council: public housing and Housing Offices](https://www.barcelona.cat/en/living-in-bcn/with-public-housing)
 
-!!! info "Content reviewed: 12 December 2026"
+!!! info "Content reviewed: 17 December 2026"
     We check the official sources automatically every day and update this page when they change. Rental rules in Catalonia have changed several times in recent years. Check with a Housing Office before you sign. This is not legal advice.

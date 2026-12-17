@@ -69,6 +69,7 @@ Hasta que recojas la nueva tarjeta, lleva la denuncia y el justificante de la ci
 
 - **En línea:** el [servicio de estado de expedientes](https://sede.administracionespublicas.gob.es/infoext2/) del Gobierno muestra en qué punto está tu solicitud. Necesitas el número de expediente.
 - **Por SMS:** la misma página explica cómo consultarlo enviando un SMS al **651 714 610**.
+- **Descarga la resolución:** cuando se resuelva, la resolución llega a [DEHú](https://dehu.redsara.es/), el buzón de notificaciones del Gobierno (necesitas certificado digital o Cl@ve). Ábrela en 10 días: pasado ese plazo, se da por notificada igualmente.
 
 «En trámite» es normal y puede durar meses. No significa que haya ningún problema.
 
@@ -84,6 +85,18 @@ Por ley, Extranjería tiene **3 meses** para la mayoría de resoluciones. En la 
 
 !!! tip "No llames para meter prisa"
     Llamar casi nunca acelera nada. Es mejor dedicar el tiempo a que cada documento esté correcto y a no perderte ninguna notificación.
+
+
+### Viajar mientras esperas: autorización de regreso
+
+Si tu tarjeta caduca mientras la renovación está en trámite, pide a la policía una **autorización de regreso** antes de viajar. Te permite salir de España y volver en un plazo de **90 días**, tantas veces como necesites.
+
+- **Requisito:** haber presentado ya la renovación.
+- **Lleva:** el formulario EX-13, tu pasaporte, tu TIE, el resguardo de la solicitud de renovación y la tasa: modelo 790, código 012, opción *Autorización de regreso* (10,72 € en 2026). Lleva también una copia del billete, por si acaso.
+- **Pide cita** en la [web de cita previa](https://icp.administracionelectronica.gob.es/icpplus/index.html): elige **Barcelona** y después *POLICÍA-AUTORIZACIÓN DE REGRESO*. Normalmente te la dan el mismo día.
+- **Vuelve directamente a España.** Solo sirve para entrar por una frontera española, no por otro país Schengen.
+
+Página oficial: [Policía: autorización de regreso](https://sede.policia.gob.es/portalCiudadano/_es/tramites_extranjeria_tramite_autorizacionregreso.php)
 
 ## 5. Si Extranjería te pide más documentos (requerimiento)
 
@@ -121,5 +134,5 @@ Un requerimiento **no es una denegación**. Es una oportunidad para corregir alg
 - [Ley 39/2015 del procedimiento administrativo](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565) (artículos 32, 43 y 68: ampliación, notificaciones electrónicas y subsanación)
 - [Ley Orgánica 4/2000 de extranjería](https://www.boe.es/buscar/act.php?id=BOE-A-2000-544) (disposición adicional primera: plazos para resolver)
 
-!!! info "Contenido revisado: 15 de diciembre de 2026"
+!!! info "Contenido revisado: 17 de diciembre de 2026"
     Comprobamos las fuentes oficiales automáticamente cada día y actualizamos esta página cuando cambian. Las normas cambian: consulta la hoja informativa de tu autorización antes de presentar nada. Esto no es asesoramiento jurídico.
