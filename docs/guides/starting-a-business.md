@@ -83,6 +83,7 @@ You keep receiving your monthly benefit while working for yourself, for **up to 
     - **Your options:** register as autónomo and use option A or B above. Or let SEPE pause your paro while you work: if you're self-employed for less than 60 months, you can ask to resume it within 15 working days of stopping.
     - **On the *subsidio*?** The lump sum and the 270-day option are only for contributory paro. Ask SEPE before you take on any work.
     - **A part-time employment contract** can be compatible with your benefit, under different rules. Tell SEPE before you start.
+    - **EU citizen without a green NIE yet?** See [If your contract is ending or you lose your job](green-nie.md#if-your-contract-is-ending-or-you-lose-your-job).
 
 ## 4. Arriving from outside the EU to start a business
 

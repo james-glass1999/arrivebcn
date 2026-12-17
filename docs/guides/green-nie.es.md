@@ -47,6 +47,14 @@ Los ciudadanos de la UE, el EEE y Suiza que se quedan más de tres meses deben r
 
 Los documentos que no estén en español necesitan traducción jurada (y apostilla), salvo los formularios multilingües de la UE.
 
+## Si tu contrato termina o pierdes el trabajo
+
+- **No hay duración mínima de contrato.** Por ley, a un trabajador por cuenta ajena solo se le pide una declaración de contratación del empleador o un certificado de empleo. Si una oficina te lo deniega porque tu contrato termina pronto, pide la denegación por escrito. También puedes solicitarlo por recursos propios (pruebas de fondos y un seguro médico que cubra España), que no depende de tu contrato.
+- **Si puedes, consíguelo antes de que termine tu contrato.** Cuando un ciudadano de la UE pide el paro, el SEPE le pide el NIE verde, junto con el pasaporte o el documento de identidad, para identificarle.
+- **¿Has perdido el trabajo?** Mantienes la condición de trabajador si lo perdiste de forma involuntaria y te inscribes como demandante de empleo en el SOC, el servicio de empleo de Cataluña ([inscríbete aquí](https://tramits.gencat.cat/ca/tramits/tramits-temes/Gestio-de-la-demanda-docupacio)). Si trabajaste aquí menos de un año, dura 6 meses desde el fin del contrato; con un año o más, mientras sigas inscrito y buscando trabajo. Después puedes pedir el NIE verde como trabajador, con los papeles del fin del contrato y el justificante de tu inscripción como demandante. [Normas de la UE para demandantes de empleo](https://europa.eu/youreurope/citizens/residence/residence-rights/jobseekers/index_es.htm)
+- **Lo trabajado en otros países de la UE o el EEE cuenta.** El SEPE suma las cotizaciones de países de la UE y del EEE (incluida Noruega) y de Suiza, siempre que tu último trabajo haya sido en España. Pide el **formulario U1** al servicio de empleo o de seguro de desempleo de cada país: el SEPE puede pedir los datos por su cuenta, pero el formulario agiliza el trámite. Si ya cobraste paro en otro país, se descuenta. [SEPE: he trabajado en la UE](https://www.sepe.es/HomeSepe/prestaciones-desempleo/prestaciones-desempleo-trabajo-ue/he-trabajado-quiero-trabajar-en-la-ue.html)
+- **¿Una oficina aplica mal las normas de la UE?** [SOLVIT](https://ec.europa.eu/solvit/index_en.htm) es un servicio gratuito de la UE que se ocupa de casos en que las administraciones no aplican bien los derechos de la UE.
+
 ## Coste y plazos
 
 | | |
@@ -62,5 +70,5 @@ Los documentos que no estén en español necesitan traducción jurada (y apostil
 
 *También se busca como: NIE verde, certificado de registro de ciudadano de la UE, residencia comunitaria, EX-18.*
 
-!!! info "Contenido revisado: 11 de diciembre de 2026"
+!!! info "Contenido revisado: 17 de diciembre de 2026"
     Comprobamos las fuentes oficiales automáticamente cada día y actualizamos esta página cuando cambian. Pasos resumidos a partir de la fuente oficial enlazada en esta página. Las normas cambian: consúltala antes de pedir cita. No es asesoramiento legal.

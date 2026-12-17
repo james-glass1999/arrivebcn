@@ -47,6 +47,14 @@ EU, EEA and Swiss citizens staying more than three months must register as resid
 
 Documents not in Spanish need a sworn translation (and an apostille), except multilingual EU forms.
 
+## If your contract is ending or you lose your job
+
+- **There's no minimum contract length.** By law, an employee only needs an employer declaration or an employment certificate. If an office refuses you because your contract ends soon, ask for the refusal in writing. You can also apply on your own means instead (proof of funds and health insurance covering Spain), which doesn't depend on your contract.
+- **Get it before your contract ends if you can.** When EU citizens claim unemployment benefit (paro), SEPE asks for the green NIE, with your passport or ID, to identify you.
+- **Lost your job?** You keep your status as a worker if you lost the job through no fault of your own and register as a jobseeker with SOC, Catalonia's employment service ([register here](https://tramits.gencat.cat/ca/tramits/tramits-temes/Gestio-de-la-demanda-docupacio)). If you worked here for less than a year, this lasts 6 months from the end of your contract; after a year or more, for as long as you stay registered and keep looking. You can then apply for the green NIE as a worker, with your end-of-contract papers and proof of your jobseeker registration. [EU rules for jobseekers](https://europa.eu/youreurope/citizens/residence/residence-rights/jobseekers/index_en.htm)
+- **Work in other EU or EEA countries counts.** SEPE adds contributions from EU and EEA countries (including Norway) and Switzerland, as long as your last job was in Spain. Ask each country's employment or unemployment insurance service for **form U1**: SEPE can request the data itself, but the form speeds things up. Any benefit you already received abroad is deducted. [SEPE: work in the EU](https://www.sepe.es/HomeSepe/prestaciones-desempleo/prestaciones-desempleo-trabajo-ue/he-trabajado-quiero-trabajar-en-la-ue.html)
+- **An office getting EU rules wrong?** [SOLVIT](https://ec.europa.eu/solvit/index_en.htm) is a free EU service that takes up cases where authorities don't apply EU rights correctly.
+
 ## Cost and time
 
 | | |
@@ -62,5 +70,5 @@ Documents not in Spanish need a sworn translation (and an apostille), except mul
 
 *Also known as: green NIE, EU registration certificate, certificado de registro, residencia comunitaria, EX-18.*
 
-!!! info "Content reviewed: 11 December 2026"
+!!! info "Content reviewed: 17 December 2026"
     We check the official sources automatically every day and update this page when they change. Steps summarised from the official source linked on this page. Rules change: check it before you book anything. This is not legal advice.

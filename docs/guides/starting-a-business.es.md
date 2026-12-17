@@ -83,6 +83,7 @@ Sigues cobrando tu prestación mensual mientras trabajas por tu cuenta, durante 
     - **Tus opciones:** date de alta como autónomo y usa la opción A o B de arriba. O deja que el SEPE suspenda tu paro mientras trabajas: si trabajas por tu cuenta menos de 60 meses, puedes pedir que se reanude en los 15 días hábiles siguientes al cese.
     - **¿Cobras el *subsidio*?** El pago único y la opción de 270 días son solo para la prestación contributiva. Pregunta al SEPE antes de aceptar cualquier trabajo.
     - **Un contrato de trabajo a tiempo parcial** puede ser compatible con tu prestación, con otras reglas. Avisa al SEPE antes de empezar.
+    - **¿Eres ciudadano de la UE y aún no tienes el NIE verde?** Consulta [Si tu contrato termina o pierdes el trabajo](green-nie.md#si-tu-contrato-termina-o-pierdes-el-trabajo).
 
 ## 4. Si vienes de fuera de la UE para montar un negocio
 
