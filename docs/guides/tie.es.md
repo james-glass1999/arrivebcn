@@ -37,6 +37,15 @@ La TIE es la tarjeta física de los residentes de fuera de la UE. Muestra tu NIE
     - **Descarga la resolución** en [DEHú](https://dehu.redsara.es/), el buzón de notificaciones del Gobierno, con certificado digital o Cl@ve. Mira en notificaciones pendientes y realizadas. Si presentaste en papel, puede llegarte por correo postal.
     - **Abre las notificaciones electrónicas en 10 días.** Pasado ese plazo, se da por notificada aunque no la hayas abierto, y los plazos empiezan a contar igualmente.
 
+!!! warning "Viajar antes de tener tu primera TIE"
+    Si te concedieron el permiso en España y aún no tienes la tarjeta, salir es arriesgado: puede que no tengas ningún documento que demuestre tu derecho a volver.
+
+    - **Lo más seguro:** esperar a recoger tu TIE.
+    - **Autorización de regreso:** para un primer permiso, la policía solo la da de forma excepcional. Tu solicitud debe estar ya aprobada, el viaje debe ser necesario y debe haber razones excepcionales, como una emergencia familiar. Lleva pruebas. Ir a casa por vacaciones normalmente no cuenta. Pide cita *POLICÍA-AUTORIZACIÓN DE REGRESO* en la [web de cita previa](https://icp.administracionelectronica.gob.es/icpplus/index.html); consulta [qué llevar](renewals.md#viajar-mientras-esperas-autorizacion-de-regreso).
+    - **Vuelve directamente a España.** Solo es válida en puestos fronterizos españoles, no si haces escala en otro país Schengen.
+    - **Navidad y verano:** a veces la policía publica normas temporales para estas fechas. Compruébalo antes de viajar.
+    - **¿Dudas?** Pregunta a la oficina internacional de tu universidad o a un abogado de extranjería, y no compres billetes sin reembolso hasta tener el documento.
+
 !!! tip "¿No encuentras cita?"
     Consulta [Cómo conseguir cita previa](appointments.md). La cita siempre es gratuita: no pagues nunca por ella.
 

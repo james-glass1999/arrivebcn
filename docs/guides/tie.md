@@ -37,6 +37,15 @@ The TIE is the physical card for non-EU residents. It shows your NIE and proves 
     - **Download the decision** from [DEHú](https://dehu.redsara.es/), the government's notifications inbox, with a digital certificate or Cl@ve. Look under pending and completed notifications. If you applied on paper, it may come by post instead.
     - **Open electronic notifications within 10 days.** After that, it counts as delivered even if you never opened it, and your deadlines start anyway.
 
+!!! warning "Travelling before you have your first TIE"
+    If your permit was granted in Spain and you don't have your card yet, leaving is risky: you may have no document proving your right to come back.
+
+    - **Safest option:** wait until you've collected your TIE.
+    - **Return authorisation:** for a first permit, the police only give one exceptionally. Your application must already be approved, the trip must be necessary and there must be exceptional reasons, such as a family emergency. Bring proof. Going home for the holidays usually doesn't qualify. Book *POLICÍA-AUTORIZACIÓN DE REGRESO* on the [cita previa website](https://icp.administracionelectronica.gob.es/icpplus/index.html); see [what to bring](renewals.md#travelling-while-you-wait-return-authorisation).
+    - **Fly straight back into Spain.** It's only valid at Spanish border posts, not if you change planes in another Schengen country.
+    - **Christmas and summer:** the police sometimes publish temporary rules for these periods. Check before you travel.
+    - **Not sure?** Ask your university's international office or an immigration lawyer, and don't buy non-refundable tickets until you have the document.
+
 !!! tip "Can't find an appointment?"
     See [How to get an appointment](appointments.md). Appointments are always free: never pay for one.
 
