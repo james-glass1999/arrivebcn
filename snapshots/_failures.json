@@ -1,8 +1,16 @@
 {
-  "long-term-residence": 14,
-  "permit-family-of-spanish-citizen": 12,
-  "permit-job-search-after-studies": 12,
-  "permit-non-lucrative": 12,
-  "permit-researcher": 12,
-  "renewal-non-lucrative": 14
+  "aeat-036-hub": 1,
+  "aeat-037-abolished": 1,
+  "long-term-residence": 15,
+  "modelo-720": 1,
+  "permit-family-of-spanish-citizen": 13,
+  "permit-job-search-after-studies": 13,
+  "permit-non-lucrative": 13,
+  "permit-researcher": 13,
+  "renewal-non-lucrative": 15,
+  "renta-dates": 1,
+  "sepe-benefit-while-self-employed": 1,
+  "sepe-lump-sum": 1,
+  "special-regime-new-arrivals": 1,
+  "tax-residence": 1
 }
