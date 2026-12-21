@@ -35,7 +35,7 @@ El propietario debe **depositar tu fianza en el INCASÒL**, el organismo catalá
 ## Cuánto dura el contrato
 
 - **Vivienda habitual:** al menos **5 años** (7 si el propietario es una empresa). Aunque el contrato diga 1 año, se renueva cada año hasta entonces, salvo que tú decidas irte.
-- **Irte antes (*desistimiento*):** pasados los primeros 6 meses, puedes irte avisando con al menos 30 días. En los contratos firmados desde el **8 de octubre de 2026**, sin penalización. Los anteriores pueden mantener una penalización pactada; revisa el tuyo.
+- **Irte antes (*desistimiento*):** pasados los primeros 6 meses, puedes irte avisando con al menos 30 días. En los contratos firmados desde el **8 de octubre de 2026**, sin penalización. Los anteriores pueden mantener una penalización pactada; revisa el tuyo. En un **contrato de vivienda temporal**, el plazo es más corto: puedes irte pasado el primer mes avisando con al menos 10 días, también sin penalización.
 - **Subidas del alquiler:** limitadas cada año por el índice oficial **IRAV**. Si tu contrato no tiene cláusula de actualización, el alquiler no puede subir.
 - **Contratos nuevos desde el 8 de octubre de 2026:** el propietario no puede repercutirte el IBI.
 
@@ -72,5 +72,5 @@ Desde el **1 de enero de 2026**, la ley catalana de vivienda también regula los
 
 **Fuentes oficiales:** [Ley de Arrendamientos Urbanos (LAU), texto consolidado](https://www.boe.es/eli/es/l/1994/11/24/29/con) · [OCU: los cambios del alquiler de octubre de 2026](https://www.ocu.org/fincas-y-casas/gestion/alquiler/analisis/nuevas-reglas-del-alquiler) · [OMIC: alquilar una vivienda](https://ajuntament.barcelona.cat/omic/en/renting-home) (en inglés) · [Barcelona International Welcome: alquilar un piso](https://barcelona.cat/internationalwelcome/en/need/housing/renting-flat) (en inglés) · [Ayuntamiento de Barcelona: vivienda pública y Oficinas de Vivienda](https://www.barcelona.cat/en/living-in-bcn/with-public-housing) (en inglés)
 
-!!! info "Contenido revisado: 17 de diciembre de 2026"
+!!! info "Contenido revisado: 21 de diciembre de 2026"
     Comprobamos las fuentes oficiales automáticamente cada día y actualizamos esta página cuando cambian. Las normas de alquiler en Cataluña han cambiado varias veces en los últimos años. Consulta en una Oficina de Vivienda antes de firmar. No es asesoramiento legal.
