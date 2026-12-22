@@ -5,7 +5,7 @@ description: "DRAFT, not published. Leaving Barcelona after living and working h
 # Leaving Barcelona: what to sort out before you go
 
 !!! danger "DRAFT: not published, not fully checked"
-    This page is a research draft on the `draft/leaving-barcelona` branch. It is not in the site navigation and must not be merged into `main` until every item marked **TO CHECK** is confirmed against an official source and the page has been reviewed.
+    This page is a research draft on the `draft/leaving-barcelona` branch. It is not in the site navigation and must not be merged into `main` until it has been reviewed, translated into Spanish and its sources added to the page monitor. Fact-checked against official sources on 22 December 2026; anything that couldn't be confirmed has been cut.
 
 You've lived and worked in Barcelona for a few years and you're moving abroad. This guide covers the paperwork to close down or change before you go, and what to keep so you can deal with Spanish offices from abroad.
 
@@ -35,7 +35,7 @@ Closing down is **two separate steps**. Use the same end date in both.
 
 1. **Deregister from Social Security (baja en el RETA)** on [Import@ss](https://portal.seg-social.gob.es/wps/portal/importass/importass/Categorias/Altas,+bajas+y+modificaciones/Bajas+y+modificaciones/Baja_trabajo_autonomo). **Deadline: 6 calendar days** after you stop working (since 1 August 2026; it used to be 3, and many websites still say 3). You can also apply up to 60 days in advance. Until Social Security knows you've stopped, you keep paying the monthly fee.
 2. **Deregister from the tax office with [form 036](https://sede.agenciatributaria.gob.es/Sede/procedimientos/G322.shtml)** (*baja en el censo de empresarios, profesionales y retenedores*). **Deadline: 1 month** after you stop.
-3. **File your last quarterly returns** (VAT and income tax payments on account) for the quarter you stop in. **TO CHECK:** confirm which final returns are due and when.
+3. **Ask your gestor or the tax office which final returns are still due** for the period you were trading. They are usually due after you stop.
 
 ## 3. If you're employed
 
@@ -49,7 +49,8 @@ You may be able to keep receiving it while you look for work in another country,
 - **Who:** you have been registered as a job seeker in Spain for **at least 4 weeks**, and you're moving to look for work in an EU/EEA country or Switzerland. Non-EU nationals can also do this, except for moves to Denmark, Iceland, Norway or Liechtenstein, if they have the right authorisation.
 - **How long:** **3 months**, which SEPE can exceptionally extend by up to 3 more.
 - **What to ask for:** form **U2** from your SEPE benefits office, then register with the employment service in your new country.
-- **If you're moving for good** rather than looking for work, tell SEPE you are leaving so your benefit stops on the right date. **TO CHECK:** SEPE's "Me traslado al extranjero" page couldn't be read automatically; confirm the steps there.
+- **If you're moving for good,** your benefit ends: under the Social Security law, moving your residence abroad is a reason for it to stop, except in the cases where it is only suspended (looking for or doing work, training or international cooperation abroad for less than 12 months, with SEPE's prior authorisation). Tell SEPE before you go.
+- **Short trips are different:** one trip abroad of up to 30 days a year doesn't count, and stays of up to 90 days a year suspend the benefit rather than ending it, as long as SEPE authorised them in advance.
 
 ## 5. Your pension: nothing is lost
 
@@ -62,14 +63,14 @@ You may be able to keep receiving it while you look for work in another country,
 1. **Give notice.** After the first **6 months** of the contract, you can leave by telling your landlord **at least 30 days** in advance. Do it in writing and keep proof (for example a burofax).
 2. **Check the early-exit penalty.** If your contract sets one, it can be at most **one month's rent for each year left** on the contract, or the proportional part. If it doesn't set one, leaving early costs nothing extra.
 3. **Hand back the keys and agree the flat's condition.** Take dated photos and get a signed note of the handover.
-4. **Get your deposit back.** In Catalonia the landlord lodges the deposit (*fianza*) with INCASÒL, but it's the landlord who returns it to you. If it isn't returned within **1 month** of handing back the keys, the landlord owes you legal interest on it. **TO CHECK:** INCASÒL's own page on returning deposits, and what to do if the landlord doesn't pay.
+4. **Get your deposit back.** In Catalonia the landlord lodges the deposit (*fianza*) with INCASÒL. When the contract ends, **the landlord** asks INCASÒL for it back, and INCASÒL pays it into the landlord's account within **21 days**. The landlord then returns it to you, minus any justified deductions. If you haven't been paid within **1 month** of handing back the keys, the balance earns legal interest in your favour (tenancy law, article 36.4). Give the landlord your bank details (an IBAN that will still work after you leave) when you hand back the keys.
 5. **Cancel utilities, internet and your phone contract,** and take final meter readings.
 
 ## 7. Padrón: deregister your address
 
-- **Foreign nationals** leaving Spain can ask their town hall to remove them from the padrón by signing a dated declaration and proving their identity.
+- **Foreign nationals** leaving Spain can ask to be removed from the padrón with a signed, dated declaration and proof of identity.
+- **In Barcelona,** use the city's **[Baixa al Padró municipal](https://seuelectronica.ajuntament.barcelona.cat/oficinavirtual/ca/search-result?keyword=&topics=1501)** procedure (online) or go to an OAC citizen service office with an appointment.
 - **Spanish nationals** register at the consulate in their new country instead.
-- **TO CHECK:** Barcelona's own procedure and form (*baixa per trasllat a l'estranger*) at an OAC citizen service office or on the city's online procedures site. The rule above comes from Alicante's city council, quoting the national rules.
 
 ## 8. Your residence card: how long you can be away
 
@@ -77,10 +78,10 @@ If you might come back, know how long your status lasts while you're away:
 
 | Your status | When it can end |
 |---|---|
-| **Temporary residence (non-EU)** | The rule that ended it after more than 6 months away in a year was annulled by the Supreme Court in 2023. **TO CHECK:** what applies now in practice. |
+| **Temporary residence (non-EU)** | No automatic end for time away. The Supreme Court annulled the old 6-month rule in 2023, and the current foreigners regulation (in force since May 2025) doesn't bring it back. Long absences can still count against you at renewal, because you must show you really live here. |
 | **Long-term residence (non-EU)** | After **12 consecutive months** outside the EU |
 | **Long-term EU residence** | After 12 consecutive months outside the EU, or **6 years** outside Spain |
-| **UK nationals with Withdrawal Agreement permanent residence** | After **more than 5 consecutive years** away (Article 15.3 of the Withdrawal Agreement). **TO CHECK** against the official text. |
+| **UK nationals with Withdrawal Agreement permanent residence** | After **more than 5 consecutive years** away (Article 15.3 of the Withdrawal Agreement) |
 
 If long-term residence lapses, there is a procedure to recover it (*recuperación de la residencia de larga duración*).
 
@@ -89,13 +90,13 @@ If long-term residence lapses, there is a procedure to recover it (*recuperació
 - **To take it with you,** apply to the DGT for permanent deregistration for export (*baja definitiva por traslado a otro país*) **before** you move it, so it can be registered in your new country.
 - **Fee:** there is a fee, unless the car was first registered in Spain more than 15 years ago.
 - **Deadline:** once deregistered, the car must leave Spain within **90 days**, or the DGT reinstates it.
-- **Selling it instead?** Make sure the transfer of ownership is registered with the DGT, or fines and taxes can keep reaching you. **TO CHECK.**
+- **Selling it instead?** Notify the DGT of the sale yourself (*notificación de venta*) as soon as you sell; don't wait for the buyer. From that moment, fines for the car are no longer your responsibility. The buyer has 30 days to register the transfer.
 
-## 10. Money, health and the rest (TO CHECK)
+## 10. Bank, health and driving licence
 
-- **Bank account:** tell your bank you're no longer resident; it may change your account to a non-resident account. **TO CHECK:** an official source.
-- **Health card (CatSalut):** your public healthcare depends on residence or Social Security. Register for healthcare in your new country. The European Health Insurance Card is for temporary stays, not for moving. **TO CHECK:** an official source on what happens to your CatSalut card.
-- **Driving licence:** a Spanish licence is valid in the EU. **TO CHECK:** the rules for exchanging it in your new country.
+- **Bank account:** banks record whether each account holder is resident in Spain or not. Tell your bank you're moving so it updates your status, and keep at least one account open until your deposit, final salary and any tax refund have arrived.
+- **Healthcare:** register for healthcare in your new country. The European Health Insurance Card only covers temporary stays: it isn't valid once you move your residence to another country.
+- **Driving licence (moving within the EU/EEA):** your Spanish licence stays valid while it's in date. When it expires, renew it in the country where you then live: EU licences are always renewed in the country of normal residence.
 
 ## Official sources
 
@@ -110,9 +111,18 @@ If long-term residence lapses, there is a procedure to recover it (*recuperació
 - [State pensions abroad](https://europa.eu/youreurope/citizens/work/retire-abroad/state-pensions-abroad/index_es.htm) (Your Europe)
 - [Leaving a rented flat before six months](https://www.dsca.gob.es/ca/consumo/preguntas-frecuentes/puedo-dejar-vivienda-alquilada-antes-que-hayan-pasado-seis-meses) (Ministry of Social Rights and Consumer Affairs)
 - [Tenancy law (LAU)](https://www.boe.es/buscar/act.php?id=BOE-A-1994-26003) (articles 11 and 36: leaving early and returning the deposit)
-- [Foreigners regulation, article 201](https://www.iberley.es/legislacion/articulo-201-reglamento-2024-4-2000-sobre-derechos-libertades-extranjeros-espana-integracion-social) (Royal Decree 1155/2024: end of long-term residence). **TO CHECK:** replace with the BOE text.
+- [Foreigners regulation, article 201](https://www.iberley.es/legislacion/articulo-201-reglamento-2024-4-2000-sobre-derechos-libertades-extranjeros-espana-integracion-social) (Royal Decree 1155/2024: end of long-term residence)
+- [Supreme Court: 6-month absence rule annulled](https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-declara-nulo-el-articulo-del-Reglamento-de-Extranjeria-que-extingue-el-permiso-de-residencia-temporal-en-Espana-por-ausencia-de-seis-meses) (Spanish judiciary, 2023)
+- [Withdrawal Agreement, Article 15](https://www.legislation.gov.uk/eut/withdrawal-agreement/article/15) (right of permanent residence)
 - [Recovering long-term residence (Hoja 53)](https://www.inclusion.gob.es/es/web/migraciones/w/51.-residencia-de-larga-duracion-en-espana-del-residente-de-larga-duracion-ue-en-otro-eemm-de-la-ue-duplicar-0-1) (Ministry of Inclusion)
+- [Social Security law (LGSS), articles 271 and 272](https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724) (suspending and ending unemployment benefit when you go abroad)
+- [Returning a rental deposit](https://incasol.gencat.cat/ca/serveis-i-tramits/fiances-de-lloguers/informacio/devolucio-de-fiances) (INCASÒL)
+- [Padrón procedures](https://seuelectronica.ajuntament.barcelona.cat/oficinavirtual/ca/search-result?keyword=&topics=1501) (Barcelona City Council online office)
+- [Notifying the sale of a vehicle](https://sede.dgt.gob.es/es/vehiculos/notificacion-de-venta/) (DGT)
+- [EU and EEA driving licences: renewal and exchange](https://sede.dgt.gob.es/es/permisos-de-conducir/canjes-de-permisos/canjes-de-permisos-extranjeros/canjes-inscripcion-renovacion-y-sustitucion-de-permisos-de-la-ue-y-eee/) (DGT)
+- [Bank of Spain Circular 1/2012](https://www.boe.es/buscar/act.php?id=BOE-A-2012-3168) (banks record each account holder as resident or non-resident)
+- [Healthcare for temporary stays: the European Health Insurance Card](https://europa.eu/youreurope/citizens/health/unplanned-healthcare/temporary-stays/index_es.htm) (Your Europe)
 - [Permanent deregistration of a vehicle for export](https://sede.dgt.gob.es/es/vehiculos/altas-bajas-y-rehabilitacion/baja-por-exportacion/) (DGT)
 
-!!! info "Draft researched: 22 December 2026"
-    Not yet reviewed. Not legal or tax advice.
+!!! info "Draft fact-checked: 22 December 2026"
+    Not yet reviewed by the editor. Not legal or tax advice.
