@@ -1,17 +1,8 @@
 {
-  "aeat-036-hub": 2,
-  "aeat-037-abolished": 2,
-  "file-status": 1,
-  "long-term-residence": 16,
-  "modelo-720": 2,
-  "permit-family-of-spanish-citizen": 14,
-  "permit-job-search-after-studies": 14,
-  "permit-non-lucrative": 14,
-  "permit-researcher": 14,
-  "renewal-non-lucrative": 16,
-  "renta-dates": 2,
-  "sepe-benefit-while-self-employed": 2,
-  "sepe-lump-sum": 2,
-  "special-regime-new-arrivals": 2,
-  "tax-residence": 2
+  "long-term-residence": 17,
+  "permit-family-of-spanish-citizen": 15,
+  "permit-job-search-after-studies": 15,
+  "permit-non-lucrative": 15,
+  "permit-researcher": 15,
+  "renewal-non-lucrative": 17
 }
