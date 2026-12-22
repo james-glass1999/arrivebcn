@@ -19,7 +19,9 @@ UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like 
 DROP = ["script", "style", "noscript", "nav", "header", "footer", "aside", "form", "iframe", "svg", "button"]
 NOISE = [r"cookie", r"^\s*(share|compartir|imprimir|print)\s*$", r"open in a new window", r"^\s*$",
          # "today's date" lines that some sites print on every page (e.g. the police site)
-         r"^(lunes|martes|miércoles|jueves|viernes|sábado|domingo|dilluns|dimarts|dimecres|dijous|divendres|dissabte|diumenge|monday|tuesday|wednesday|thursday|friday|saturday|sunday),? \d{1,2}( de)? \w+( de)? \d{4}$"]
+         r"^(lunes|martes|mi[eé]rcoles|jueves|viernes|s[aá]bado|domingo|dilluns|dimarts|dimecres|dijous|divendres|dissabte|diumenge|monday|tuesday|wednesday|thursday|friday|saturday|sunday),? \d{1,2}( de)? \w+( de)? \d{4}$",
+         # file sizes next to download links, which change when a PDF is re-saved
+         r"^\(?(pdf|doc|docx)?,? ?[\d.,]+ ?[kKmM]B\)?$"]
 ES = {"de", "la", "el", "los", "las", "para", "con", "por", "del", "una"}
 EN = {"the", "and", "of", "to", "for", "with", "your", "you", "is", "are"}
 
