@@ -45,6 +45,9 @@ Rules:
   step order changed. "cosmetic" means wording, layout, dates of the page itself, or navigation only.
 - Only report what the diff shows. Do not guess at rules that are not in it.
 - If our guide already matches the new text, say so and mark it cosmetic.
+- If the page announces upcoming changes to rules, fees or prices that our guide quotes
+  (for example "new fares for 2027"), mark it substantive, even if the new figures are not
+  on this page yet: our guide will need checking.
 - Quote guide headings exactly as they appear in the guide.
 - Write in plain English, short sentences.
 
