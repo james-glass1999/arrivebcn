@@ -77,6 +77,9 @@ details.more{margin-top:12px}details.more>summary{list-style:none;cursor:pointer
 .other h2{font-size:clamp(24px,3vw,32px);line-height:1.1;margin-bottom:6px}
 .other>p{margin:0 0 18px;color:var(--muted);max-width:70ch}
 .dep{margin:4px 0 0;font-size:14.5px;color:var(--muted)}.dep b{color:var(--ink)}
+.loops{padding-bottom:0}.loops+.other{padding-top:clamp(20px,3vw,36px)}
+.jump{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:16px;font-size:14px}.jump span{font-weight:600}.jump a{color:inherit;text-decoration:none;border:1.5px solid currentColor;border-radius:999px;padding:6px 14px;min-height:36px;display:inline-flex;align-items:center;font-weight:600}.jump a:hover{background:rgba(255,255,255,.15)}.jump a:focus-visible{outline:3px solid currentColor;outline-offset:2px}
+html{scroll-behavior:smooth}#yourroute,#loops,#other{scroll-margin-top:12px}
 .loops .card{border-top-color:var(--red)}
 .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:14px}
 .card{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--yel);border-radius:10px;padding:16px 18px}
@@ -97,7 +100,8 @@ footer p{max-width:80ch;margin:0 auto 8px}
   <div class="topbar"><span style="font-size:15px"><a href="../../es/" style="color:inherit;font-weight:600">← Volver a ArriveBCN</a></span><nav class="lang" aria-label="Idioma"><a href="/tool/" lang="en" hreflang="en">EN</a><a aria-current="page" lang="es">ES</a></nav></div>
   <h1>Tus trámites en Barcelona, en el orden correcto</h1>
   <p>Responde unas preguntas y obtén tu lista personal: qué trámites necesitas, en qué orden, qué llevar y dónde pedir cita.</p>
-  <span class="proto">Revisado con fuentes oficiales el 16 de diciembre de 2026 · no es asesoramiento legal</span>
+  <span class="proto">Revisado con fuentes oficiales el 22 de diciembre de 2026 · no es asesoramiento legal</span>
+  <nav class="jump" aria-label="En esta página"><span>Ir a:</span><a href="#yourroute">Tu ruta</a><a href="#loops">¿Atrapado en un círculo?</a><a href="#other">Otras situaciones</a></nav>
 </header>
 
 <main class="band">
@@ -126,7 +130,7 @@ footer p{max-width:80ch;margin:0 auto 8px}
    <p class="small">Tus respuestas se quedan en este navegador.</p><button type="button" id="startover">Empezar de nuevo</button>
   </form>
 
-  <section aria-live="polite">
+  <section aria-live="polite" id="yourroute">
    <div class="route-head" id="rhead">
     <div><h2 id="rt">Tu ruta</h2>
      <div class="meter"><i id="bar"></i></div><div class="small" id="prog"></div></div>
@@ -137,13 +141,13 @@ footer p{max-width:80ch;margin:0 auto 8px}
  </div>
 </main>
 
-<section class="band loops" aria-labelledby="lp">
+<section class="band other loops" id="loops" aria-labelledby="lp">
  <h2 id="lp">¿Atrapado en un círculo?</h2>
  <p>Muchos pasos necesitan otro antes. Estos son los círculos más comunes y las salidas oficiales.</p>
  <div class="cards"><div class="card"><h3>Sin piso no hay padrón</h3><p>No necesitas tu propio contrato. Puedes empadronarte en casa de otra persona, como una habitación o con amigos, con una autorización firmada del propietario o del inquilino principal y una copia de su documento. Si alquilas, basta un contrato de al menos 3 meses.</p><a href="/es/barcelona/padron/">Guía del padrón →</a></div><div class="card"><h3>El casero pide un NIE</h3><p>Ciudadanos de la UE: en la cita del NIE verde no piden el padrón salvo que hayas cambiado de domicilio, así que puedes sacarlo antes con tu contrato de trabajo o pruebas de fondos. Fuera de la UE con visado o permiso: tu NIE ya aparece en él. Cualquier otra persona puede pedir un certificado de NIE (formulario EX-15) para firmar un contrato.</p><a href="/es/guides/green-nie/">NIE verde →</a><a href="/es/guides/nie/">Certificado de NIE →</a></div><div class="card"><h3>Sin cuenta española, y el banco pide tu NIE</h3><p>La mayoría de bancos abren una cuenta de no residente con tu pasaporte y un certificado de no residente de la policía. Los bancos por app te dan un IBAN español en minutos. Y en la UE, rechazar una cuenta de otro país de la UE es ilegal.</p><a href="/es/guides/bank-account/">Guía de cuenta bancaria →</a></div><div class="card"><h3>El trabajo pide número de la Seguridad Social, pero no tienes NIE</h3><p>Los ciudadanos de la UE pueden obtenerlo en línea solo con el pasaporte. Fuera de la UE: usa la resolución de tu permiso. Tu empresa también puede pedirlo por ti.</p><a href="/es/guides/social-security/">Guía de la Seguridad Social →</a></div><div class="card"><h3>La tarjeta sanitaria necesita el padrón</h3><p>Empadrónate en cuanto tengas cualquier dirección, aunque sea una habitación. Mientras llega la tarjeta, usa tu seguro privado o la Tarjeta Sanitaria Europea.</p><a href="/es/barcelona/health-card/">Guía de la tarjeta sanitaria →</a></div></div>
 </section>
 
-<section class="band other" aria-labelledby="oth">
+<section class="band other" id="other" aria-labelledby="oth">
  <h2 id="oth">Otras situaciones</h2>
  <p>Estas situaciones siguen otra ruta. Cada una enlaza a la página oficial o a un servicio público y gratuito de asesoramiento.</p>
  <div class="cards">
@@ -173,7 +177,7 @@ footer p{max-width:80ch;margin:0 auto 8px}
 
 <footer class="band">
  <p><strong>ArriveBCN es una guía independiente: no es una web oficial ni ofrece asesoramiento legal.</strong> Cada paso enlaza a su fuente oficial (la mayoría en inglés): consúltala antes de pedir cita. Para tu caso concreto, pregunta al SAIER, a Barcelona Activa, a una gestoría o a un abogado de extranjería.</p>
- <p>Revisado con fuentes oficiales el 16 de diciembre de 2026. Las páginas oficiales se vigilan a diario. ¿Has visto un error? Escribe a <a href="mailto:hello@arrivebcn.com" style="color:var(--red)">hello@arrivebcn.com</a>. <a href="../" style="color:var(--red)">English version</a></p>
+ <p>Revisado con fuentes oficiales el 22 de diciembre de 2026. Las páginas oficiales se vigilan a diario. ¿Has visto un error? Escribe a <a href="mailto:hello@arrivebcn.com" style="color:var(--red)">hello@arrivebcn.com</a>. <a href="../" style="color:var(--red)">English version</a></p>
 </footer>
 <div id="toast" role="status"></div>
 

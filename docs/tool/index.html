@@ -77,6 +77,9 @@ details.more{margin-top:12px}details.more>summary{list-style:none;cursor:pointer
 .other h2{font-size:clamp(24px,3vw,32px);line-height:1.1;margin-bottom:6px}
 .other>p{margin:0 0 18px;color:var(--muted);max-width:70ch}
 .dep{margin:4px 0 0;font-size:14.5px;color:var(--muted)}.dep b{color:var(--ink)}
+.loops{padding-bottom:0}.loops+.other{padding-top:clamp(20px,3vw,36px)}
+.jump{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:16px;font-size:14px}.jump span{font-weight:600}.jump a{color:inherit;text-decoration:none;border:1.5px solid currentColor;border-radius:999px;padding:6px 14px;min-height:36px;display:inline-flex;align-items:center;font-weight:600}.jump a:hover{background:rgba(255,255,255,.15)}.jump a:focus-visible{outline:3px solid currentColor;outline-offset:2px}
+html{scroll-behavior:smooth}#yourroute,#loops,#other{scroll-margin-top:12px}
 .loops .card{border-top-color:var(--red)}
 .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:14px}
 .card{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--yel);border-radius:10px;padding:16px 18px}
@@ -97,7 +100,8 @@ footer p{max-width:80ch;margin:0 auto 8px}
   <div class="topbar"><span style="font-size:15px"><a href="../" style="color:inherit;font-weight:600">← Back to ArriveBCN</a></span><nav class="lang" aria-label="Language"><a aria-current="page" lang="en">EN</a><a href="/tool/es/" lang="es" hreflang="es">ES</a></nav></div>
   <h1>Your Barcelona paperwork, in the right order</h1>
   <p>Answer a few questions and get a personal checklist: which procedures you need, in what order, what to bring, and where to book.</p>
-  <span class="proto">Checked against official sources on 16 December 2026 · not legal advice</span>
+  <span class="proto">Checked against official sources on 22 December 2026 · not legal advice</span>
+  <nav class="jump" aria-label="On this page"><span>Jump to:</span><a href="#yourroute">Your route</a><a href="#loops">Stuck in a loop?</a><a href="#other">Other situations</a></nav>
 </header>
 
 <main class="band">
@@ -126,7 +130,7 @@ footer p{max-width:80ch;margin:0 auto 8px}
    <p class="small">Your answers stay in this browser.</p><button type="button" id="startover">Start again</button>
   </form>
 
-  <section aria-live="polite">
+  <section aria-live="polite" id="yourroute">
    <div class="route-head" id="rhead">
     <div><h2 id="rt">Your route</h2>
      <div class="meter"><i id="bar"></i></div><div class="small" id="prog"></div></div>
@@ -137,13 +141,13 @@ footer p{max-width:80ch;margin:0 auto 8px}
  </div>
 </main>
 
-<section class="band loops" aria-labelledby="lp">
+<section class="band other loops" id="loops" aria-labelledby="lp">
  <h2 id="lp">Stuck in a loop?</h2>
  <p>Many steps need another one first. These are the most common circles, and the official ways out.</p>
  <div class="cards"><div class="card"><h3>No flat, so no padrón</h3><p>You don't need your own contract. You can register at someone else's home, such as a room or with friends, with a signed authorisation from the owner or main tenant and a copy of their ID. If you rent, a contract of at least 3 months is enough.</p><a href="/barcelona/padron/">Padrón guide →</a></div><div class="card"><h3>The landlord wants an NIE</h3><p>EU citizens: the green NIE appointment doesn't ask for the padrón unless your address has changed, so you can get it first with your job contract or proof of funds. Non-EU with a visa or permit: your NIE is already on it. Anyone else can request an NIE certificate (form EX-15) to sign a contract.</p><a href="/guides/green-nie/">Green NIE →</a><a href="/guides/nie/">NIE certificate →</a></div><div class="card"><h3>No Spanish bank account, and the bank wants your NIE</h3><p>Most banks open a non-resident account with your passport and a non-residence certificate from the police. App banks can give you a Spanish IBAN in minutes. And in the EU, refusing an account from another EU country is illegal.</p><a href="/guides/bank-account/">Bank account guide →</a></div><div class="card"><h3>The job needs a Social Security number, but you have no NIE</h3><p>EU citizens can get the number online with just their passport. Non-EU: use your permit decision. Your employer can also request it for you.</p><a href="/guides/social-security/">Social Security guide →</a></div><div class="card"><h3>The health card needs the padrón</h3><p>Register on the padrón as soon as you have any address, even a room. Until your card arrives, use your private insurance or European Health Insurance Card.</p><a href="/barcelona/health-card/">Health card guide →</a></div></div>
 </section>
 
-<section class="band other" aria-labelledby="oth">
+<section class="band other" id="other" aria-labelledby="oth">
  <h2 id="oth">Other situations</h2>
  <p>These need a different route from the checklist above. Each links to the official page or a free public advice service.</p>
  <div class="cards">
@@ -173,7 +177,7 @@ footer p{max-width:80ch;margin:0 auto 8px}
 
 <footer class="band">
  <p><strong>ArriveBCN is an independent guide, not an official government site, and not legal advice.</strong> Every step links to its official source: check it before you book. For your specific case, ask SAIER, Barcelona Activa, a gestoría or an immigration lawyer.</p>
- <p>Checked against official sources on 16 December 2026. Official pages are monitored daily for changes. Spotted a mistake? Email <a href="mailto:hello@arrivebcn.com" style="color:var(--red)">hello@arrivebcn.com</a>. <a href="es/" style="color:var(--red)">Versión en español</a></p>
+ <p>Checked against official sources on 22 December 2026. Official pages are monitored daily for changes. Spotted a mistake? Email <a href="mailto:hello@arrivebcn.com" style="color:var(--red)">hello@arrivebcn.com</a>. <a href="es/" style="color:var(--red)">Versión en español</a></p>
 </footer>
 <div id="toast" role="status"></div>
 
