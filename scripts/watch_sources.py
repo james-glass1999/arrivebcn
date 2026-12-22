@@ -17,7 +17,20 @@ OUT = ROOT / "changes"
 FAILS = SNAP / "_failures.json"
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36"
 DROP = ["script", "style", "noscript", "nav", "header", "footer", "aside", "form", "iframe", "svg", "button"]
-NOISE = [r"cookie", r"^\s*(share|compartir|imprimir|print)\s*$", r"open in a new window", r"^\s*$"]
+NOISE = [r"cookie", r"^\s*(share|compartir|imprimir|print)\s*$", r"open in a new window", r"^\s*$",
+         # "today's date" lines that some sites print on every page (e.g. the police site)
+         r"^(lunes|martes|miércoles|jueves|viernes|sábado|domingo|dilluns|dimarts|dimecres|dijous|divendres|dissabte|diumenge|monday|tuesday|wednesday|thursday|friday|saturday|sunday),? \d{1,2}( de)? \w+( de)? \d{4}$"]
+ES = {"de", "la", "el", "los", "las", "para", "con", "por", "del", "una"}
+EN = {"the", "and", "of", "to", "for", "with", "your", "you", "is", "are"}
+
+
+def language(text):
+    """Rough guess of a page's main language: 'es', 'en' or '' if unclear."""
+    words = re.findall(r"[a-záéíóúñ]+", text.lower())
+    es, en = sum(w in ES for w in words), sum(w in EN for w in words)
+    if es + en < 20:
+        return ""
+    return "es" if es > 2 * en else "en" if en > 2 * es else ""
 
 
 def fetch(url):
@@ -76,6 +89,11 @@ def main():
             print(f"BASELINE {name}")
             continue
         old = snap.read_text()
+        old_lang, new_lang = language(old), language(text)
+        if old_lang and new_lang and old_lang != new_lang:
+            # Some sites serve a different language from one day to the next: not a content change
+            print(f"LANGUAGE {name}: served in {new_lang}, saved copy is {old_lang}; skipped")
+            continue
         if old == text:
             print(f"SAME {name}")
             continue

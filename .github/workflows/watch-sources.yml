@@ -7,6 +7,7 @@ on:
     paths:
       - "sources.yml"
       - "scripts/watch_sources.py"
+      - "scripts/impact_notes.py"
       - ".github/workflows/watch-sources.yml"
 permissions:
   contents: write
@@ -29,6 +30,10 @@ jobs:
           git config user.email "actions@users.noreply.github.com"
           git add snapshots
           git diff --cached --quiet || (git commit -m "Update official-page snapshots [skip ci]" && git push)
+      - name: Draft an impact note for each change (AI, for review)
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python scripts/impact_notes.py
       - name: Open an issue for each changed page
         env:
           GH_TOKEN: ${{ github.token }}
@@ -40,5 +45,9 @@ jobs:
               changed-*) t="Official page changed: ${n#changed-}";;
               *) t="Official page unreachable: ${n#unreachable-}";;
             esac
-            gh issue create --title "$t" --body-file "$f" --label official-change || gh issue create --title "$t" --body-file "$f"
+            labels="official-change"
+            [ -f "changes/$n.label" ] && labels="$labels,$(cat "changes/$n.label")"
+            gh issue create --title "$t" --body-file "$f" --label "$labels" \
+              || gh issue create --title "$t" --body-file "$f" --label official-change \
+              || gh issue create --title "$t" --body-file "$f"
           done

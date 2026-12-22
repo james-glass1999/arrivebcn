@@ -1,0 +1,33 @@
+name: Test the AI impact note on a past change
+# Manual only. Runs the assistant on a change from the snapshot history and shows
+# the draft note in the run summary. It opens no issue and changes nothing.
+on:
+  workflow_dispatch:
+    inputs:
+      source:
+        description: "Source name from sources.yml (e.g. tmb-fares)"
+        required: true
+        default: tmb-fares
+      commit:
+        description: "Commit that changed snapshots/<source>.txt"
+        required: true
+        default: 4a99a0f
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests pyyaml
+      - name: Draft the impact note
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python scripts/impact_notes.py --test "${{ inputs.source }}" "${{ inputs.commit }}"
+      - name: Show it in the run summary
+        run: cat changes/changed-*.md >> "$GITHUB_STEP_SUMMARY"
