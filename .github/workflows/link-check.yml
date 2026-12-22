@@ -22,10 +22,25 @@ jobs:
           args: --config lychee.toml --no-progress --root-dir ${{ github.workspace }}/docs "docs/**/*.md" "docs/tool/index.html" "docs/tool/es/index.html"
           output: ./link-report.md
           fail: false
-      - name: Open an issue if any link is broken
-        if: steps.lychee.outputs.exit_code == 2
+      - name: Count real errors (timeouts alone are not broken links)
+        id: count
+        run: |
+          errors=$(grep -E '^\| *🚫 Errors' link-report.md | grep -oE '[0-9]+' | head -1)
+          echo "errors=${errors:-0}" >> "$GITHUB_OUTPUT"
+          echo "Errors: ${errors:-0}"
+      - name: Find the open broken-links issue, if there is one
+        id: find
+        if: steps.count.outputs.errors != '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          n=$(gh api "repos/${{ github.repository }}/issues?labels=broken-links&state=open&per_page=1" -q '.[0].number // empty')
+          echo "number=$n" >> "$GITHUB_OUTPUT"
+      - name: Open or update one broken-links issue
+        if: steps.count.outputs.errors != '0'
         uses: peter-evans/create-issue-from-file@v5
         with:
           title: "Broken links found on ArriveBCN"
           content-filepath: ./link-report.md
           labels: broken-links
+          issue-number: ${{ steps.find.outputs.number }}

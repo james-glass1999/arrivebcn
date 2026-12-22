@@ -87,24 +87,30 @@
   guide: docs/guides/stay-calculator.md
 - name: renewal-non-lucrative
   url: https://www.inclusion.gob.es/web/migraciones/w/renovacion-de-la-autorizacion-de-residencia-temporal-no-lucrativa
+  manual: true  # inclusion.gob.es blocks GitHub (403)
   guide: docs/guides/renewals.md
 - name: long-term-residence
   url: https://www.inclusion.gob.es/es/web/migraciones/w/49.-autorizacion-de-residencia-de-larga-duracion-nacional
+  manual: true  # inclusion.gob.es blocks GitHub (403)
   guide: docs/guides/renewals.md
 - name: file-status
   url: https://sede.administracionespublicas.gob.es/infoext2/
   guide: docs/guides/renewals.md
 - name: permit-non-lucrative
   url: https://www.inclusion.gob.es/web/migraciones/w/autorizacion-inicial-de-residencia-temporal-no-lucrativa
+  manual: true  # inclusion.gob.es blocks GitHub (403)
   guide: docs/guides/visas.md
 - name: permit-job-search-after-studies
   url: https://www.inclusion.gob.es/web/migraciones/w/20.-autorizacion-de-residencia-para-busqueda-de-empleo-o-inicio-de-proyecto-empresarial
+  manual: true  # inclusion.gob.es blocks GitHub (403)
   guide: docs/guides/visas.md
 - name: permit-family-of-spanish-citizen
   url: https://www.inclusion.gob.es/web/migraciones/w/18.-autorizacion-de-residencia-temporal-de-familiares-de-personas-con-nacionalidad-espanola
+  manual: true  # inclusion.gob.es blocks GitHub (403)
   guide: docs/guides/visas.md
 - name: permit-researcher
   url: https://www.inclusion.gob.es/web/migraciones/w/68.-autorizacion-de-residencia-temporal-y-trabajo-para-investigacion
+  manual: true  # inclusion.gob.es blocks GitHub (403)
   guide: docs/guides/visas.md
 - name: tmb-fares
   url: https://www.tmb.cat/en/barcelona-fares-metro-bus

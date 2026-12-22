@@ -71,6 +71,11 @@ def main():
     changed = 0
     for s in sources:
         name, url, guide = s["name"], s["url"], s.get("guide", "")
+        if s.get("manual"):
+            # Site blocks automated requests: checked by hand once a month (see README)
+            print(f"MANUAL {name}: checked by hand monthly; skipped")
+            fails.pop(name, None)
+            continue
         snap = SNAP / f"{name}.txt"
         try:
             text = main_text(fetch(url), s.get("ignore", []))

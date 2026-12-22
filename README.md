@@ -11,9 +11,9 @@ Run locally: `pip install mkdocs-material && mkdocs serve`
 
 ## Link checking
 
-A GitHub Action checks every link daily and opens an issue if one breaks.
+A GitHub Action checks every link daily. If any link returns an error, it opens one **Broken links** issue, or updates the one already open. Timeouts alone (slow sites such as the DGT) don't open an issue.
 
-These sites block automated checkers, so they are excluded from the daily check. Open them by hand once a month. All www.inclusion.gob.es links (Ministry of Inclusion information sheets, used on the Visas and Renewals guides) are excluded too: spot-check those pages monthly as well.
+These sites block automated checkers, so they are excluded from the daily check. Open them by hand once a month. All www.inclusion.gob.es links (Ministry of Inclusion information sheets, used on the Visas and Renewals guides) are excluded too: spot-check those pages monthly as well. The six Ministry of Inclusion pages in `sources.yml` are marked `manual: true`, so the daily page monitor skips them too.
 
 - https://bcnroc.ajuntament.barcelona.cat/items/7cd43263-9d0c-4c16-8400-e36201cbb86d (regularisation guide, applicants)
 - https://bcnroc.ajuntament.barcelona.cat/items/10db147c-e0aa-4f78-a28f-77baffe90751 (regularisation guide, employers)
