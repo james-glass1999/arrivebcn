@@ -112,3 +112,4 @@
 .md-typeset .helpful-btns{display:flex;gap:.6rem}
 .md-typeset .helpful-btns .md-button{margin:0;padding:.35em 1.4em}
 .md-typeset .helpful-thanks{margin:0}
+.md-typeset .helpful-btns[hidden],.md-typeset .helpful-thanks[hidden]{display:none}
