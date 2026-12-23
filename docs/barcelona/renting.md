@@ -1,5 +1,5 @@
 ---
-description: "Renting a flat or room in Barcelona: legal deposit, extra guarantees, agency fees, contract length, 2026 rules and avoiding scams."
+description: "Renting a flat or room in Barcelona: legal deposit, extra guarantees, agency fees, contract length, 2026 rules and avoiding scams, and taking over another tenant's flat."
 ---
 
 # Renting a flat or room
@@ -52,6 +52,19 @@ The landlord must **lodge your deposit with INCASÒL**, the Catalan housing agen
 !!! info "New national rules since 8 October 2026"
     A national decree (Real Decreto-ley 29/2026), confirmed by Congress on 12 November 2026, added the changes above. It also lets tenants whose contract ends before **31 December 2028** ask for up to **2 extra years**, one year at a time, if they are up to date with the rent. The landlord can refuse in some cases, for example if they need the home themselves. If your contract is ending, ask a Housing Office whether you qualify.
 
+## Taking over someone else's flat
+
+You'll often see "lease takeover" posts in Facebook and WhatsApp groups. The tenants are leaving and want someone to replace them. That's legal, but the landlord decides:
+
+- **Tenants can't hand over their lease themselves.** Passing on the contract (*cesión*) needs the landlord's **written consent**. The landlord or their agency checks your income and documents, just as for any other flat.
+- **Ask for a new contract in your own name.** If the old contract is simply transferred to you, you only get the time left on it. A new contract gives you the full 5 years (7 with a company landlord).
+- **The rent shouldn't go up.** In Barcelona, a stressed area, the rent on a new contract can't go above the previous tenant's rent, plus the allowed yearly update.
+- **The usual rules still apply:** no agency fee for you, a 1-month deposit and at most 2 months of extra guarantee (see the table above).
+- **Buying their furniture is a separate, private deal** with the outgoing tenants. It isn't part of the lease, and nobody can make it a condition of the contract. Pay only **after** you've signed with the landlord or agency, against an inventory and a signed receipt.
+
+!!! warning "Common scam"
+    A "takeover" where you're asked to pay a deposit or furniture money before you've met the agency or signed anything. Find the agency's details yourself and check with them that the flat is really available.
+
 ## Seasonal and room rentals (new rules from 2026)
 
 Since **1 January 2026**, Catalonia's housing law also covers seasonal ("temporada") contracts and rooms:
@@ -82,5 +95,5 @@ Since **1 January 2026**, Catalonia's housing law also covers seasonal ("tempora
 
 **Official sources:** [Spanish Urban Leases Act (LAU), consolidated text](https://www.boe.es/eli/es/l/1994/11/24/29/con) · [OCU: the October 2026 rental changes (Spanish)](https://www.ocu.org/fincas-y-casas/gestion/alquiler/analisis/nuevas-reglas-del-alquiler) · [OMIC: renting a home](https://ajuntament.barcelona.cat/omic/en/renting-home) · [Barcelona International Welcome: renting a flat](https://barcelona.cat/internationalwelcome/en/need/housing/renting-flat) · [Barcelona City Council: public housing and Housing Offices](https://www.barcelona.cat/en/living-in-bcn/with-public-housing)
 
-!!! info "Content reviewed: 21 December 2026"
+!!! info "Content reviewed: 23 December 2026"
     We check the official sources automatically every day and update this page when they change. Rental rules in Catalonia have changed several times in recent years. Check with a Housing Office before you sign. This is not legal advice.

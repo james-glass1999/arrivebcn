@@ -1,5 +1,5 @@
 ---
-description: "Alquilar un piso o una habitación en Barcelona: fianza legal, garantías, honorarios de agencia, duración, normas de 2026 y cómo evitar estafas."
+description: "Alquilar un piso o una habitación en Barcelona: fianza legal, garantías, honorarios de agencia, duración, normas de 2026 cómo evitar estafas y cómo quedarte con el piso de otro inquilino."
 ---
 
 # Alquilar un piso o una habitación
@@ -52,6 +52,19 @@ El propietario debe **depositar tu fianza en el INCASÒL**, el organismo catalá
 !!! info "Nuevas normas estatales desde el 8 de octubre de 2026"
     Un real decreto-ley estatal (Real Decreto-ley 29/2026), convalidado por el Congreso el 12 de noviembre de 2026, introdujo los cambios anteriores. Además, permite a los inquilinos cuyo contrato termine antes del **31 de diciembre de 2028** pedir hasta **2 años más**, año a año, si están al corriente del pago. El propietario puede negarse en algunos casos, por ejemplo si necesita la vivienda. Si tu contrato está a punto de terminar, pregunta en una Oficina de Vivienda si puedes acogerte.
 
+## Quedarte con el piso de otro inquilino
+
+En los grupos de Facebook y WhatsApp verás a menudo anuncios de «traspaso» o «subrogación»: los inquilinos se van y buscan a alguien que los sustituya. Es legal, pero decide el propietario:
+
+- **El inquilino no puede traspasar el contrato por su cuenta.** Ceder el contrato (*cesión*) requiere el **consentimiento por escrito** del propietario. El propietario o su agencia revisarán tus ingresos y documentos, como en cualquier otro piso.
+- **Pide un contrato nuevo a tu nombre.** Si solo te ceden el contrato anterior, te quedas con el tiempo que le queda. Un contrato nuevo te da los 5 años completos (7 si el propietario es una empresa).
+- **El alquiler no debería subir.** En Barcelona, zona tensionada, la renta de un contrato nuevo no puede superar la del inquilino anterior, más la actualización anual permitida.
+- **Se aplican las normas de siempre:** sin honorarios de agencia para ti, 1 mes de fianza y como máximo 2 meses de garantía adicional (mira la tabla de arriba).
+- **Comprar sus muebles es un acuerdo aparte y privado** con los inquilinos que se van. No forma parte del alquiler y nadie puede ponerlo como condición del contrato. Paga solo **después** de firmar con el propietario o la agencia, con un inventario y un recibo firmado.
+
+!!! warning "Estafa habitual"
+    Un «traspaso» en el que te piden una señal o el dinero de los muebles antes de conocer a la agencia o de firmar nada. Busca tú mismo los datos de la agencia y confirma con ellos que el piso está disponible.
+
 ## Alquileres de temporada y de habitaciones (nuevas normas desde 2026)
 
 Desde el **1 de enero de 2026**, la ley catalana de vivienda también regula los contratos de temporada y las habitaciones:
@@ -82,5 +95,5 @@ Desde el **1 de enero de 2026**, la ley catalana de vivienda también regula los
 
 **Fuentes oficiales:** [Ley de Arrendamientos Urbanos (LAU), texto consolidado](https://www.boe.es/eli/es/l/1994/11/24/29/con) · [OCU: los cambios del alquiler de octubre de 2026](https://www.ocu.org/fincas-y-casas/gestion/alquiler/analisis/nuevas-reglas-del-alquiler) · [OMIC: alquilar una vivienda](https://ajuntament.barcelona.cat/omic/en/renting-home) (en inglés) · [Barcelona International Welcome: alquilar un piso](https://barcelona.cat/internationalwelcome/en/need/housing/renting-flat) (en inglés) · [Ayuntamiento de Barcelona: vivienda pública y Oficinas de Vivienda](https://www.barcelona.cat/en/living-in-bcn/with-public-housing) (en inglés)
 
-!!! info "Contenido revisado: 21 de diciembre de 2026"
+!!! info "Contenido revisado: 23 de diciembre de 2026"
     Comprobamos las fuentes oficiales automáticamente cada día y actualizamos esta página cuando cambian. Las normas de alquiler en Cataluña han cambiado varias veces en los últimos años. Consulta en una Oficina de Vivienda antes de firmar. No es asesoramiento legal.
