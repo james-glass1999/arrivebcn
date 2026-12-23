@@ -27,6 +27,14 @@ Quienes no van a residir aquí pero necesitan un número por un motivo concreto,
 !!! tip "¿No encuentras cita?"
     Consulta [Cómo conseguir cita previa](appointments.md). La cita siempre es gratuita: no pagues nunca por ella.
 
+## ¿Vas a comprar una vivienda? Ten el NIE antes de la firma en el notario
+
+El notario tiene que hacer constar el NIE de cada comprador en la escritura de compraventa. Sin él, el Registro de la Propiedad no inscribirá la vivienda a tu nombre. Esto se aplica a **cada** comprador: si compráis en pareja, los dos necesitáis uno.
+
+1. **Solicítalo en cuanto firmes el contrato de arras.** Te sirve como justificante del motivo por el que necesitas el número.
+2. **Deja margen antes de la fecha de la firma** para la cita y la resolución. Conseguir cita puede costar: consulta [Cómo conseguir cita previa](appointments.md).
+3. **¿No estás en España?** Solicítalo en el consulado de España del país donde vives, en persona o a través de un representante debidamente acreditado. Calcula varias semanas: un consulado indica de 4 a 5 semanas, y los consulados no pueden acortar el plazo.
+
 ## Qué llevar
 
 - Formulario EX-15 (dos copias)
@@ -34,7 +42,7 @@ Quienes no van a residir aquí pero necesitan un número por un motivo concreto,
 - Justificante del pago de la tasa
 - Prueba del motivo por el que lo necesitas (por ejemplo, un contrato de arras para una vivienda)
 
-**Fuente oficial:** [Policía Nacional: asignación de NIE](https://sede.policia.gob.es/portalCiudadano/_es/tramites_extranjeria_tramite_asignacion_nie.php)
+**Fuentes oficiales:** [Policía Nacional: asignación de NIE](https://sede.policia.gob.es/portalCiudadano/_es/tramites_extranjeria_tramite_asignacion_nie.php) · [Consulados de España: solicitar el NIE desde el extranjero](https://www.exteriores.gob.es/DocumentosSC/Alemania/STUTTGART%20(C)/NIE/NIE-Web-DEFINITIVO.pdf) · [Los notarios y el NIE en las escrituras (BOE)](https://www.boe.es/boe/dias/2021/11/22/pdfs/BOE-A-2021-19166.pdf)
 
 !!! info "Contenido revisado: 11 de diciembre de 2026"
     Comprobamos las fuentes oficiales automáticamente cada día y actualizamos esta página cuando cambian. Pasos resumidos a partir de la fuente oficial enlazada en esta página. Las normas cambian: consúltala antes de pedir cita. No es asesoramiento legal.

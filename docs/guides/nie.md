@@ -27,6 +27,14 @@ People who aren't becoming residents but need a number for a specific economic, 
 !!! tip "Can't find an appointment?"
     See [How to get an appointment](appointments.md). Appointments are always free: never pay for one.
 
+## Buying property? Get your NIE before the notary date
+
+The notary has to write every buyer's NIE in the purchase deed (*escritura*). Without it, the Land Registry won't register the property in your name. This applies to **each** buyer: if you're buying as a couple, you both need one.
+
+1. **Apply as soon as you sign the deposit contract** (*contrato de arras*). It's your proof of why you need the number.
+2. **Leave time before the notary date** for the appointment and the decision. Appointments can be hard to get: see [How to get an appointment](appointments.md).
+3. **Not in Spain?** Apply at the Spanish consulate in the country where you live, in person or through a duly authorised representative. Allow several weeks: one consulate quotes 4 to 5 weeks, and consulates can't speed it up.
+
 ## What to bring
 
 - Form EX-15 (two copies)
@@ -34,7 +42,7 @@ People who aren't becoming residents but need a number for a specific economic, 
 - Proof of fee payment
 - Proof of why you need the number (for example, a property deposit contract)
 
-**Official source:** [Policía Nacional: NIE assignment](https://sede.policia.gob.es/portalCiudadano/_es/tramites_extranjeria_tramite_asignacion_nie.php)
+**Official sources:** [Policía Nacional: NIE assignment](https://sede.policia.gob.es/portalCiudadano/_es/tramites_extranjeria_tramite_asignacion_nie.php) · [Spanish consulates: applying for an NIE abroad](https://www.exteriores.gob.es/Embajadas/berna/en/ServiciosConsulares/Paginas/Consular/NIE.aspx) · [Consulate in Stuttgart: NIE processing time](https://www.exteriores.gob.es/DocumentosSC/Alemania/STUTTGART%20(C)/NIE/NIE-Web-DEFINITIVO.pdf) · [Notaries and the NIE in property deeds (BOE)](https://www.boe.es/boe/dias/2021/11/22/pdfs/BOE-A-2021-19166.pdf)
 
 !!! info "Content reviewed: 11 December 2026"
     We check the official sources automatically every day and update this page when they change. Steps summarised from the official source linked on this page. Rules change: check it before you book anything. This is not legal advice.
