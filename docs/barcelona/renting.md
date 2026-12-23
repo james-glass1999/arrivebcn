@@ -15,6 +15,16 @@ Barcelona is one of Spain's hardest places to rent, and newcomers are a favourit
 - Know the area's **reference rent**. Barcelona is a stressed housing market, so rent can't exceed the official reference index. Check it before you sign.
 - Living in a room? Make sure the owner or main tenant will **sign the authorisation for your padrón**. Without it, you can't register, and many other steps depend on it. See [Padrón](padron.md).
 
+## Renting before your paperwork is ready
+
+Landlords often ask for an NIE, Spanish payslips and a Spanish bank account, and many newcomers don't have any of them yet. What you can offer instead:
+
+- **No NIE yet:** your passport identifies you. Show it with your job offer, visa or university admission. If a landlord insists on an NIE, the planner's [Stuck in a loop?](/tool/#loops) section explains how to get one first.
+- **No Spanish payslips:** offer your Spanish employment contract or job offer, recent payslips from your home country, or bank statements showing your savings.
+- **No Spanish bank account:** you can open a [non-resident account](../guides/bank-account.md) with your passport, or use an app that gives you a Spanish IBAN. Pay rent by bank transfer so there's a record.
+- **Offering more money up front:** the law limits what a landlord can ask for. They can't require more than **one month's rent in advance**, plus the deposit and up to two months of extra guarantee (see the table below). A bank guarantee can cover the extra guarantee. Don't hand over several months' rent to secure a flat: it's more than the law lets a landlord require, and hard to get back if something goes wrong.
+- **Start with a room:** you can register on the padrón in a room with the owner's or main tenant's signed authorisation. That lets you get your NIE, bank account and first payslips, and rent your own flat later.
+
 ## What you can be asked to pay
 
 | | Long-term rental (your main home) |

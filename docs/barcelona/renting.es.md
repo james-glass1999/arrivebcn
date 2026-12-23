@@ -15,6 +15,16 @@ Barcelona es uno de los lugares de España donde más cuesta alquilar, y los rec
 - Conoce el **precio de referencia** de la zona. Barcelona es un mercado tensionado, así que el alquiler no puede superar el índice de referencia oficial. Compruébalo antes de firmar.
 - ¿Vas a vivir en una habitación? Asegúrate de que el propietario o el inquilino principal **firmará la autorización para tu empadronamiento**. Sin ella no puedes empadronarte, y muchos otros trámites dependen de ello. Consulta [Padrón](padron.md).
 
+## Alquilar antes de tener los papeles en regla
+
+Los propietarios suelen pedir NIE, nóminas españolas y una cuenta bancaria española, y muchas personas recién llegadas aún no tienen nada de eso. Qué puedes ofrecer a cambio:
+
+- **Aún sin NIE:** tu pasaporte te identifica. Enséñalo junto con tu oferta de trabajo, tu visado o tu admisión en la universidad. Si el propietario insiste en el NIE, la sección [¿Atrapado en un círculo?](/tool/es/#loops) del planificador explica cómo conseguirlo antes.
+- **Sin nóminas españolas:** ofrece tu contrato u oferta de trabajo en España, nóminas recientes de tu país o extractos bancarios que muestren tus ahorros.
+- **Sin cuenta bancaria española:** puedes abrir una [cuenta de no residente](../guides/bank-account.md) con tu pasaporte, o usar una app que te dé un IBAN español. Paga el alquiler por transferencia para que quede constancia.
+- **Ofrecer más dinero por adelantado:** la ley limita lo que te pueden pedir. El propietario no puede exigir el pago anticipado de **más de una mensualidad de renta**, además de la fianza y hasta dos meses de garantía adicional (consulta la tabla de abajo). La garantía adicional se puede cubrir con un aval bancario. No entregues varios meses de alquiler para asegurarte un piso: es más de lo que la ley permite exigir y es difícil recuperarlo si algo sale mal.
+- **Empezar con una habitación:** puedes empadronarte en una habitación con la autorización firmada del propietario o del inquilino principal. Así puedes conseguir el NIE, la cuenta bancaria y las primeras nóminas, y alquilar tu propio piso más adelante.
+
 ## Qué te pueden pedir
 
 | | Alquiler de larga duración (tu vivienda habitual) |
