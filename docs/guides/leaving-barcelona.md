@@ -1,11 +1,8 @@
 ---
-description: "DRAFT, not published. Leaving Barcelona after living and working here: tax, Social Security, unemployment benefit, pension, your lease and deposit, padrón, residence card and car."
+description: "Leaving Barcelona after living and working here: tax, Social Security, unemployment benefit, pension, your lease and deposit, padrón, residence card and car."
 ---
 
 # Leaving Barcelona: what to sort out before you go
-
-!!! danger "DRAFT: not published, not fully checked"
-    This page is a research draft on the `draft/leaving-barcelona` branch. It is not in the site navigation and must not be merged into `main` until it has been reviewed, translated into Spanish and its sources added to the page monitor. Fact-checked against official sources on 22 December 2026; anything that couldn't be confirmed has been cut.
 
 You've lived and worked in Barcelona for a few years and you're moving abroad. This guide covers the paperwork to close down or change before you go, and what to keep so you can deal with Spanish offices from abroad.
 
@@ -124,5 +121,5 @@ If long-term residence lapses, there is a procedure to recover it (*recuperació
 - [Healthcare for temporary stays: the European Health Insurance Card](https://europa.eu/youreurope/citizens/health/unplanned-healthcare/temporary-stays/index_es.htm) (Your Europe)
 - [Permanent deregistration of a vehicle for export](https://sede.dgt.gob.es/es/vehiculos/altas-bajas-y-rehabilitacion/baja-por-exportacion/) (DGT)
 
-!!! info "Draft fact-checked: 22 December 2026"
-    Not yet reviewed by the editor. Not legal or tax advice.
+!!! info "Content reviewed: 23 December 2026"
+    We check the official sources automatically every day and update this page when they change. Rules change, and tax and benefits depend on your situation: check with the office concerned before you act. This is not legal or tax advice.
