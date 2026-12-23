@@ -20,5 +20,6 @@ These procedures work the same way everywhere in Spain. For Barcelona-specific s
 | [Starting a business](starting-a-business.md) | Anyone setting up as autónomo or a company, including people on unemployment benefit |
 | [Digital certificate](digital-certificate.md) | Recommended for everyone |
 | [Driving licence](driving-licence.md) | Anyone who drives |
+| [Leaving Barcelona](leaving-barcelona.md) | Anyone moving abroad after living here |
 | [Tax](tax.md) | Anyone who becomes tax resident, works or has assets abroad |
 | [Opening a bank account](bank-account.md) | Everyone who needs to get paid, pay rent or use Bizum |

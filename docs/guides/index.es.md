@@ -20,5 +20,6 @@ Estos trámites funcionan igual en toda España. Para los pasos propios de Barce
 | [Montar un negocio](starting-a-business.md) | Quien vaya a trabajar como autónomo o crear una sociedad, incluso cobrando el paro |
 | [Certificado digital](digital-certificate.md) | Recomendado para todos |
 | [Permiso de conducir](driving-licence.md) | Cualquier persona que conduzca |
+| [Irse de Barcelona](leaving-barcelona.md) | Cualquier persona que se va a vivir al extranjero después de vivir aquí |
 | [Impuestos](tax.md) | Quien pasa a ser residente fiscal, trabaja o tiene bienes en el extranjero |
 | [Abrir una cuenta bancaria](bank-account.md) | Cualquiera que necesite cobrar, pagar el alquiler o usar Bizum |

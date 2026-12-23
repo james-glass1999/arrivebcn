@@ -133,3 +133,18 @@
 - name: non-resident-certificate
   url: https://sede.policia.gob.es/portalCiudadano/_es/tramites_extranjeria_tramite_certificado_noresidente.php
   guide: docs/guides/bank-account.md
+- name: incasol-deposit-return
+  url: https://incasol.gencat.cat/ca/serveis-i-tramits/fiances-de-lloguers/informacio/devolucio-de-fiances
+  guide: docs/guides/leaving-barcelona.md
+- name: aeat-036-deregistration
+  url: https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/guia-practica-cumplimentacion-modelo-censal-036/capitulo-01-cuestiones-generales/plazos-presentacion/declaracion-baja-modelo-036.html
+  guide: docs/guides/leaving-barcelona.md
+- name: aeat-non-resident-tax-residence
+  url: https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/manual-tributacion-no-residentes/capitulo-01-contribuyente-residencia/residencia-personas-fisicas.html
+  guide: docs/guides/leaving-barcelona.md
+- name: leaving-rental-early
+  url: https://www.dsca.gob.es/ca/consumo/preguntas-frecuentes/puedo-dejar-vivienda-alquilada-antes-que-hayan-pasado-seis-meses
+  guide: docs/guides/leaving-barcelona.md
+- name: consulate-nie-abroad
+  url: https://www.exteriores.gob.es/Embajadas/berna/en/ServiciosConsulares/Paginas/Consular/NIE.aspx
+  guide: docs/guides/nie.md
