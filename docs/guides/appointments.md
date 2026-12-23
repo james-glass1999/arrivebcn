@@ -18,6 +18,9 @@ Most police procedures for foreigners (NIE, green NIE, TIE, fingerprints) need a
 5. **Pick any office that has a slot.** The site lists every office in the province that offers your procedure, and you don't have to use the nearest one. Collecting a TIE happens where your receipt tells you.
 6. **Confirm and keep the confirmation email.** Bring it, printed or on your phone, to the appointment.
 
+!!! note "Waiting is normal"
+    9 of the 19 newcomers we surveyed took three months or more to finish their paperwork, and appointments were the most common difficulty. A slow step doesn't mean you've done anything wrong. Keep your confirmation emails and receipts, and keep going.
+
 ## What helps
 
 - **Check often.** Slots appear when people cancel and when new ones are released. Checking several times a day works better than once a week.

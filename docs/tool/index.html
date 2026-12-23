@@ -129,7 +129,7 @@ footer p{max-width:80ch;margin:0 auto 8px}
     <label><input type="radio" name="home" value="rent">My own rental contract</label>
     <label><input type="radio" name="home" value="room">A room, or with someone else</label></div></fieldset>
 
-   <p class="small">Your answers stay in this browser.</p><button type="button" id="startover">Start again</button>
+   <p class="small">Your answers are saved only in this browser. We count which routes are shown, anonymously (<a href="../privacy/">privacy</a>).</p><button type="button" id="startover">Start again</button>
   </form>
 
   <section aria-live="polite" id="yourroute">
@@ -138,7 +138,7 @@ footer p{max-width:80ch;margin:0 auto 8px}
      <div class="meter"><i id="bar"></i></div><div class="small" id="prog"></div></div>
     <div style="display:flex;gap:8px;flex-wrap:wrap"><button type="button" id="copy">Copy checklist</button><button type="button" id="reset">Clear ticks</button></div>
    </div>
-   <ol class="route" id="route"></ol><div class="wait hide" id="emptyMsg"><h2>Your route will appear here</h2><p class="cnt" id="wcnt"></p><div class="meter"><i id="wbar"></i></div><p class="nx" id="wnx"></p><ul><li>Which procedures you need, in the right order</li><li>What to bring, and where to go</li><li>Links to the official source and our full guide</li></ul></div>
+   <ol class="route" id="route"></ol><p class="tip hide" id="reassure"><b>Waiting is normal.</b> 9 of the 19 newcomers we surveyed took three months or more to finish their paperwork. A slow step doesn't mean you've done anything wrong. <a href="../guides/appointments/">Tips for getting appointments →</a></p><div class="wait hide" id="emptyMsg"><h2>Your route will appear here</h2><p class="cnt" id="wcnt"></p><div class="meter"><i id="wbar"></i></div><p class="nx" id="wnx"></p><ul><li>Which procedures you need, in the right order</li><li>What to bring, and where to go</li><li>Links to the official source and our full guide</li></ul></div>
   </section>
  </div>
 </main>
@@ -252,6 +252,7 @@ function render(){
  const ready=!!(nat&&act&&(act==='nie'||(home&&(nat!=='non'||visa))));
  cur=ready?plan(nat,act,visa):[];
  document.getElementById('rhead').classList.toggle('hide',!ready);
+ document.getElementById('reassure').classList.toggle('hide',!ready);
  const em=document.getElementById('emptyMsg');em.classList.toggle('hide',ready);const need=['nat','act'];if(act!=='nie'){if(nat==='non')need.push('visa');need.push('home')}const ans=need.filter(n=>val(n)).length,firstQ=need.find(n=>!val(n));document.getElementById('wcnt').textContent='{a} of {n} questions answered'.replace('{a}',ans).replace('{n}',need.length);document.getElementById('wbar').style.width=(ans/need.length*100)+'%';const fs={nat:f.querySelector('input[name=nat]').closest('fieldset'),act:f.querySelector('input[name=act]').closest('fieldset'),visa:document.getElementById('visaQ'),home:document.getElementById('homeQ')};for(const k in fs)fs[k].classList.toggle('nextq',!ready&&k===firstQ);const lg=firstQ?fs[firstQ].querySelector('legend').textContent.replace(/^\s*\d+\.\s*/,''):'';document.getElementById('wnx').textContent=(matchMedia('(max-width:860px)').matches?'Answer the questions above.':'Answer the questions on the left.')+(lg?' Next: '+lg:'');
  const nextK=cur.find(k=>!done[k]);
  route.innerHTML=cur.map((k,i)=>{const s=S[k];
@@ -266,7 +267,8 @@ function render(){
  if(nat||act)try{localStorage.setItem('bpp-ans2',JSON.stringify({nat,act,visa,home}))}catch(e){}
 }
 function save(){try{localStorage.setItem('bpp-done',JSON.stringify(done))}catch(e){}}
-f.addEventListener('change',render);
+const counted={};
+f.addEventListener('change',()=>{render();if(!cur.length)return;const a=['nat','act','visa','home'].map(n=>val(n)||'-').join('-');if(counted[a])return;counted[a]=1;try{window.goatcounter&&window.goatcounter.count({path:'planner-route-en/'+a,title:'Planner route shown (en)',event:true})}catch(e){}});
 route.addEventListener('change',e=>{const k=e.target.dataset.k;if(!k)return;done[k]=e.target.checked;save();render()});
 document.getElementById('reset').addEventListener('click',()=>{done={};save();render()});
 const toast=m=>{const t=document.getElementById('toast');t.textContent=m;t.style.opacity=1;setTimeout(()=>t.style.opacity=0,1800)};

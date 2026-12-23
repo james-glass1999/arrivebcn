@@ -71,6 +71,7 @@ plugins:
 extra_javascript:
   - javascripts/contact.js
   - javascripts/stay-calculator.js
+  - javascripts/feedback.js
 extra_css:
   - stylesheets/extra.css
 markdown_extensions:

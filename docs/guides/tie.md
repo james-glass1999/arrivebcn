@@ -46,6 +46,9 @@ The TIE is the physical card for non-EU residents. It shows your NIE and proves 
     - **Christmas and summer:** the police sometimes publish temporary rules for these periods. Check before you travel.
     - **Not sure?** Ask your university's international office or an immigration lawyer, and don't buy non-refundable tickets until you have the document.
 
+!!! note "Waiting is normal"
+    9 of the 19 newcomers we surveyed took three months or more to finish their paperwork, and appointments were the most common difficulty. A slow step doesn't mean you've done anything wrong. Keep your confirmation emails and receipts, and keep going.
+
 !!! tip "Can't find an appointment?"
     See [How to get an appointment](appointments.md). Appointments are always free: never pay for one.
 

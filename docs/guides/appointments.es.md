@@ -18,6 +18,9 @@ La mayoría de los trámites de extranjería en la policía (NIE, NIE verde, TIE
 5. **Elige cualquier oficina que tenga hueco.** La web muestra todas las oficinas de la provincia que hacen tu trámite, y no tiene que ser la más cercana. La TIE se recoge donde te indique el resguardo.
 6. **Confirma y guarda el correo de confirmación.** Llévalo a la cita, impreso o en el móvil.
 
+!!! note "Esperar es normal"
+    9 de las 19 personas recién llegadas que encuestamos tardaron tres meses o más en terminar sus trámites, y las citas fueron la dificultad más habitual. Que un paso vaya lento no significa que hayas hecho algo mal. Guarda los correos de confirmación y los justificantes, y sigue adelante.
+
 ## Qué ayuda
 
 - **Mira a menudo.** Aparecen huecos cuando alguien anula y cuando se liberan citas nuevas. Mirar varias veces al día funciona mejor que una vez a la semana.

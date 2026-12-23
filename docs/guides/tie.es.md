@@ -46,6 +46,9 @@ La TIE es la tarjeta física de los residentes de fuera de la UE. Muestra tu NIE
     - **Navidad y verano:** a veces la policía publica normas temporales para estas fechas. Compruébalo antes de viajar.
     - **¿Dudas?** Pregunta a la oficina internacional de tu universidad o a un abogado de extranjería, y no compres billetes sin reembolso hasta tener el documento.
 
+!!! note "Esperar es normal"
+    9 de las 19 personas recién llegadas que encuestamos tardaron tres meses o más en terminar sus trámites, y las citas fueron la dificultad más habitual. Que un paso vaya lento no significa que hayas hecho algo mal. Guarda los correos de confirmación y los justificantes, y sigue adelante.
+
 !!! tip "¿No encuentras cita?"
     Consulta [Cómo conseguir cita previa](appointments.md). La cita siempre es gratuita: no pagues nunca por ella.
 

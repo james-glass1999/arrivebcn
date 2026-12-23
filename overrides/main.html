@@ -68,6 +68,20 @@
   </div>
   {% endif %}
   {{ super() }}
+  {% set src = page.file.src_uri %}
+  {% if (src.startswith("guides/") or src.startswith("barcelona/")) and not src.startswith("guides/index") and not src.startswith("barcelona/index") %}
+  {% set es = config.theme.language == "es" %}
+  <div class="helpful" data-lang="{{ 'es' if es else 'en' }}">
+    <p class="helpful-q" id="helpful-q">{{ "¿Te ha sido útil esta página?" if es else "Was this page helpful?" }}</p>
+    <div class="helpful-btns" role="group" aria-labelledby="helpful-q">
+      <button type="button" class="md-button" data-a="yes">{{ "Sí" if es else "Yes" }}</button>
+      <button type="button" class="md-button" data-a="no">No</button>
+    </div>
+    <p class="helpful-thanks" aria-live="polite" hidden
+       data-yes="{{ '¡Gracias! Nos alegra que te haya servido.' if es else 'Thanks! Glad it helped.' }}"
+       data-no="{{ 'Gracias. ¿Qué faltaba o qué estaba mal? Escríbenos abajo: lo leemos todo.' if es else 'Thanks. What was missing or wrong? Email us below: we read everything.' }}"></p>
+  </div>
+  {% endif %}
   {% if not page.is_homepage %}
   <p class="report-problem">
     {% if config.theme.language == "es" %}¿Algo incorrecto o desactualizado en esta página?{% else %}Spotted something wrong or out of date on this page?{% endif %}
