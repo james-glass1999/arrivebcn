@@ -1,0 +1,93 @@
+Devolució de fiances
+En aquesta pàgina:
+La devolució de la fiança es pot sol·licitar un cop extingit o resolt el contracte d'arrendament.
+Descripció del tràmit
+Aquest tràmit és per sol·licitar la devolució de la fiança dipositada a l’Institut Català del Sòl (Incasòl),
+una vegada extingit el contracte d'arrendament
+, mitjançant el formulari
+Model 3 – Devolució de fiança
+, que assignarà un Número de Control (NC).
+L’INCASÒL retornarà la fiança mitjançant transferència bancària al compte de la part arrendadora en el termini màxim de 21 dies, sempre que es compleixin els requisits per la devolució (art. 13.3 del Decret 147/1997 de 10 de juny).
+Decret 147/1997, de 10 de juny (PDF - 1 MB)
+Persona sol·licitant
+La persona arrendadora, o aquella que la representi, és la que ha de sol·licitar la devolució del dipòsit.
+En el cas que actuï un representant, és aquest qui ha d'identificar-se digitalment.
+En el supòsit de canvi de titularitat de la finca llogada,
+abans de sol·licitar la devolució haureu d'enviar, per correu electrònic a la bústia
+fiances.devolucions@gencat.cat
+, la documentació acreditativa del canvi de titularitat (Nota Simple Informativa del Registre de la Propietat emesa en els últims 3 mesos o bé escriptures, declaració d’hereus, acceptació d’herència, resolució judicial, etc., amb una antiguitat màxima de 6 mesos) indicant el NIF/NIE/Passaport i l'adreça de la nova persona propietària.
+Documentació i dades
+Document signat per ambdues parts que acrediti l'extinció del contracte
+o qualsevol document de recuperació de la possessió de la finca (sentència judicial ferma, nou contracte d'arrendament, lliurament de claus, etc). En el supòsit que no es disposi d'aquesta documentació, s'admetrà la declaració responsable signada per la persona arrendadora o propietària.
+Document acreditatiu de la titularitat del compte bancari:
+certificat bancari, còpia de la primera pàgina de la llibreta o del contracte d’obertura del compte on figuri la persona destinatària de la devolució com a titular del número de compte que heu informat (no s’admeten captures de pantalla, extractes de compte, documents de càrrec, domiciliacions bancàries, ordres de transferència, etc.)
+Abans d’iniciar el tràmit, haureu de disposar de les dades següents:
+Número de Control
+(NC) del formulari d’ingrés Model 2 o
+Número de Registre
+de la fiança inscrita emès per l’Incasòl. En el cas que no disposeu de cap d’aquests codis, accediu a la
+Consulta de l'estat de la fiança
+.
+NIF/NIE/Passaport de la persona destinatària
+de la devolució, la qual ha de ser la persona titular del compte que s’indicarà
+Data d’extinció
+del contracte (data en què la part arrendatària deixa lliure l’immoble)
+Dades bancàries
+(la titularitat del número del compte bancari ha de ser de la persona destinatària)
+Com obtenir el Número de Control (NC) o Número de Registre
+Autorització per al cobrament
+En el cas que la part arrendadora vulgui autoritzar el cobrament de la fiança a una altra persona, física o jurídica, haurà d’aportar, prèviament, a
+fiances.devolucions@gencat.cat
+, l’autorització que correspongui.
+Autorització per al cobrament (PDF)
+Si la part propietària és
+persona física
+.
+Autorització per al cobrament (PDF)
+Si la persona propietària és
+persona jurídica
+.
+Tràmit per internet
+En el cas que siguin persones obligades a relacionar-se electrònicament amb les administracions públiques, o els seus representants, s’ha de fer obligatòriament per internet.
+He de fer els meus tràmits de fiances de forma electrònica?
+Tràmit en línia
+Devolució de la fiança (Model 3)
+Un cop us identifiqueu mitjançant el certificat digital, cliqueu
+Nou tràmit
+i escolliu l'opció
+Devolució de fiances
+.
+Tràmit presencial a les Cambres de la Propietat Urbana i OAC
+Només per a les persones no obligades a relacionar-se de forma electrònica amb l’Administració:
+A qualsevol oficina de la Cambra de la Propietat Urbana
+A les Oficines d’Atenció Ciutadana (OAC) de la Generalitat de Catalunya.
+Informació relacionada
+Oficines de les Cambres de la Propietat Urbana (PDF)
+Oficines d'Atenció Ciutadana (OAC)
+Generalitat de Catalunya
+Oficines d'Atenció Ciutadana (OAC) - Cita prèvia
+Generalitat de Catalunya
+Tràmit presencial a l'INCASÒL
+Només per a les persones no obligades a relacionar-se de forma electrònica amb l’Administració.
+Per realitzar el tràmit de forma presencial a l'INCASÒL, podeu sol·licitar
+cita prèvia
+per agilitar els temps d'espera.
+A la pròpia oficina de l’INCASÒL disposem de diversos terminals amb accés a internet, on el personal de Recepció us guiarà, si així ho sol·liciteu, per efectuar el tràmit en línia amb la vostra identificació digital.
+Cita prèvia
+Tràmit en línia
+Cal
+identificació digital
+.
+Un cop us identifiqueu mitjançant el certificat digital, cliqueu
+Nou tràmit
+i escolliu l'opció
+Devolució de fiances
+.
+Accedir-hi
+: Tràmit en línia
+S'obre en una nova pestanya
+Consulta del Registre de fiances
+Per obtenir el Número de Control (NC) o el Número de Registre
+Accedir-hi
+: Consulta del Registre de fiances
+S'obre en una nova pestanya
