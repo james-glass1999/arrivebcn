@@ -63,6 +63,8 @@ plugins:
             Register as autónomo: Alta como autónomo
             Digital certificate: Certificado digital
             Driving licence: Permiso de conducir
+            When you leave: Cuando te vas
+            Leaving Barcelona: Irse de Barcelona
             Health card (TSI): Tarjeta sanitaria (TSI)
             Renting a flat or room: Alquilar un piso o una habitación
             Schools and childcare: Colegios y guarderías
@@ -102,6 +104,8 @@ nav:
       - Everyday:
           - Digital certificate: guides/digital-certificate.md
           - Driving licence: guides/driving-licence.md
+      - When you leave:
+          - Leaving Barcelona: guides/leaving-barcelona.md
   - Barcelona:
       - barcelona/index.md
       - Padrón (empadronamiento): barcelona/padron.md
