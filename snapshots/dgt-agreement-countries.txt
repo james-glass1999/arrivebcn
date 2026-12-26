@@ -1,6 +1,6 @@
-Países con los que existe tratado o convenio de canjes
-Consulta los países con los que España tiene firmado un convenio o existe un tratado a la hora de realizar un canje y las pruebas de aptitud exigidas para realizar el canje.
-Fecha actualización:
+PaÃ­ses con los que existe tratado o convenio de canjes
+Consulta los paÃ­ses con los que EspaÃ±a tiene firmado un convenio o existe un tratado a la hora de realizar un canje y las pruebas de aptitud exigidas para realizar el canje.
+Fecha actualizaciÃ³n:
 26/06/2026
 X
 Facebook
@@ -9,27 +9,27 @@ Mail
 Copiar URL
 Mostrar QR
 Ampliar letra
-Un canje de un permiso consiste en la homologación de un permiso de conducir que tengas por otro equivalente expedido por la DGT. Si eres residente en España y siempre que se reúnan los requisitos administrativos necesarios, podrás realizar el canje de permisos de conducir provenientes de:
-Países de la Unión Europea y del Espacio Económico Europeo (Islandia, Liechtenstein y Noruega), al existir un tratado entre ellos.
-Otros países con los que existe convenio de canjes de permisos de conducir de residentes en España.
-Consulta los países con los que existe convenio
-¿Necesitas hacer algún examen para canjear tu permiso?
+Un canje de un permiso consiste en la homologaciÃ³n de un permiso de conducir que tengas por otro equivalente expedido por la DGT. Si eres residente en EspaÃ±a y siempre que se reÃºnan los requisitos administrativos necesarios, podrÃ¡s realizar el canje de permisos de conducir provenientes de:
+PaÃ­ses de la UniÃ³n Europea y del Espacio EconÃ³mico Europeo (Islandia, Liechtenstein y Noruega), al existir un tratado entre ellos.
+Otros paÃ­ses con los que existe convenio de canjes de permisos de conducir de residentes en EspaÃ±a.
+Consulta los paÃ­ses con los que existe convenio
+Â¿Necesitas hacer algÃºn examen para canjear tu permiso?
 Permisos de de la UE/EEE:
-no es necesaria la realización de ningún examen.
-Permisos de otros países:
-el canje de los permisos que incluyan autorización para conducir vehículos tipo C y D, Camiones y Autobuses, será necesario realizar pruebas de aptitud adicionales para poder realizar el canje, que conllevan un coste mayor a la hora de realizar el trámite:
-En general si el permiso a canjear solo incluye autorización para conducir vehículos tipo A y B, motocicletas, coches y vehículos ligeros, no será necesario realizar ningún examen. Siendo su coste
-XX,XX€
+no es necesaria la realizaciÃ³n de ningÃºn examen.
+Permisos de otros paÃ­ses:
+el canje de los permisos que incluyan autorizaciÃ³n para conducir vehÃ­culos tipo C y D, Camiones y Autobuses, serÃ¡ necesario realizar pruebas de aptitud adicionales para poder realizar el canje, que conllevan un coste mayor a la hora de realizar el trÃ¡mite:
+En general si el permiso a canjear solo incluye autorizaciÃ³n para conducir vehÃ­culos tipo A y B, motocicletas, coches y vehÃ­culos ligeros, no serÃ¡ necesario realizar ningÃºn examen. Siendo su coste
+XX,XXâ¬
 .
-Aquellos permisos que incluyan autorizaciones para conducir vehículos tipo C y D, camiones y autobuses, normalmente requieren realizar pruebas adicionales. Siendo su coste
-XX,XX€
+Aquellos permisos que incluyan autorizaciones para conducir vehÃ­culos tipo C y D, camiones y autobuses, normalmente requieren realizar pruebas adicionales. Siendo su coste
+XX,XXâ¬
 .
-En la siguiente tabla puedes consultar por países qué permisos necesitan realizar pruebas y de qué tipo para realizar el canje.
-No es canjeable el permiso de conducir si lo has obtenido en tu país de origen siendo ya residente legal en España. En el caso de la República de Corea, la fecha de obtención del permiso puede ser posterior a la de la residencia legal.
-Listado de países con convenio de canjes
-Países con acuerdo
+En la siguiente tabla puedes consultar por paÃ­ses quÃ© permisos necesitan realizar pruebas y de quÃ© tipo para realizar el canje.
+No es canjeable el permiso de conducir si lo has obtenido en tu paÃ­s de origen siendo ya residente legal en EspaÃ±a. En el caso de la RepÃºblica de Corea, la fecha de obtenciÃ³n del permiso puede ser posterior a la de la residencia legal.
+Listado de paÃ­ses con convenio de canjes
+PaÃ­ses con acuerdo
 Fecha entrada en vigor
-Fecha modificación acuerdo
+Fecha modificaciÃ³n acuerdo
 Permisos a obtener
 Pruebas a realizar
 Tasa
@@ -37,265 +37,265 @@ ANDORRA
 03/02/2000
 MOTO O COCHE
 SIN PRUEBAS
-II.3 (28,87 €)
-CAMIÓN O AUTOBÚS
+II.3 (28,87 â¬)
+CAMIÃN O AUTOBÃS
 ARGELIA
 06/10/2006
 MOTO O COCHE
 SIN PRUEBAS
-II.3 (28,87 €)
-CAMIÓN O AUTOBÚS
-TEÓRICO ESPECÍFICO + CIRCULACIÓN
-II.1 (94,05 €)
+II.3 (28,87 â¬)
+CAMIÃN O AUTOBÃS
+TEÃRICO ESPECÃFICO + CIRCULACIÃN
+II.1 (94,05 â¬)
 ARGENTINA
 31/07/2002
 MOTO O COCHE
 SIN PRUEBAS
-II.3 (28,87 €)
-CAMIÓN O AUTOBÚS
-CIRCULACIÓN
-II.1 (94,05 €)
+II.3 (28,87 â¬)
+CAMIÃN O AUTOBÃS
+CIRCULACIÃN
+II.1 (94,05 â¬)
 BOLIVIA
 23/11/2007
 MOTO O COCHE
 SIN PRUEBAS
-II.3 (28,87 €)
-CAMIÓN O AUTOBÚS
-ESPECÍFICO + CIRCULACIÓN
-II.1 (94,05 €)
+II.3 (28,87 â¬)
+CAMIÃN O AUTOBÃS
+ESPECÃFICO + CIRCULACIÃN
+II.1 (94,05 â¬)
 BRASIL
 07/04/2009
 MOTO O COCHE
 SIN PRUEBAS
-II.3 (28,87 €)
-CAMIÓN O AUTOBÚS
-ESPECÍFICO + CIRCULACIÓN
-II.1 (94,05 €)
+II.3 (28,87 â¬)
+CAMIÃN O AUTOBÃS
+ESPECÃFICO + CIRCULACIÃN
+II.1 (94,05 â¬)
 CHILE
 10/06/2005
 MOTO O COCHE
 SIN PRUEBAS
-II.3 (28,87 €)
-CAMIÓN O AUTOBÚS
-CIRCULACIÓN
-II.1 (94,05 €)
+II.3 (28,87 â¬)
+CAMIÃN O AUTOBÃS
+CIRCULACIÃN
+II.1 (94,05 â¬)
 COLOMBIA
 31/07/2003
 MOTO O COCHE
 SIN PRUEBAS
-II.3 (28,87 €)
-CAMIÓN O AUTOBÚS
-ESPECÍFICO + CIRCULACIÓN
-II.1 (94,05 €)
+II.3 (28,87 â¬)
+CAMIÃN O AUTOBÃS
+ESPECÃFICO + CIRCULACIÃN
+II.1 (94,05 â¬)
 COREA DEL SUR
 14/01/2000
 MOTO O COCHE
 SIN PRUEBAS
-II.3 (28,87 €)
-CAMIÓN O AUTOBÚS
+II.3 (28,87 â¬)
+CAMIÃN O AUTOBÃS
 COSTA RICA
 10/08/2020
 MOTO O COCHE
 SIN PRUEBAS
-II.3 (28,87 €)
-CAMIÓN O AUTOBÚS
-CIRCULACIÓN
-II.1 (94,05 €)
+II.3 (28,87 â¬)
+CAMIÃN O AUTOBÃS
+CIRCULACIÃN
+II.1 (94,05 â¬)
 ECUADOR
 25/09/2003
 14/09/2024
 MOTO O COCHE
 SIN PRUEBAS
-II.3 (28,87 €)
-CAMIÓN O AUTOBÚS
-ESPECÍFICO + CIRCULACIÓN
-II.1 (94,05 €)
+II.3 (28,87 â¬)
+CAMIÃN O AUTOBÃS
+ESPECÃFICO + CIRCULACIÃN
+II.1 (94,05 â¬)
 FILIPINAS
 21/09/2008
 MOTO O COCHE
 SIN PRUEBAS
-II.3 (28,87 €)
-CAMIÓN O AUTOBÚS
-ESPECÍFICO + CIRCULACIÓN
-II.1 (94,05 €)
+II.3 (28,87 â¬)
+CAMIÃN O AUTOBÃS
+ESPECÃFICO + CIRCULACIÃN
+II.1 (94,05 â¬)
 GEORGIA
 29/09/2024
 MOTO O COCHE
 SIN PRUEBAS
-II.3 (28,87 €)
-CAMIÓN O AUTOBÚS
-CIRCULACIÓN
-II.1 (94,05 €)
+II.3 (28,87 â¬)
+CAMIÃN O AUTOBÃS
+CIRCULACIÃN
+II.1 (94,05 â¬)
 GUATEMALA
 21/09/2008
 MOTO O COCHE
 SIN PRUEBAS
-II.3 (28,87 €)
-CAMIÓN O AUTOBÚS
-ESPECÍFICO + CIRCULACIÓN
-II.1 (94,05 €)
+II.3 (28,87 â¬)
+CAMIÃN O AUTOBÃS
+ESPECÃFICO + CIRCULACIÃN
+II.1 (94,05 â¬)
 HONDURAS
 26/11/2024
 MOTO O COCHE
 SIN PRUEBAS
-II.3 (28,87 €)
-CAMIÓN O AUTOBÚS
-CIRCULACIÓN
-II.1 (94,05 €)
-JAPÓN
+II.3 (28,87 â¬)
+CAMIÃN O AUTOBÃS
+CIRCULACIÃN
+II.1 (94,05 â¬)
+JAPÃN
 21/01/2000
 MOTO O COCHE
 SIN PRUEBAS
-II.3 (28,87 €)
-CAMIÓN O AUTOBÚS
+II.3 (28,87 â¬)
+CAMIÃN O AUTOBÃS
 MACEDONIA DEL NORTE
 05/11/2011
 MOTO O COCHE
 SIN PRUEBAS
-II.3 (28,87 €)
-CAMIÓN O AUTOBÚS
-ESPECÍFICO + CIRCULACIÓN
-II.1 (94,05 €)
+II.3 (28,87 â¬)
+CAMIÃN O AUTOBÃS
+ESPECÃFICO + CIRCULACIÃN
+II.1 (94,05 â¬)
 MARRUECOS
 08/06/2004
 07/04/2024
 MOTO O COCHE
 SIN PRUEBAS
-II.3 (28,87 €)
-CAMIÓN O AUTOBÚS
-CIRCULACIÓN
-II.1 (94,05 €)
+II.3 (28,87 â¬)
+CAMIÃN O AUTOBÃS
+CIRCULACIÃN
+II.1 (94,05 â¬)
 MOLDAVIA
 29/09/2024
 MOTO O COCHE
 SIN PRUEBAS
-II.3 (28,87 €)
-CAMIÓN O AUTOBÚS
-APTITUDES Y COMPORTAMIENTOS EN CIRCUITO CERRADO (DESTREZA) + CIRCULACIÓN
-II.1 (94,05 €)
-MÓNACO
+II.3 (28,87 â¬)
+CAMIÃN O AUTOBÃS
+APTITUDES Y COMPORTAMIENTOS EN CIRCUITO CERRADO (DESTREZA) + CIRCULACIÃN
+II.1 (94,05 â¬)
+MÃNACO
 13/11/2013
 MOTO O COCHE
 SIN PRUEBAS
-II.3 (28,87 €)
-CAMIÓN O AUTOBÚS
+II.3 (28,87 â¬)
+CAMIÃN O AUTOBÃS
 NICARAGUA
 02/01/2012
 MOTO O COCHE
 SIN PRUEBAS
-II.3 (28,87 €)
-CAMIÓN O AUTOBÚS
-ESPECÍFICO + CIRCULACIÓN
-II.1 (94,05 €)
+II.3 (28,87 â¬)
+CAMIÃN O AUTOBÃS
+ESPECÃFICO + CIRCULACIÃN
+II.1 (94,05 â¬)
 NUEVA ZELANDA
 02/06/2023
 MOTO O COCHE
 SIN PRUEBAS
-II.3 (28,87 €)
-PANAMÁ
+II.3 (28,87 â¬)
+PANAMÃ
 11/07/2014
 MOTO O COCHE
 SIN PRUEBAS
-II.3 (28,87 €)
-CAMIÓN O AUTOBÚS
-ESPECÍFICO + CIRCULACIÓN
-II.1 (94,05 €)
+II.3 (28,87 â¬)
+CAMIÃN O AUTOBÃS
+ESPECÃFICO + CIRCULACIÃN
+II.1 (94,05 â¬)
 PARAGUAY
 28/10/2007
 MOTO O COCHE
 SIN PRUEBAS
-II.3 (28,87 €)
-CAMIÓN O AUTOBÚS
-ESPECÍFICO + CIRCULACIÓN
-II.1 (94,05 €)
-PERÚ
+II.3 (28,87 â¬)
+CAMIÃN O AUTOBÃS
+ESPECÃFICO + CIRCULACIÃN
+II.1 (94,05 â¬)
+PERÃ
 28/01/2004
 MOTO O COCHE
 SIN PRUEBAS
-II.3 (28,87 €)
-CAMIÓN O AUTOBÚS
-CIRCULACIÓN
-II.1 (94,05 €)
+II.3 (28,87 â¬)
+CAMIÃN O AUTOBÃS
+CIRCULACIÃN
+II.1 (94,05 â¬)
 REINO UNIDO E IRLANDA DEL NORTE
 16/03/2023
 MOTO O COCHE
 SIN PRUEBAS
-II.3 (28,87 €)
-CAMIÓN O AUTOBÚS
-REPÚBLICA DOMINICANA
+II.3 (28,87 â¬)
+CAMIÃN O AUTOBÃS
+REPÃBLICA DOMINICANA
 16/01/2007
 MOTO O COCHE
 SIN PRUEBAS
-II.3 (28,87 €)
-CAMIÓN O AUTOBÚS
-ESPECÍFICO + CIRCULACIÓN
-II.1 (94,05 €)
-REPÚBLICA DE EL SALVADOR
+II.3 (28,87 â¬)
+CAMIÃN O AUTOBÃS
+ESPECÃFICO + CIRCULACIÃN
+II.1 (94,05 â¬)
+REPÃBLICA DE EL SALVADOR
 24/06/2009
 MOTO O COCHE
 SIN PRUEBAS
-II.3 (28,87 €)
-CAMIÓN O AUTOBÚS
-ESPECÍFICO + CIRCULACIÓN
-II.1 (94,05 €)
+II.3 (28,87 â¬)
+CAMIÃN O AUTOBÃS
+ESPECÃFICO + CIRCULACIÃN
+II.1 (94,05 â¬)
 SERBIA
 11/03/2009
 24/05/2017
 MOTO O COCHE
 SIN PRUEBAS
-II.3 (28,87 €)
-CAMIÓN O AUTOBÚS
-TEÓRICA + CIRCULACIÓN
-II.1 (94,05 €)
+II.3 (28,87 â¬)
+CAMIÃN O AUTOBÃS
+TEÃRICA + CIRCULACIÃN
+II.1 (94,05 â¬)
 SUIZA
 02/07/1998
 MOTO O COCHE
 SIN PRUEBAS
-II.3 (28,87 €)
-CAMIÓN O AUTOBÚS
-TÚNEZ
+II.3 (28,87 â¬)
+CAMIÃN O AUTOBÃS
+TÃNEZ
 29/07/2011
 MOTO O COCHE
 SIN PRUEBAS
-II.3 (28,87 €)
-CAMIÓN O AUTOBÚS
-ESPECÍFICO + CIRCULACIÓN
-II.1 (94,05 €)
-TURQUÍA
+II.3 (28,87 â¬)
+CAMIÃN O AUTOBÃS
+ESPECÃFICO + CIRCULACIÃN
+II.1 (94,05 â¬)
+TURQUÃA
 25/04/2011
 MOTO O COCHE
 SIN PRUEBAS
-II.3 (28,87 €)
-CAMIÓN O AUTOBÚS
-ESPECÍFICO + CIRCULACIÓN
-II.1 (94,05 €)
+II.3 (28,87 â¬)
+CAMIÃN O AUTOBÃS
+ESPECÃFICO + CIRCULACIÃN
+II.1 (94,05 â¬)
 UCRANIA
 31/10/2010
 MOTO O COCHE
 SIN PRUEBAS
-II.3 (28,87 €)
-CAMIÓN O AUTOBÚS
-CIRCULACIÓN
-II.1 (94,05 €)
+II.3 (28,87 â¬)
+CAMIÃN O AUTOBÃS
+CIRCULACIÃN
+II.1 (94,05 â¬)
 URUGUAY
 05/11/2003
 MOTO O COCHE
 SIN PRUEBAS
-II.3 (28,87 €)
-CAMIÓN O AUTOBÚS
-ESPECÍFICO + CIRCULACIÓN (C1, C1+E, C, C+E) En el caso del D SOLO CIRCULACIÓN
-II.1 (94,05 €)
-Los canjes de permisos europeos no requieren exámenes ni para el grupo I ni para el grupo II, por lo que la tasa será siempre la de II.3 (28,87 €).
+II.3 (28,87 â¬)
+CAMIÃN O AUTOBÃS
+ESPECÃFICO + CIRCULACIÃN (C1, C1+E, C, C+E) En el caso del D SOLO CIRCULACIÃN
+II.1 (94,05 â¬)
+Los canjes de permisos europeos no requieren exÃ¡menes ni para el grupo I ni para el grupo II, por lo que la tasa serÃ¡ siempre la de II.3 (28,87 â¬).
 Te puede interesar
 Clases de permisos de conducir
-Cada clase de permiso te permite conducir una serie de vehículos distintos. Para obtenerlo tendrás que cumplir unos requisitos.
+Cada clase de permiso te permite conducir una serie de vehÃ­culos distintos. Para obtenerlo tendrÃ¡s que cumplir unos requisitos.
 Conducir en el extranjero
-Antes de salir al extranjero infórmate si tu permiso de conducir Español es válido o si necesitas el Permiso Internacional.
+Antes de salir al extranjero infÃ³rmate si tu permiso de conducir EspaÃ±ol es vÃ¡lido o si necesitas el Permiso Internacional.
 Conducir con un permiso extranjero
-Para conducir en España infórmate si tu permiso es válido para conducir, debes canjearlo o si necesitas el Permiso Internacional.
-Permisos válidos para conducir en España
-Infórmate, además de los permisos expedidos por la DGT, de qué permisos son válidos para circular en España.
-Canjes de diplomáticos acreditados en España
-Si eres de diplomático extranjero acreditado en España o familiar directo puedes canjear tu permiso por uno Español.
+Para conducir en EspaÃ±a infÃ³rmate si tu permiso es vÃ¡lido para conducir, debes canjearlo o si necesitas el Permiso Internacional.
+Permisos vÃ¡lidos para conducir en EspaÃ±a
+InfÃ³rmate, ademÃ¡s de los permisos expedidos por la DGT, de quÃ© permisos son vÃ¡lidos para circular en EspaÃ±a.
+Canjes de diplomÃ¡ticos acreditados en EspaÃ±a
+Si eres de diplomÃ¡tico extranjero acreditado en EspaÃ±a o familiar directo puedes canjear tu permiso por uno EspaÃ±ol.
 Canjes de permisos extranjeros
-Si resides en España y tu permiso de conducir es de un país con convenio, realiza el canje de tu permiso por uno español.
+Si resides en EspaÃ±a y tu permiso de conducir es de un paÃ­s con convenio, realiza el canje de tu permiso por uno espaÃ±ol.
