@@ -63,7 +63,8 @@ Si resides legalmente en la UE, todos los bancos de España deben ofrecerte una 
 
 - **Coste:** 3 € al mes como máximo. Incluye abrir, usar y cerrar la cuenta, una tarjeta de débito y hasta 120 transferencias y recibos domiciliados en euros al año dentro de la UE.
 - **Gratis** si estás en situación de vulnerabilidad y cumples los requisitos de ingresos.
-- **Si un banco te la niega,** debe explicarte por qué. Puedes reclamar al Banco de España.
+- **Pídela por escrito** y guarda una copia sellada por la oficina. Si el banco te la niega, debe comunicártelo **por escrito, gratis y explicando los motivos**, en un plazo máximo de 10 días hábiles desde que entregues la solicitud completa. Después puedes reclamar al servicio de atención al cliente del banco y, luego, al Banco de España.
+- **¿Tu pasaporte es de un país «de alto riesgo»?** Los bancos deben hacer comprobaciones extra a los clientes vinculados a países de la lista negra internacional contra el blanqueo de capitales, como Myanmar, Irán o Corea del Norte. Es normal que te pidan más documentos, como justificantes de ingresos, tu tarjeta de residencia y el origen de tu dinero. Una mención genérica a las normas contra el blanqueo no basta para negarte la cuenta: el banco tiene que demostrar un riesgo real. Ninguna ley española bloquea cuentas por nacionalidad, así que si un banco te dice que no, pide la denegación por escrito y prueba en otro.
 
 [Banco de España: guía de la cuenta de pago básica](https://clientebancario.bde.es/f/webcb/RCL/ActualidadEducacionFinanciera/Iniciativas/GuiaCuentapagobasicaaccesible.pdf)
 
@@ -83,8 +84,8 @@ Si resides legalmente en la UE, todos los bancos de España deben ofrecerte una 
     [Comparar cuentas en Lirafin](https://www.lirafin.com/banks/){ .md-button }
 
     ArriveBCN no cobra por estos enlaces.
-
+ · [GAFI: jurisdicciones de alto riesgo (inglés)](https://www.fatf-gafi.org/en/topics/high-risk-and-other-monitored-jurisdictions.html)
 **Fuentes oficiales:** [Banco de España: discriminación de IBAN](https://clientebancario.bde.es/pcb/es/blog/discriminacion-de-iban-que-es-y-como-actuar-si-me-ocurre.html) · [Banco de España: cuenta de pago básica](https://clientebancario.bde.es/f/webcb/RCL/ActualidadEducacionFinanciera/Iniciativas/GuiaCuentapagobasicaaccesible.pdf) · [Consumo: las cuentas bancarias europeas son válidas en toda la UE](https://portal-cec.consumo.gob.es/es/comunicacion/noticias/2025/las-cuentas-bancarias-europeas-son-validas-para-toda-europa) · [Policía: certificado de no residente](https://sede.policia.gob.es/portalCiudadano/_es/tramites_extranjeria_tramite_certificado_noresidente.php)
 
-!!! info "Contenido revisado: 14 de diciembre de 2026"
+!!! info "Contenido revisado: 28 de diciembre de 2026"
     Revisamos las fuentes oficiales automáticamente cada día y actualizamos esta página cuando cambian. Los productos y comisiones bancarias cambian a menudo: consulta las condiciones actuales del banco antes de abrir una cuenta. Esto no es asesoramiento financiero.

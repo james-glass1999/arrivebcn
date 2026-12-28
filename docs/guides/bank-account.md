@@ -63,7 +63,8 @@ If you live legally in the EU, every bank in Spain must offer you a **basic paym
 
 - **Cost:** €3 a month at most. That includes opening, using and closing the account, a debit card, and up to 120 euro transfers and direct debits a year within the EU.
 - **Free** if you're in a vulnerable situation and meet the income rules.
-- **If a bank refuses,** it must tell you why. You can complain to the Bank of Spain.
+- **Apply in writing** and keep a copy stamped by the branch. If the bank says no, it must tell you **in writing, free of charge, with its reasons**, within 10 working days of getting your complete application. You can then complain to the bank's customer service, and after that to the Bank of Spain.
+- **Passport from a "high-risk" country?** Banks must run extra checks on customers linked to countries on the international money-laundering blacklist, such as Myanmar, Iran or North Korea. Expect to be asked for more documents, such as proof of income, your residence card and where your money comes from. A vague mention of money-laundering rules isn't enough to refuse you: the bank has to show a real risk. Nothing in Spanish law blocks accounts by nationality, so if one bank says no, ask for the refusal in writing and try another.
 
 [Bank of Spain: basic payment account guide (Spanish)](https://clientebancario.bde.es/f/webcb/RCL/ActualidadEducacionFinanciera/Iniciativas/GuiaCuentapagobasicaaccesible.pdf)
 
@@ -83,8 +84,8 @@ If you live legally in the EU, every bank in Spain must offer you a **basic paym
     [Compare accounts on Lirafin](https://www.lirafin.com/banks/){ .md-button }
 
     ArriveBCN isn't paid for these links.
-
+ · [FATF: high-risk jurisdictions](https://www.fatf-gafi.org/en/topics/high-risk-and-other-monitored-jurisdictions.html)
 **Official sources:** [Bank of Spain: IBAN discrimination](https://clientebancario.bde.es/pcb/en/blog/discriminacion-de-iban-que-es-y-como-actuar-si-me-ocurre.html) · [Bank of Spain: basic payment account](https://clientebancario.bde.es/f/webcb/RCL/ActualidadEducacionFinanciera/Iniciativas/GuiaCuentapagobasicaaccesible.pdf) · [Spanish Consumer Affairs: EU bank accounts are valid across the EU](https://portal-cec.consumo.gob.es/en/comunicacion/noticias/2025/european-bank-accounts-are-valid-across-eu) · [Police: non-residence certificate](https://sede.policia.gob.es/portalCiudadano/_es/tramites_extranjeria_tramite_certificado_noresidente.php)
 
-!!! info "Content reviewed: 14 December 2026"
+!!! info "Content reviewed: 28 December 2026"
     We check the official sources automatically every day and update this page when they change. Bank products and fees change often: check the bank's current terms before you open an account. This is not financial advice.
