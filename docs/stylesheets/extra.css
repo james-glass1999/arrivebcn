@@ -113,3 +113,6 @@
 .md-typeset .helpful-btns .md-button{margin:0;padding:.35em 1.4em}
 .md-typeset .helpful-thanks{margin:0}
 .md-typeset .helpful-btns[hidden],.md-typeset .helpful-thanks[hidden]{display:none}
+
+/* Index tables: keep the linked page name on one line */
+@media (min-width:380px){.md-typeset table:not([class]) td:first-child:has(> a:only-child){white-space:nowrap}}
