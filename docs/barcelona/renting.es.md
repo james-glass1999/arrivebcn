@@ -80,7 +80,7 @@ Desde el **1 de enero de 2026**, la ley catalana de vivienda también regula los
 
 1. **Busca** en los portales principales y entre tus conocidos. Desconfía de quien te pida dinero antes de una visita.
 2. **Visita el piso en persona**, o que lo haga alguien de confianza.
-3. **Comprueba que el propietario lo es.** Puedes pedir una *nota simple* del Registro de la Propiedad en línea por unos pocos euros: indica quién es el dueño.
+3. **Comprueba que el propietario lo es.** Puedes pedir una *nota simple* en la [sede oficial del Registro de la Propiedad](https://sede.registradores.org/site/home) por unos 11 €, y te llega por correo electrónico: indica quién es el dueño. Necesitas la dirección o la referencia catastral. Hay webs que imitan la oficial y cobran 30 € o más por el mismo documento, así que comprueba que la dirección es **registradores.org**.
 4. **Lee el contrato antes de pagar nada.** Revisa el alquiler, la fianza, las garantías, la duración, quién paga los suministros y la comunidad, y cómo se actualiza el alquiler.
 5. **Pide el certificado energético y la cédula de habitabilidad.** El propietario debe facilitarlos.
 6. **Firma, paga y pide recibos.** Paga por transferencia bancaria para que quede constancia.
@@ -95,5 +95,5 @@ Desde el **1 de enero de 2026**, la ley catalana de vivienda también regula los
 
 **Fuentes oficiales:** [Ley de Arrendamientos Urbanos (LAU), texto consolidado](https://www.boe.es/eli/es/l/1994/11/24/29/con) · [OCU: los cambios del alquiler de octubre de 2026](https://www.ocu.org/fincas-y-casas/gestion/alquiler/analisis/nuevas-reglas-del-alquiler) · [OMIC: alquilar una vivienda](https://ajuntament.barcelona.cat/omic/en/renting-home) (en inglés) · [Barcelona International Welcome: alquilar un piso](https://barcelona.cat/internationalwelcome/en/need/housing/renting-flat) (en inglés) · [Ayuntamiento de Barcelona: vivienda pública y Oficinas de Vivienda](https://www.barcelona.cat/en/living-in-bcn/with-public-housing) (en inglés)
 
-!!! info "Contenido revisado: 23 de diciembre de 2026"
+!!! info "Contenido revisado: 31 de diciembre de 2026"
     Comprobamos las fuentes oficiales automáticamente cada día y actualizamos esta página cuando cambian. Las normas de alquiler en Cataluña han cambiado varias veces en los últimos años. Consulta en una Oficina de Vivienda antes de firmar. No es asesoramiento legal.

@@ -80,7 +80,7 @@ Since **1 January 2026**, Catalonia's housing law also covers seasonal ("tempora
 
 1. **Search** on the main portals and through people you know. Be wary of anyone asking for money before a viewing.
 2. **View the flat in person**, or have someone you trust do it.
-3. **Check the landlord owns it.** You can order a *nota simple* from the Land Registry online for a few euros: it shows who owns the property.
+3. **Check the landlord owns it.** You can order a *nota simple* from the [Land Registry's official site](https://sede.registradores.org/site/home) for about €11, by email: it shows who owns the property. You'll need the address or the cadastral reference (*referencia catastral*). Look-alike sites charge €30 or more for the same document, so check the address is **registradores.org**.
 4. **Read the contract before paying anything.** Check the rent, deposit, guarantees, duration, who pays bills and community fees, and how the rent is updated.
 5. **Ask for the energy certificate and the certificate of habitability.** The landlord must provide them.
 6. **Sign, pay and get receipts.** Pay by bank transfer so there's a record.
@@ -95,5 +95,5 @@ Since **1 January 2026**, Catalonia's housing law also covers seasonal ("tempora
 
 **Official sources:** [Spanish Urban Leases Act (LAU), consolidated text](https://www.boe.es/eli/es/l/1994/11/24/29/con) · [OCU: the October 2026 rental changes (Spanish)](https://www.ocu.org/fincas-y-casas/gestion/alquiler/analisis/nuevas-reglas-del-alquiler) · [OMIC: renting a home](https://ajuntament.barcelona.cat/omic/en/renting-home) · [Barcelona International Welcome: renting a flat](https://barcelona.cat/internationalwelcome/en/need/housing/renting-flat) · [Barcelona City Council: public housing and Housing Offices](https://www.barcelona.cat/en/living-in-bcn/with-public-housing)
 
-!!! info "Content reviewed: 23 December 2026"
+!!! info "Content reviewed: 31 December 2026"
     We check the official sources automatically every day and update this page when they change. Rental rules in Catalonia have changed several times in recent years. Check with a Housing Office before you sign. This is not legal advice.
