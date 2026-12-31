@@ -1,5 +1,5 @@
 ---
-description: "How to get a Spanish digital certificate (FNMT) with an NIE: request, in-person identity check, documents to bring, download, renewal, and the Cl@ve and idCAT Mòbil alternatives."
+description: "How to get a Spanish digital certificate (FNMT) with an NIE: request, in-person identity check, documents to bring, download, backup, renewal, what to do if you lose it, and the Cl@ve and idCAT Mòbil alternatives."
 ---
 
 # Digital certificate
@@ -43,6 +43,18 @@ Also known as: certificado digital, certificado electrónico, FNMT, firma digita
 - If you got it by video identification or with another certificate, or have already renewed it once, the FNMT asks you to prove your identity in person again.
 - [FNMT: renew your certificate](https://www.sede.fnmt.gob.es/certificados/persona-fisica/renovar)
 
+## Where it's kept, and if your device breaks
+
+- **It lives on the device you downloaded it to:** in the browser or computer's certificate store, or in the FNMT app if you got it on your phone. It isn't linked to an online account, so nobody can restore it for you.
+- **The backup copy is what protects you.** It's a password-protected file ending in **.p12** or **.pfx**. With it you can install the same certificate on other devices: a new laptop, an Android phone (open the file and enter the password) or an iPhone (send it to yourself and install it from Mail or Files). It works on several devices at once.
+- **Keep the backup somewhere private,** such as an encrypted USB stick or your own email, and keep its password separately. Anyone with both can sign in as you.
+- **If your laptop or phone breaks or you change device:** install the backup on the new one and you're done. **With no backup, it can't be recovered**, and you have to request a new certificate and prove your identity again.
+- **If a device or the backup may have fallen into someone else's hands,** cancel (revoke) the certificate:
+    - Online, if you still have the certificate (you need AutoFirma installed)
+    - In person at an accreditation office, if you've lost it
+    - By phone, 24 hours a day, on **917 406 848** or **913 878 337**, if you have the request code from when you applied. Keep that code somewhere safe.
+- [FNMT: cancel your certificate](https://www.sede.fnmt.gob.es/certificados/persona-fisica/anular) · [FNMT: install a copy on a mobile device](https://www.sede.fnmt.gob.es/preguntas-frecuentes/obtener-certificado-con-dispositivo-movil/-/asset_publisher/d4LNbR8CDMOM/content/instalar-copia-del-certificado-en-un-dispositivo)
+
 ## No certificate yet? Two alternatives
 
 - **Cl@ve:** the state's login system, with codes sent to your phone. NIE holders register at a Cl@ve office in person or by invitation letter; registration by video in the Cl@ve app is currently for Spanish DNI holders only. [How to register for Cl@ve](https://administracion.gob.es/pag_Home/Tramites/ServiciosElectronicosFrecuentes/Necesito-Registrarme-en-clave.html)
@@ -57,5 +69,5 @@ Many people get idCAT Mòbil first, because it's quick, and the FNMT certificate
 - [FNMT: in-person accreditation and documents](https://www.sede.fnmt.gob.es/en/certificados/persona-fisica/obtener-certificado-software/acreditar-identidad/presencial)
 - [FNMT: conditions of use (PDF)](https://www.sede.fnmt.gob.es/documents/10445900/10573653/Condiciones_de_uso_certificados_de_persona_fisica.pdf) (4-year validity)
 
-!!! info "Content reviewed: 11 December 2026"
+!!! info "Content reviewed: 31 December 2026"
     We check the official sources automatically every day and update this page when they change. Rules change: check the FNMT site before you book an appointment. This is not legal advice.
