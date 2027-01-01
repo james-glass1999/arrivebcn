@@ -1,8 +1,4 @@
 Tickets and fares
-You can now check the new fares for 2027
-Go to
-2027 transport ticket fares
-webpage.
 Which ticket do you need?
 Enter the name of the ticket...
 Enter the name of the ticket
@@ -11,43 +7,43 @@ There are no tickets with the chosen classification.
 Hola Barcelona Travel Card
 Travel freely across the city for up to 5 days. Your return metro trips to and from the airport are included!
 From:
-€12.50
+€13.10
 Buy online
 T-usual
 Personal and non-transferable ticket valid for an unlimited number of journeys during 30 consecutive days from the first validation. Valid for the metro stations Aeroport T1 and Aeroport T2 on L9 Sud.
 From:
-€22.80
+€23.80
 Buy online
 T-casual
 Single-person ticket for 10 journeys until the next fare change. Not valid at the metro stations Aeroport T1 i Aeroport T2 on line L9 Sud.
 From:
-€13
+€13.60
 Buy online
 Single ticket
 Valid for metro, bus, and Montjuïc funicular.
 Price:
-€2.90
+€3
 Buy online
 Airport ticket
 A metro journey including Aeroport T1 and Aeroport T2 stations.
 Price:
-€5.90
+€6.15
 Buy online
 T-grup
 Multi-person ticket valid for 70 journeys over 30 consecutive days from first validation. It is not valid at the metro stations of Aeroport T1 and Aeroport T2 on line L9 Sud.
 From:
-€91
+€95.30
 Buy online
 T-4
 A personal ticket with 10 journeys for people who hold the
 T-metropolitana Reduced-fare pink card.
 Price:
-€2.25
+€2.35
 Buy online
 T-jove
 Personal ticket for under-30s. Unlimited journeys across all fare zones for 90 consecutive days.
 Price:
-€45.50
+€47.35
 Buy online
 T-16
 Personal and free ticket for children and young people aged 4 to 16. Unlimited journeys within the fare zone for which it is valid.
@@ -56,47 +52,47 @@ Buy online
 T-familiar
 A multi-person ticket allowing 8 journeys in 30 consecutive days from the first validation. Not valid at the metro stations Aeroport T1 and Aeroport T2 on line L9 Sud.
 From:
-€11.50
+€12.20
 Buy online
 T-usual FM/FN general
 Personal ticket valid for unlimited journeys over 30 consecutive days from first validation, for single-parent or large families with general-category status.
 From:
-€18.20
+€19.05
 Buy online
 T-usual FM/FN especial
 Personal ticket valid for unlimited journeys over 30 consecutive days from first validation, for single-parent or large families with special-category status.
 From:
-€11.40
+€11.90
 Buy online
 T-70/90 FM/FN general
 Multi-person ticket valid for 70 journeys over 90 consecutive days from first validation, for single-parent or large families with general-category status.
 From:
-€36.40
+€38.15
 Buy online
 T-70/90 FM/FN especial
 Multi-person ticket valid for 70 journeys over 90 consecutive days from first validation, for single-parent or large families with special-category status.
 From:
-€22.75
+€23.85
 Buy online
 T-jove FM/FN general
 Personal ticket for under-30s who are members of a single-parent or general-category large family. Unlimited journeys across all fare zones for 90 consecutive days.
 Price:
-€36.40
+€37.90
 Buy online
 T-jove FM/FN especial
 Personal ticket for under-30s who are members of a single-parent or special-category large family. Unlimited journeys across all fare zones for 90 consecutive days.
 Price:
-€22.75
+€23.65
 Buy online
 Subsidised T-usual
 Personal ticket valid for unlimited journeys over 30 consecutive days from first validation for individuals who meet specific requirements.
 Price:
-€5.65
+€5.95
 Buy online
 T-dia
 Personal ticket for unlimited journeys during 24 hours from the first validation. Allows one journey to and one journey from the metro stations Aeroport T1 and Aeroport T2 on line L9 Sud.
 From:
-€12
+€12.60
 Buy online
 T-metropolitana Free pink card
 Ticket with unlimited journeys for individuals who meet specific income and age or disability requirements.
@@ -111,7 +107,7 @@ Buy online
 T-escolar
 Two journeys to be used for travel with school groups. Valid for metro, bus and the Montjuïc funicular.
 Price:
-€1.10
+€1.25
 Buy online
 T-verda
 Free transport ticket for three years for metropolitan area residents who choose to deregister and scrap a vehicle without an environmental label.
@@ -120,7 +116,7 @@ Buy online
 Single bus ticket
 Digital ticket for a single journey on the bus where it is purchased.
 Price:
-€2.90
+€3
 Buy online
 T-Acompanyament
 A ticket enabling those accompanying persons with special needs to travel free.
@@ -129,7 +125,7 @@ Buy online
 T-aire
 Ticket for two journeys on days with high air pollution levels only. Not valid at the metro stations Aeroport T1 i Aeroport T2 on line L9 Sud.
 From:
-€2.35
+€2.45
 Buy online
 View more
 Other tickets to visit Barcelona
