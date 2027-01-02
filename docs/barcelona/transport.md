@@ -7,11 +7,11 @@ description: "Getting around Barcelona: which travel card to buy (T-casual, T-us
 Barcelona's metro, buses, trams, FGC and Rodalies trains all use one fare system. You buy one ticket and can change between them. This page explains which ticket to buy, the T-mobilitat card, the discounts newcomers can get, how to get from the airport, taxis and ride-hailing apps, and bikes, motorbikes and e-scooters.
 
 !!! tip "Quick answer"
-    - **First days, or travelling a few times a week:** a **T-casual** (10 trips, €13).
-    - **Travelling every day:** a **T-usual** (unlimited for 30 days, €22.80). Compared with the T-casual, it pays for itself after about 18 trips.
-    - **Under 30:** a **T-jove** (unlimited for 90 days in all zones, €45.50). It works out at about €15 a month.
+    - **First days, or travelling a few times a week:** a **T-casual** (10 trips, €13.60).
+    - **Travelling every day:** a **T-usual** (unlimited for 30 days, €23.80). Compared with the T-casual, it pays for itself after about 18 trips.
+    - **Under 30:** a **T-jove** (unlimited for 90 days in all zones, €47.35). It works out at about €16 a month.
     - **Children aged 4 to 16:** a free **T-16**, once they're on the [padrón](padron.md).
-    - **Unemployed:** you may qualify for a **discounted T-usual** at €5.65 a month.
+    - **Unemployed:** you may qualify for a **discounted T-usual** at €5.95 a month.
 
 ## Tickets and prices (2026)
 
@@ -19,14 +19,14 @@ Prices change every January. These fares have applied since **15 January 2026**.
 
 | Ticket | What you get | Who can use it | Zone 1 | 2 zones | 3 zones |
 |---|---|---|---|---|---|
-| Single ticket | 1 trip | Anyone | €2.90 | | |
-| **T-casual** | 10 trips | One person | €13.00 | €25.50 | €34.70 |
-| **T-usual** | Unlimited trips for 30 days | One person, personal | €22.80 | €30.55 | €42.70 |
-| **T-jove** | Unlimited trips for 90 days, all zones | Under 30, personal | €45.50 | €45.50 | €45.50 |
-| T-dia | Unlimited trips for 24 hours | One person | €12.00 | €18.30 | €22.95 |
-| T-familiar | 8 trips in 30 days | Can be shared | €11.50 | | |
-| T-grup | 70 trips in 30 days | Can be shared | €91.00 | | |
-| Airport ticket | 1 metro trip, including the airport stations | Anyone | €5.90 | | |
+| Single ticket | 1 trip | Anyone | €3.00 | | |
+| **T-casual** | 10 trips | One person | €13.60 | €26.10 | €35.30 |
+| **T-usual** | Unlimited trips for 30 days | One person, personal | €23.80 | €31.55 | €43.65 |
+| **T-jove** | Unlimited trips for 90 days, all zones | Under 30, personal | €47.35 | €47.35 | €47.35 |
+| T-dia | Unlimited trips for 24 hours | One person | €12.60 | €19.20 | €24.10 |
+| T-familiar | 8 trips in 30 days | Can be shared | €12.20 | | |
+| T-grup | 70 trips in 30 days | Can be shared | €95.30 | | |
+| Airport ticket | 1 metro trip, including the airport stations | Anyone | €6.15 | | |
 
 The T-usual and T-jove prices already include a **50% discount**. The Catalan government has confirmed it will continue until at least 2028.
 
@@ -67,9 +67,9 @@ For a discounted pass, register first and then add the matching **profile** (for
 | Pass | Who for | Price | What you need |
 |---|---|---|---|
 | **T-16** | Children aged 4 to 16 | Free; €4.50 for the card | Child on the [padrón](padron.md) in the Barcelona area, plus the child's DNI, NIE, passport or family book and the parent's ID |
-| **T-jove** | Under 30 | €45.50 for 90 days | ID showing your age |
-| **Discounted T-usual** | Unemployed people who qualify | €5.65 for 30 days | Personalised card and the **Employment profile** (see below) |
-| **T-usual / T-jove FM/FN** | Large families and single-parent families | From €18.20 (T-usual) | Catalan large-family or single-parent family certificate |
+| **T-jove** | Under 30 | €47.35 for 90 days | ID showing your age |
+| **Discounted T-usual** | Unemployed people who qualify | €5.95 for 30 days | Personalised card and the **Employment profile** (see below) |
+| **T-usual / T-jove FM/FN** | Large families and single-parent families | T-usual from €19.05 (general) or €11.90 (special category) | Catalan large-family or single-parent family certificate |
 | **T-metropolitana (pink card)** | Over-60s on low incomes, or people with a disability of 33% or more | Free or reduced | Age, income or disability requirements, which vary by town |
 
 **T-16:** apply online at the T-mobilitat website, with scans of the documents, or in person at the T-mobilitat centre (Gran Via de l'Hospitalet 16–20, with an appointment). By post, the card takes 5 to 10 working days. In person, you get it the same day. It stops working a few months after the child turns 16. [Barcelona International Welcome: T-16](https://www.barcelona.cat/internationalwelcome/en/t-16)
@@ -88,15 +88,15 @@ Barcelona–El Prat has two terminals, **T1** and **T2**. A free shuttle bus lin
 
 | Option | From | Price | Time to the centre | Notes |
 |---|---|---|---|---|
-| **Metro L9 Sud** | T1 and T2 | €5.90 airport ticket | Change lines for the centre | T-casual not valid here. T-usual, T-jove and T-dia are valid. |
+| **Metro L9 Sud** | T1 and T2 | €6.15 airport ticket | Change lines for the centre | T-casual not valid here. T-usual, T-jove and T-dia are valid. |
 | **Aerobús** (A1 / A2) | A1 from T1, A2 from T2 | €7.45 one way | About 35 min to Plaça Catalunya | Fastest direct bus, every 5–10 minutes. Separate company, so travel cards aren't valid. |
-| **Train R2 Nord** (Rodalies) | T2 only | €2.90, or 1 T-casual trip | About 20 min to Sants | Cheapest option, every 30 minutes. From T1, take the free shuttle to T2. |
-| **Bus 46** | T1 and T2 | €2.90, or 1 T-casual trip | 40+ min to Plaça Espanya | Cheap but slow, with stops. |
-| **Night bus N17 / N18** | N17 from T1; N18 from T1 and T2 | €2.90, or 1 T-casual trip | Varies | For when the metro and trains have stopped. |
+| **Train R2 Nord** (Rodalies) | T2 only | A single ticket, or 1 T-casual trip | About 20 min to Sants | Cheapest option, every 30 minutes. From T1, take the free shuttle to T2. |
+| **Bus 46** | T1 and T2 | €3.00, or 1 T-casual trip | 40+ min to Plaça Espanya | Cheap but slow, with stops. |
+| **Night bus N17 / N18** | N17 from T1; N18 from T1 and T2 | A single ticket, or 1 T-casual trip | Varies | For when the metro and trains have stopped. |
 | **Taxi** | T1 and T2 | Metered; €21 minimum | 20–35 min | €4.60 airport supplement. Only official black-and-yellow taxis wait at the ranks. See [Taxis](#taxis-and-ride-hailing-apps). |
 
 !!! tip "Tip"
-    **Arriving at T2 with a T-casual?** Take the R2 Nord train: one trip costs you about €1.30. The **T-dia** includes one return trip from the airport metro stations, and the **T-usual** works there too.
+    **Arriving at T2 with a T-casual?** Take the R2 Nord train: one trip costs you about €1.36. The **T-dia** includes one return trip from the airport metro stations, and the **T-usual** works there too.
 
 [TMB: metro to the airport](https://www.tmb.cat/en/visit-barcelona/public-transport/metro-airport) · [Aerobús fares](https://aerobusbarcelona.es/fares/?lang=en) · [AMB: official taxi fares](https://taxi.amb.cat/en/usuaris/tarifes-del-taxi)
 
@@ -177,5 +177,5 @@ All of these are free to download on iPhone and Android. The links go to each ap
 
 **Official sources:** [TMB: tickets and fares](https://www.tmb.cat/en/barcelona-fares-metro-bus) · [TMB: how to use T-mobilitat](https://tmb.cat/en/customer-services/user-guide/how-to-use-t-mobilitat) · [T-mobilitat: personalised card](https://t-mobilitat.atm.cat/en/web/t-mobilitat/personalised-card) · [T-mobilitat: discounted T-usual](https://t-mobilitat.cat/en/web/t-mobilitat/employment) · [Barcelona International Welcome: T-16](https://www.barcelona.cat/internationalwelcome/en/t-16) · [Barcelona International Welcome: Bicing](https://www.barcelona.cat/internationalwelcome/en/bicing-barcelona-public-bicycle-service) · [AMB: taxi fares](https://taxi.amb.cat/en/usuaris/tarifes-del-taxi)
 
-!!! info "Content reviewed: 12 December 2026"
+!!! info "Content reviewed: 2 January 2027"
     We check the official sources automatically every day and update this page when they change. Prices change every January: check the official fares before you buy. Motosharing and app prices are approximate and set by each company. This is not legal advice.

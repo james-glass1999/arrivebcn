@@ -7,11 +7,11 @@ description: "Moverse por Barcelona: qué tarjeta comprar (T-casual, T-usual, T-
 En Barcelona, el metro, el autobús, el tranvía, FGC y los trenes de Rodalies comparten un mismo sistema de tarifas: compras un título y puedes hacer transbordo entre ellos. Esta página explica qué título comprar, cómo funciona la tarjeta T-mobilitat, qué descuentos puedes conseguir al llegar, cómo ir desde el aeropuerto, cómo funcionan los taxis y las apps de transporte, y qué opciones hay en bici, moto y patinete.
 
 !!! tip "Respuesta rápida"
-    - **Primeros días, o si viajas unas cuantas veces por semana:** una **T-casual** (10 viajes, 13 €).
-    - **Si viajas a diario:** una **T-usual** (viajes ilimitados durante 30 días, 22,80 €). Frente a la T-casual, sale a cuenta a partir de unos 18 viajes.
-    - **Menores de 30 años:** una **T-jove** (viajes ilimitados durante 90 días en todas las zonas, 45,50 €), unos 15 € al mes.
+    - **Primeros días, o si viajas unas cuantas veces por semana:** una **T-casual** (10 viajes, 13,60 €).
+    - **Si viajas a diario:** una **T-usual** (viajes ilimitados durante 30 días, 23,80 €). Frente a la T-casual, sale a cuenta a partir de unos 18 viajes.
+    - **Menores de 30 años:** una **T-jove** (viajes ilimitados durante 90 días en todas las zonas, 47,35 €), unos 16 € al mes.
     - **Niños de 4 a 16 años:** la **T-16** gratuita, una vez estén en el [padrón](padron.md).
-    - **Personas en paro:** puede que tengas derecho a la **T-usual bonificada**, a 5,65 € al mes.
+    - **Personas en paro:** puede que tengas derecho a la **T-usual bonificada**, a 5,95 € al mes.
 
 ## Títulos y precios (2026)
 
@@ -19,14 +19,14 @@ Los precios cambian cada enero. Estas tarifas están vigentes desde el **15 de e
 
 | Título | Qué incluye | Quién puede usarlo | 1 zona | 2 zonas | 3 zonas |
 |---|---|---|---|---|---|
-| Billete sencillo | 1 viaje | Cualquiera | 2,90 € | | |
-| **T-casual** | 10 viajes | Una persona | 13,00 € | 25,50 € | 34,70 € |
-| **T-usual** | Viajes ilimitados durante 30 días | Una persona, personal | 22,80 € | 30,55 € | 42,70 € |
-| **T-jove** | Viajes ilimitados durante 90 días, todas las zonas | Menores de 30, personal | 45,50 € | 45,50 € | 45,50 € |
-| T-dia | Viajes ilimitados durante 24 horas | Una persona | 12,00 € | 18,30 € | 22,95 € |
-| T-familiar | 8 viajes en 30 días | Se puede compartir | 11,50 € | | |
-| T-grup | 70 viajes en 30 días | Se puede compartir | 91,00 € | | |
-| Billete aeropuerto | 1 viaje en metro, con las estaciones del aeropuerto | Cualquiera | 5,90 € | | |
+| Billete sencillo | 1 viaje | Cualquiera | 3,00 € | | |
+| **T-casual** | 10 viajes | Una persona | 13,60 € | 26,10 € | 35,30 € |
+| **T-usual** | Viajes ilimitados durante 30 días | Una persona, personal | 23,80 € | 31,55 € | 43,65 € |
+| **T-jove** | Viajes ilimitados durante 90 días, todas las zonas | Menores de 30, personal | 47,35 € | 47,35 € | 47,35 € |
+| T-dia | Viajes ilimitados durante 24 horas | Una persona | 12,60 € | 19,20 € | 24,10 € |
+| T-familiar | 8 viajes en 30 días | Se puede compartir | 12,20 € | | |
+| T-grup | 70 viajes en 30 días | Se puede compartir | 95,30 € | | |
+| Billete aeropuerto | 1 viaje en metro, con las estaciones del aeropuerto | Cualquiera | 6,15 € | | |
 
 Los precios de la T-usual y la T-jove ya incluyen un **descuento del 50 %**. El Govern ha confirmado que se mantendrá como mínimo hasta 2028.
 
@@ -67,9 +67,9 @@ Para un título bonificado, primero regístrate y después añade a tu cuenta el
 | Título | Para quién | Precio | Qué necesitas |
 |---|---|---|---|
 | **T-16** | Niños de 4 a 16 años | Gratis; 4,50 € la tarjeta | Estar en el [padrón](padron.md) de un municipio del área de Barcelona, más el DNI, NIE, pasaporte o libro de familia del menor y el documento de identidad del padre o la madre |
-| **T-jove** | Menores de 30 años | 45,50 € por 90 días | Documento de identidad que acredite la edad |
-| **T-usual bonificada** | Personas en paro que cumplan los requisitos | 5,65 € por 30 días | Tarjeta personalizada y el **perfil Empleo** (ver abajo) |
-| **T-usual / T-jove FM/FN** | Familias numerosas y monoparentales | Desde 18,20 € (T-usual) | Título catalán de familia numerosa o monoparental |
+| **T-jove** | Menores de 30 años | 47,35 € por 90 días | Documento de identidad que acredite la edad |
+| **T-usual bonificada** | Personas en paro que cumplan los requisitos | 5,95 € por 30 días | Tarjeta personalizada y el **perfil Empleo** (ver abajo) |
+| **T-usual / T-jove FM/FN** | Familias numerosas y monoparentales | T-usual desde 19,05 € (general) o 11,90 € (categoría especial) | Título catalán de familia numerosa o monoparental |
 | **T-metropolitana (tarjeta rosa)** | Mayores de 60 años con ingresos bajos, o personas con una discapacidad del 33 % o más | Gratis o reducida | Requisitos de edad, ingresos o discapacidad, que varían según el municipio |
 
 **T-16:** puedes pedirla en la web de T-mobilitat, adjuntando los documentos escaneados, o en persona en el centro T-mobilitat (Gran Via de l'Hospitalet 16–20, con cita previa). Por correo tarda de 5 a 10 días laborables; en persona te la dan al momento. Deja de funcionar unos meses después de que el niño cumpla 16 años. [Barcelona International Welcome: T-16](https://www.barcelona.cat/internationalwelcome/en/t-16)
@@ -88,15 +88,15 @@ El aeropuerto de Barcelona-El Prat tiene dos terminales, la **T1** y la **T2**, 
 
 | Opción | Desde | Precio | Hasta el centro | Notas |
 |---|---|---|---|---|
-| **Metro L9 Sud** | T1 y T2 | 5,90 € (billete aeropuerto) | Hay que cambiar de línea para ir al centro | La T-casual no sirve. Sí valen la T-usual, la T-jove y la T-dia. |
+| **Metro L9 Sud** | T1 y T2 | 6,15 € (billete aeropuerto) | Hay que cambiar de línea para ir al centro | La T-casual no sirve. Sí valen la T-usual, la T-jove y la T-dia. |
 | **Aerobús** (A1 / A2) | A1 desde la T1, A2 desde la T2 | 7,45 € solo ida | Unos 35 min hasta plaza Catalunya | El bus directo más rápido, cada 5–10 minutos. Es otra empresa, así que no valen las tarjetas de transporte. |
-| **Tren R2 Nord** (Rodalies) | Solo T2 | 2,90 €, o 1 viaje de la T-casual | Unos 20 min hasta Sants | La opción más barata, cada 30 minutos. Desde la T1, coge la lanzadera gratuita a la T2. |
-| **Bus 46** | T1 y T2 | 2,90 €, o 1 viaje de la T-casual | Más de 40 min hasta plaza Espanya | Barato pero lento, con paradas. |
-| **Bus nocturno N17 / N18** | N17 desde la T1; N18 desde la T1 y la T2 | 2,90 €, o 1 viaje de la T-casual | Varía | Para cuando ya no circulan el metro ni el tren. |
+| **Tren R2 Nord** (Rodalies) | Solo T2 | Un billete sencillo, o 1 viaje de la T-casual | Unos 20 min hasta Sants | La opción más barata, cada 30 minutos. Desde la T1, coge la lanzadera gratuita a la T2. |
+| **Bus 46** | T1 y T2 | 3,00 €, o 1 viaje de la T-casual | Más de 40 min hasta plaza Espanya | Barato pero lento, con paradas. |
+| **Bus nocturno N17 / N18** | N17 desde la T1; N18 desde la T1 y la T2 | Un billete sencillo, o 1 viaje de la T-casual | Varía | Para cuando ya no circulan el metro ni el tren. |
 | **Taxi** | T1 y T2 | Taxímetro; mínimo 21 € | 20–35 min | Suplemento de aeropuerto de 4,60 €. En las paradas solo esperan los taxis oficiales negros y amarillos. Consulta [Taxis](#taxis-y-apps-de-transporte). |
 
 !!! tip "Consejo"
-    **¿Llegas a la T2 con una T-casual?** Coge el tren R2 Nord: el viaje te sale por unos 1,30 €. La **T-dia** incluye una ida y vuelta desde las estaciones de metro del aeropuerto, y la **T-usual** también sirve allí.
+    **¿Llegas a la T2 con una T-casual?** Coge el tren R2 Nord: el viaje te sale por unos 1,36 €. La **T-dia** incluye una ida y vuelta desde las estaciones de metro del aeropuerto, y la **T-usual** también sirve allí.
 
 [TMB: metro al aeropuerto](https://www.tmb.cat/en/visit-barcelona/public-transport/metro-airport) · [Tarifas del Aerobús](https://aerobusbarcelona.es/fares/?lang=en) · [AMB: tarifas oficiales del taxi](https://taxi.amb.cat/en/usuaris/tarifes-del-taxi)
 
@@ -177,5 +177,5 @@ Todas se descargan gratis en iPhone y Android. Los enlaces llevan a la web ofici
 
 **Fuentes oficiales:** [TMB: billetes y tarifas](https://www.tmb.cat/en/barcelona-fares-metro-bus) · [TMB: cómo usar la T-mobilitat](https://tmb.cat/en/customer-services/user-guide/how-to-use-t-mobilitat) · [T-mobilitat: tarjeta personalizada](https://t-mobilitat.atm.cat/en/web/t-mobilitat/personalised-card) · [T-mobilitat: T-usual bonificada](https://t-mobilitat.cat/en/web/t-mobilitat/employment) · [Barcelona International Welcome: T-16](https://www.barcelona.cat/internationalwelcome/en/t-16) · [Barcelona International Welcome: Bicing](https://www.barcelona.cat/internationalwelcome/en/bicing-barcelona-public-bicycle-service) · [AMB: tarifas del taxi](https://taxi.amb.cat/en/usuaris/tarifes-del-taxi)
 
-!!! info "Contenido revisado: 12 de diciembre de 2026"
+!!! info "Contenido revisado: 2 de enero de 2027"
     Revisamos las fuentes oficiales automáticamente cada día y actualizamos esta página cuando cambian. Los precios cambian cada enero: consulta las tarifas oficiales antes de comprar. Los precios del motosharing y de las apps son aproximados y los fija cada empresa. Esto no es asesoramiento legal.
